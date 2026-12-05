@@ -1,24 +1,34 @@
-# Redirect old Jekyll .html URLs to Hugo pretty URLs
+# Deployed as site/.hugo.htaccess; the document root .htaccess on the host
+# is a symlink to it, so every rule below applies to the whole domain.
+
 RewriteEngine On
+
+# Permanent redirect of the bare domain to the website
+RewriteRule ^$ /site/ [R=301,L]
+
+# Redirect old Jekyll .html URLs to Hugo pretty URLs
 RewriteRule ^site/(.+)\.html$ /site/$1/ [R=301,L]
 
-#Redirection setup on galette.tuxfamily.org. Not relvant now, domain is not ok.
-#RedirectPermanent /dc/index.php/pages/À-propos https://galette.eu/site/fr/a-propos/
-#RedirectPermanent /dc/index.php/pages/Remerciements https://galette.eu
-#RedirectPermanent /dc/index.php/post/2012/12/19/Galette-0.7.2.8-%3A-coup-de-boost https://galette.eu/site/fr/post/2012/12/19/0-7-2-8-boosted-galette/
-#RedirectPermanent /dc/index.php/post/2013/02/23/Galette-0.7.4-%3A-Exsequenda-re-subventionne-! https://galette.eu/site/fr/post/2013/02/23/galette-0-7-4-exsequenda-re-sponsored/
-#RedirectPermanent /dc/index.php https://galette.eu
-#RedirectPermanent /dc/ https://galette.eu
-#RedirectPermanent /demo-mysql/ https://demo.galette.eu
-#RedirectPermanent /documentation/fr/changelog.html https://doc.galette.eu/fr/master/changelog.html
-#RedirectPermanent /documentation/fr/development/git.html https://doc.galette.eu/fr/master/source_code.html
-#RedirectPermanent /documentation/fr/development/index.html https://galette.eu/site/fr/contribuer/#d%C3%A9velopper--corriger
-#RedirectPermanent /documentation/fr/installation/index.html https://doc.galette.eu/fr/master/installation/index.html
-#RedirectPermanent /documentation/fr/plugins/index.html https://doc.galette.eu/fr/master/plugins/index.html
-#RedirectPermanent /documentation/fr/usermanual/index.html https://doc.galette.eu/fr/master/usermanual/index.html
-#RedirectPermanent /documentation/ https://doc.galette.eu
-#RedirectPermanent /en/doku.php https://galette.eu/site/
-#RedirectPermanent /fr/doku.php https://galette.eu/site/fr/
-#RedirectPermanent /fr/index.php https://galette.eu/site/fr/
-#RedirectPermanent /fr/ https://galette.eu/site/fr/
-#RedirectPermanent / https://galette.eu
+# Legacy Dotclear, DokuWiki and Sphinx URLs
+RedirectPermanent /dc/index.php/pages/À-propos https://galette.eu/site/fr/a-propos/
+RedirectPermanent /dc/index.php/pages/Remerciements https://galette.eu/site/
+RedirectPermanent "/dc/index.php/post/2012/12/19/Galette-0.7.2.8-:-coup-de-boost" https://galette.eu/site/fr/post/2012/12/19/0-7-2-8-boosted-galette/
+RedirectPermanent "/dc/index.php/post/2013/02/23/Galette-0.7.4-:-Exsequenda-re-subventionne-!" https://galette.eu/site/fr/post/2013/02/23/galette-0-7-4-exsequenda-re-sponsored/
+RedirectPermanent /demo-mysql/ https://demo.galette.eu
+RedirectPermanent /documentation/fr/changelog.html https://doc.galette.eu/fr/master/changelog.html
+RedirectPermanent /documentation/fr/development/git.html https://doc.galette.eu/fr/master/source_code.html
+RedirectPermanent /documentation/fr/development/index.html https://galette.eu/site/fr/contribuer/#d%C3%A9velopper--corriger
+RedirectPermanent /documentation/fr/installation/index.html https://doc.galette.eu/fr/master/installation/index.html
+RedirectPermanent /documentation/fr/plugins/index.html https://doc.galette.eu/fr/master/plugins/index.html
+RedirectPermanent /documentation/fr/usermanual/index.html https://doc.galette.eu/fr/master/usermanual/index.html
+RedirectPermanent /en/doku.php https://galette.eu/site/
+RedirectPermanent /fr/doku.php https://galette.eu/site/fr/
+RedirectPermanent /fr/index.php https://galette.eu/site/fr/
+
+# Dotclear page path grafted onto the Hugo prefix by some external links
+RedirectMatch 301 "^/site/fr/pages/À-propos/?$" https://galette.eu/site/fr/a-propos/
+
+# Catch-all for remaining legacy URLs: the target does not get the rest of the path appended
+RedirectMatch 301 ^/dc/ https://galette.eu/site/
+RedirectMatch 301 ^/documentation/ https://doc.galette.eu/
+RedirectMatch 301 ^/fr/ https://galette.eu/site/fr/
