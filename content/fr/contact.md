@@ -8,10 +8,10 @@ description: "Comment joindre la communauté Galette : GitHub Discussions pour l
 {{< card icon="question" title="Poser une question" meta="Installation, utilisation, configuration" url="https://github.com/orgs/galette/discussions/categories/q-a" button="Poser ma question" >}}
 Les questions et leurs réponses restent consultables par tous : quelqu'un a peut-être déjà eu le même souci.
 {{< /card >}}
-{{< card icon="bug" title="Signaler un bogue" anchor="bogues-et-évolutions" meta="Un comportement anormal, une erreur" url="https://bugs.galette.eu/projects/galette/" button="Ouvrir un ticket" >}}
+{{< card icon="bug" title="Signaler un bogue" anchor="bogues-et-évolutions" meta="Un comportement anormal, une erreur" page="feedback" button="Ouvrir un ticket" >}}
 Décrivez ce qui se passe et comment le reproduire.
 {{< /card >}}
-{{< card icon="idea" title="Proposer une idée" meta="Une fonctionnalité qui vous manque" url="https://github.com/orgs/galette/discussions/categories/ideas" button="Partager mon idée" >}}
+{{< card icon="idea" title="Proposer une idée" meta="Une fonctionnalité qui vous manque" page="feedback" button="Partager mon idée" >}}
 Discutons-en ensemble avant d'en faire une demande d'évolution.
 {{< /card >}}
 {{< card icon="chat" title="Discuter en direct" anchor="discussions-instantanées" meta="Matrix · Discord · IRC" url="https://matrix.to/#/%23galette:matrix.org" button="Rejoindre le salon" >}}
