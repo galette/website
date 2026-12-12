@@ -8,10 +8,10 @@ description: "How to reach the Galette community: GitHub Discussions for questio
 {{< card icon="question" title="Ask a question" meta="Installation, usage, configuration" url="https://github.com/orgs/galette/discussions/categories/q-a" button="Ask my question" >}}
 Questions and answers stay visible to everyone: someone may already have had the same issue.
 {{< /card >}}
-{{< card icon="bug" title="Report a bug" anchor="bugs-and-feature-requests" meta="Something wrong, an error" url="https://bugs.galette.eu/projects/galette/" button="Open a ticket" >}}
+{{< card icon="bug" title="Report a bug" anchor="bugs-and-feature-requests" meta="Something wrong, an error" page="feedback" button="Open a ticket" >}}
 Describe what happens and how to reproduce it.
 {{< /card >}}
-{{< card icon="idea" title="Suggest an idea" meta="A feature you are missing" url="https://github.com/orgs/galette/discussions/categories/ideas" button="Share my idea" >}}
+{{< card icon="idea" title="Suggest an idea" meta="A feature you are missing" page="feedback" button="Share my idea" >}}
 Let's talk it through before turning it into a feature request.
 {{< /card >}}
 {{< card icon="chat" title="Chat live" anchor="instant-messaging" meta="Matrix · Discord · IRC" url="https://matrix.to/#/%23galette:matrix.org" button="Join the room" >}}

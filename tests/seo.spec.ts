@@ -16,6 +16,7 @@ const pairs = [
   { en: '/history/', fr: '/fr/histoire/' },
   { en: '/contribute/', fr: '/fr/contribuer/' },
   { en: '/contact/', fr: '/fr/contact/' },
+  { en: '/feedback/', fr: '/fr/bogue-ou-idee/' },
 ];
 
 test.describe('Headings', () => {
