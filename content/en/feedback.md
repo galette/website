@@ -10,11 +10,9 @@ description: "How to report a Galette bug or suggest a feature: where to go, whi
 On GitHub, with a guided form. A Google account is enough to sign in.
 {{< /card >}}
 {{< card icon="idea" title="Suggest an idea" anchor="idea" meta="A feature you are missing" url="https://ideas.galette.eu" button="Suggest or vote" >}}
-On the ideas website, with a Google or Facebook account, or just an email address.
+On the ideas website, with a GitHub, Google or Facebook account, or just an email address.
 {{< /card >}}
 {{< /cards >}}
-
-Not sure it is a bug? [Ask the question](https://github.com/orgs/galette/discussions/categories/q-a): we will tell you what to do with it.
 
 ## Report a bug {#bug}
 
@@ -41,7 +39,7 @@ Do not publish it. Use the [private report](https://github.com/galette/galette/s
 
 ## Suggest an idea {#idea}
 
-Ideas are posted on [ideas.galette.eu](https://ideas.galette.eu), without a GitHub account: sign in with Google, Facebook, or get a link by email.
+Ideas are posted on [ideas.galette.eu](https://ideas.galette.eu), with or without a GitHub account: sign in with GitHub, Google, Facebook, or get a link by email.
 
 {{< steps >}}
 1. **Search first** whether the idea already exists. If it does, **vote for it**: votes help choose what gets developed first.

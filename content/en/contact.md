@@ -1,6 +1,6 @@
 ---
 title: "Contact"
-description: "How to reach the Galette community: GitHub Discussions for questions and ideas, the bug tracker, Matrix, Discord and IRC chat rooms, mailing lists and Mastodon."
+description: "How to reach the Galette community: GitHub Discussions for questions, where to report bugs and ideas, Matrix, Discord and IRC chat rooms, mailing lists and Mastodon."
 ---
 <p class="lead">A question, a bug, an idea? Here is where to go.</p>
 
@@ -42,7 +42,7 @@ You must be subscribed to post on a list: from the list page, subscribe with you
 
 ## Bugs and feature requests {#bugs-and-feature-requests}
 
-Before opening a ticket on the [bug tracker]({{% param "galette_tracker_url" %}}), check that nobody did already: look at the [open bugs](https://bugs.galette.eu/projects/galette/issues?query_id=2) and the [open tasks](https://bugs.galette.eu/projects/galette/issues?query_id=3). The FAQ explains {{< doclink path="faq/index.html#how-to-report-a-bug-or-ask-for-a-feature" >}}how to write a good bug report or feature request{{< /doclink >}}.
+Bugs are reported on GitHub and ideas on [ideas.galette.eu](https://ideas.galette.eu): the [Report a bug or suggest an idea]({{< relref "feedback" >}}) page explains how. Before opening a ticket, check that nobody did already in the [existing reports]({{% param "galette_tracker_url" %}}). The FAQ explains {{< doclink path="faq/index.html#how-to-report-a-bug-or-ask-for-a-feature" >}}how to write a good bug report or feature request{{< /doclink >}}.
 
 ## Social networks {#social-networks}
 

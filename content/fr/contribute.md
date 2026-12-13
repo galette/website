@@ -10,7 +10,7 @@ description: "Pas besoin d'être développeur pour contribuer à Galette : teste
 ## Choisissez comment aider
 
 {{< cards >}}
-{{< card icon="bug" title="Tester" anchor="tester" meta="Quelques minutes · aucune compétence technique" url="https://bugs.galette.eu/projects/galette/" button="Signaler un bogue" >}}
+{{< card icon="bug" title="Tester" anchor="tester" meta="Quelques minutes · aucune compétence technique" page="feedback" button="Signaler un bogue" >}}
 Vous utilisez Galette ? Un bogue bien décrit, c'est déjà une contribution précieuse.
 {{< /card >}}
 {{< card icon="help" title="Aider" anchor="aider" meta="Ponctuel · connaître Galette" url="https://github.com/orgs/galette/discussions" button="Répondre aux questions" >}}
@@ -32,7 +32,7 @@ Corrigez un bogue, améliorez un plugin ou proposez une nouvelle fonctionnalité
 
 ## Tester et signaler {#tester}
 
-Utiliser Galette, c'est déjà soutenir le projet. Si vous tombez sur un bogue, ouvrez un ticket sur le [gestionnaire de bogues]({{% param "galette_tracker_url" %}}) avec le plus de détails possible (version, étapes pour le reproduire, message d'erreur) : c'est ce qui permet de le corriger vite. Vérifiez d'abord que personne ne l'a signalé avant vous.
+Utiliser Galette, c'est déjà soutenir le projet. Si vous tombez sur un bogue, signalez-le avec le plus de détails possible : c'est ce qui permet de le corriger vite. Une idée d'amélioration ? Proposez-la, ou votez pour celles des autres : les votes aident à choisir les priorités. La page [Signaler un bogue ou proposer une idée]({{< relref "feedback" >}}) explique où aller et quoi indiquer.
 
 Envie d'aller plus loin ? Essayez la [version nightly]({{% param "galette_nightly_url" %}}), qui contient les nouveautés en cours de développement, ou les {{< doclink path="plugins/" >}}plugins officiels{{< /doclink >}}. La nightly est une version instable : testez-la sur une copie de vos données, jamais en production.
 
@@ -58,7 +58,7 @@ La langue source est l'anglais : si vous repérez une erreur dans le texte angla
 
 Certaines fonctionnalités sont peu ou pas décrites dans {{< doclink path="" >}}la documentation{{< /doclink >}}, surtout dans le manuel de l'utilisateur, qui gagne à être écrit par des utilisateurs. Inutile d'écrire de longs textes ou d'être bilingue : le contenu d'origine est en anglais, mais nous pouvons vous aider sur ce point, et chaque contribution est relue.
 
-Pas besoin non plus de maîtriser le format de la documentation : proposez votre texte sur le [gestionnaire de bogues](https://bugs.galette.eu/projects/documentation-galette) ou sur les [GitHub Discussions]({{% param "galette_discussions_url" %}}), nous nous occuperons de la mise en forme. Si vous connaissez Git, une [pull request](https://github.com/galette/galettedoc) est la bienvenue.
+Pas besoin non plus de maîtriser le format de la documentation : proposez votre texte sur les [GitHub Discussions]({{% param "galette_discussions_url" %}}), nous nous occuperons de la mise en forme. Si vous connaissez Git, une [pull request](https://github.com/galette/galettedoc) est la bienvenue.
 
 ## Développer {#developper}
 

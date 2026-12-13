@@ -9,7 +9,7 @@ description: "No need to be a developer to contribute to Galette: test it and re
 ## Pick your way to help
 
 {{< cards >}}
-{{< card icon="bug" title="Test" anchor="test" meta="A few minutes · no technical skills" url="https://bugs.galette.eu/projects/galette/" button="Report a bug" >}}
+{{< card icon="bug" title="Test" anchor="test" meta="A few minutes · no technical skills" page="feedback" button="Report a bug" >}}
 Using Galette? A well-described bug report is already a valuable contribution.
 {{< /card >}}
 {{< card icon="help" title="Help" anchor="help" meta="Now and then · know Galette" url="https://github.com/orgs/galette/discussions" button="Answer questions" >}}
@@ -31,7 +31,7 @@ Fix a bug, improve a plugin or propose a new feature.
 
 ## Test and report bugs {#test}
 
-Using Galette is already a way to support the project. If you run into a bug, open a ticket on the [bug tracker]({{% param "galette_tracker_url" %}}) with as many details as you can (version, steps to reproduce, error message): that is what gets it fixed quickly. Check first that nobody reported it before you.
+Using Galette is already a way to support the project. If you run into a bug, report it with as many details as you can: that is what gets it fixed quickly. An idea to improve Galette? Suggest it, or vote for the ideas of others: votes help to choose the priorities. The [Report a bug or suggest an idea]({{< relref "feedback" >}}) page explains where to go and what to include.
 
 Want to go further? Try the [nightly build]({{% param "galette_nightly_url" %}}), which contains the features under development, or the {{< doclink path="plugins/" >}}official plugins{{< /doclink >}}. The nightly build is unstable: test it on a copy of your data, never in production.
 
@@ -57,7 +57,7 @@ The source language is English: if you spot a mistake in the English text itself
 
 Some features are barely described, or not at all, in {{< doclink path="" >}}the documentation{{< /doclink >}}, especially in the user manual, which is best written by users. No need for long texts or perfect English: original content is in English, but we can help with that, and every contribution is reviewed.
 
-You don't need to know the documentation format either: propose your text on the [bug tracker](https://bugs.galette.eu/projects/documentation-galette) or on [GitHub Discussions]({{% param "galette_discussions_url" %}}), and we will take care of the formatting. If you know Git, a [pull request](https://github.com/galette/galettedoc) is welcome.
+You don't need to know the documentation format either: propose your text on [GitHub Discussions]({{% param "galette_discussions_url" %}}), and we will take care of the formatting. If you know Git, a [pull request](https://github.com/galette/galettedoc) is welcome.
 
 ## Write code {#code}
 

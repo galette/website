@@ -1,6 +1,6 @@
 ---
 title: "Contact"
-description: "Comment joindre la communauté Galette : GitHub Discussions pour les questions et les idées, gestionnaire de bogues, salons Matrix, Discord et IRC, listes de diffusion et Mastodon."
+description: "Comment joindre la communauté Galette : GitHub Discussions pour les questions, signalement des bogues et des idées, salons Matrix, Discord et IRC, listes de diffusion et Mastodon."
 ---
 <p class="lead">Une question, un bogue, une idée ? Voici où aller.</p>
 
@@ -42,7 +42,7 @@ Il faut être abonné pour écrire sur une liste : depuis la page de la liste, i
 
 ## Bogues et évolutions {#bogues-et-évolutions}
 
-Avant d'ouvrir un ticket sur le [gestionnaire de bogues]({{% param "galette_tracker_url" %}}), vérifiez que personne ne l'a déjà fait : consultez les [bogues ouverts](https://bugs.galette.eu/projects/galette/issues?query_id=2) et les [tâches ouvertes](https://bugs.galette.eu/projects/galette/issues?query_id=3). La FAQ explique {{< doclink path="faq/index.html#how-to-report-a-bug-or-ask-for-a-feature" >}}comment rédiger un bon rapport de bogue ou une demande d'évolution{{< /doclink >}}.
+Les bogues se signalent sur GitHub et les idées sur [ideas.galette.eu](https://ideas.galette.eu) : la page [Signaler un bogue ou proposer une idée]({{< relref "feedback" >}}) explique la marche à suivre. Avant d'ouvrir un ticket, vérifiez que personne ne l'a déjà fait dans les [signalements existants]({{% param "galette_tracker_url" %}}). La FAQ explique {{< doclink path="faq/index.html#how-to-report-a-bug-or-ask-for-a-feature" >}}comment rédiger un bon rapport de bogue ou une demande d'évolution{{< /doclink >}}.
 
 ## Réseaux sociaux {#réseaux-sociaux}
 
