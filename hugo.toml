@@ -12,7 +12,7 @@ defaultContentLanguage = 'en'
   galette_stable_url = 'https://galette.eu/download/galette-1.3.4.tar.bz2'
   galette_nightly_url = 'https://galette.eu/download/galette-dev.tar.bz2'
   galette_doc_url = 'https://doc.galette.eu'
-  galette_tracker_url = 'https://bugs.galette.eu/projects/galette/'
+  galette_tracker_url = 'https://github.com/galette/galette/issues'
   galette_trad_url = 'https://hosted.weblate.org/projects/galette/galette/'
   galette_vote_url = 'https://vote.galette.eu/'
   galette_discussions_url = 'https://github.com/orgs/galette/discussions'
@@ -89,7 +89,7 @@ defaultContentLanguage = 'en'
     weight = 50
   [[menus.main]]
     identifier = "tracker"
-    url = 'https://bugs.galette.eu/projects/galette/'
+    pageRef = "/feedback"
     weight = 60
   [[menus.main]]
     identifier = "demo"

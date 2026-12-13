@@ -10,11 +10,9 @@ description: "Comment signaler un bogue de Galette ou proposer une évolution : 
 Sur GitHub, avec un formulaire guidé. Un compte Google suffit pour s'y connecter.
 {{< /card >}}
 {{< card icon="idea" title="Proposer une idée" anchor="idee" meta="Une fonctionnalité qui vous manque" url="https://ideas.galette.eu" button="Proposer ou voter" >}}
-Sur le site des idées, avec un compte Google, Facebook ou une simple adresse de courriel.
+Sur le site des idées, avec un compte GitHub, Google, Facebook ou une simple adresse de courriel.
 {{< /card >}}
 {{< /cards >}}
-
-Vous ne savez pas si c'est un bogue ? [Posez la question](https://github.com/orgs/galette/discussions/categories/q-a) : on vous dira quoi en faire.
 
 ## Signaler un bogue {#bogue}
 
@@ -41,7 +39,7 @@ Ne la publiez pas. Utilisez le [signalement privé](https://github.com/galette/g
 
 ## Proposer une idée {#idee}
 
-Les idées se déposent sur [ideas.galette.eu](https://ideas.galette.eu), sans compte GitHub : connectez-vous avec Google, Facebook, ou recevez un lien par courriel.
+Les idées se déposent sur [ideas.galette.eu](https://ideas.galette.eu), avec ou sans compte GitHub : connectez-vous avec GitHub, Google, Facebook, ou recevez un lien par courriel.
 
 {{< steps >}}
 1. **Cherchez d'abord** si l'idée existe déjà. Si oui, **votez pour elle** : les votes servent à choisir ce qui sera développé en priorité.

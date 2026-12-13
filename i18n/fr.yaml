@@ -127,7 +127,7 @@ menus.contact:
 menus.faq:
   other: "Foire aux questions"
 menus.tracker:
-  other: "Bogues et tâches"
+  other: "Bogue ou idée"
 menus.demo:
   other: "Démo"
 menus.doc:
