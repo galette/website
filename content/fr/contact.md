@@ -1,6 +1,6 @@
 ---
 title: "Contact"
-description: "Comment joindre la communauté Galette : GitHub Discussions pour les questions, signalement des bogues et des idées, salons Matrix, Discord et IRC, listes de diffusion et Mastodon."
+description: "Comment joindre la communauté Galette : GitHub Discussions pour les questions, signalement des bogues et des idées, salons Matrix, Discord et IRC, liste de diffusion et Mastodon."
 ---
 <p class="lead">Une question, un bogue, une idée ? Voici où aller.</p>
 
@@ -17,7 +17,7 @@ Discutons-en ensemble avant d'en faire une demande d'évolution.
 {{< card icon="chat" title="Discuter en direct" anchor="discussions-instantanées" meta="Matrix · Discord · IRC" url="https://matrix.to/#/%23galette:matrix.org" button="Rejoindre le salon" >}}
 Pour échanger rapidement, ou simplement dire bonjour.
 {{< /card >}}
-{{< card icon="mail" title="Listes de diffusion" anchor="listes-de-discussion" meta="Utilisateurs · développement" url="https://lists.mailman3.com/postorius/lists/galette-users.mailman3.com/" button="S'abonner" >}}
+{{< card icon="mail" title="Liste de diffusion" anchor="listes-de-discussion" meta="Entraide · annonces" url="https://lists.mailman3.com/postorius/lists/galette-users.mailman3.com/" button="S'abonner" >}}
 Pour celles et ceux qui préfèrent échanger par courriel.
 {{< /card >}}
 {{< card icon="rss" title="Suivre l'actualité" anchor="réseaux-sociaux" meta="Mastodon · flux RSS" url="https://framapiaf.org/@galette" button="Suivre sur Mastodon" >}}
@@ -33,12 +33,11 @@ Les salons sont ouverts à tous et à tous les sujets. Les réponses ne sont pas
 * <span id="discord"></span>**Discord** : [le serveur Galette](https://discord.gg/98g2e3xka8).
 * <span id="irc"></span>**IRC** : `#galette` sur `irc.oftc.net`. Le salon est relié à Matrix ; sans client connecté en permanence, vous ne verrez pas les messages échangés en votre absence.
 
-## Listes de diffusion {#listes-de-discussion}
+## Liste de diffusion {#listes-de-discussion}
 
-* [galette-users](https://lists.mailman3.com/postorius/lists/galette-users.mailman3.com/) : entraide et discussions générales,
-* [galette-devel](https://lists.mailman3.com/postorius/lists/galette-devel.mailman3.com/) : sujets techniques et développement.
+[galette-users](https://lists.mailman3.com/postorius/lists/galette-users.mailman3.com/) sert à l'entraide, aux discussions générales et aux annonces de nouvelles versions.
 
-Il faut être abonné pour écrire sur une liste : depuis la page de la liste, inscrivez-vous avec votre adresse ou avec un compte Mailman. Les archives sont consultables en ligne, et vous pouvez aussi y répondre : [utilisateurs](https://lists.mailman3.com/hyperkitty/list/galette-users@mailman3.com/), [développement](https://lists.mailman3.com/hyperkitty/list/galette-devel@mailman3.com/). Les échanges antérieurs à mars 2024 se retrouvent sur [The Mail Archive](https://www.mail-archive.com/search?l=all&q=galette&a=1).
+Il faut être abonné pour écrire : depuis la page de la liste, inscrivez-vous avec votre adresse ou avec un compte Mailman. Les archives sont consultables en ligne, et vous pouvez aussi y répondre : [galette-users](https://lists.mailman3.com/hyperkitty/list/galette-users@mailman3.com/). La liste de développement, galette-devel, est fermée, mais [ses archives](https://lists.mailman3.com/hyperkitty/list/galette-devel@mailman3.com/) restent consultables. Les échanges antérieurs à mars 2024 se retrouvent sur [The Mail Archive](https://www.mail-archive.com/search?l=all&q=galette&a=1).
 
 ## Bogues et évolutions {#bogues-et-évolutions}
 
