@@ -78,6 +78,10 @@ pages.posts.recent:
   other: "Publications récentes"
 pages.posts.all:
   other: "Voir toutes les publications"
+pages.posts.more:
+  other: "Lire la suite"
+pages.posts.more_about:
+  other: " : {{ .title }}"
 pages.notfound:
   other: "Page non trouvée :'("
 pages.titles.contribute:

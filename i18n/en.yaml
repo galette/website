@@ -78,6 +78,10 @@ pages.posts.recent:
   other: "Recent posts"
 pages.posts.all:
   other: "View all posts"
+pages.posts.more:
+  other: "Read more"
+pages.posts.more_about:
+  other: ": {{ .title }}"
 pages.notfound:
   other: "Page not found :("
 pages.titles.contribute:

@@ -20,7 +20,7 @@ defaultContentLanguage = 'en'
   donate_stripe_url = 'https://donate.stripe.com/dR6bJz7mX1Na0GQ5kk'
   # donate_opencollective_url = 'https://opencollective.com/galette'
 [pagination]
-  pagerSize = 5
+  pagerSize = 10
 
 [server]
   port = 1313
