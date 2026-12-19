@@ -18,6 +18,12 @@
   {{- $order := slice "done" "progress" "planned" "hold" "idea" }}
   {{- /* Plugins named at the beginning of the title have their logo */ -}}
   {{- $logos := dict "Activities" "activities" "Auto" "auto" "Events" "events" "Maps" "maps" "Objects lend" "objectslend" "OAuth2" "oauth2" }}
+  {{- /* Icon of a version: plaster for maintenance, oven for major versions, hourglass when there is no number yet */ -}}
+  {{- $icon := newScratch }}
+  {{- with $data }}{{ range .upcoming }}
+  {{- $icon.SetInMap "icons" .name (cond .maintenance "fix" (cond (gt (len (findRE `^[0-9]` .name)) 0) "oven" "later")) }}
+  {{- end }}{{ end }}
+  {{- $icons := $icon.Get "icons" }}
   <article class="roadmap">
     <div class="content">
       {{ .Content }}
@@ -35,7 +41,11 @@
         </a>
         {{- range $index, $version := $upcoming }}
         <a class="roadmap-stop" href="#v-{{ .name | urlize }}">
-          {{ partial "roadmap-biscuit.html" (dict "id" (printf "t-%d" $index) "progress" .progress "text" (cond .maintenance "fix" (cond (ne .progress nil) (printf "%v%%" .progress) "…"))) }}
+          {{- if eq .progress nil }}
+          <img class="roadmap-biscuit" src="{{ printf "assets/images/icons/%s.svg" (index $icons .name) | relURL }}" alt="" width="64" height="64">
+          {{- else }}
+          {{ partial "roadmap-biscuit.html" (dict "id" (printf "t-%d" $index) "progress" .progress "text" (printf "%v%%" .progress)) }}
+          {{- end }}
           <span class="roadmap-vname">{{ partial "roadmap-label" .name }}</span>
           <span class="roadmap-vlabel">{{ partial "roadmap-label" .description }}</span>
         </a>
@@ -45,6 +55,7 @@
       {{- range $version := $upcoming }}
       <section class="roadmap-release" id="v-{{ .name | urlize }}" aria-labelledby="v-{{ .name | urlize }}-title">
         <div class="roadmap-head">
+          <img src="{{ printf "assets/images/icons/%s.svg" (index $icons .name) | relURL }}" alt="" width="64" height="64">
           <h2 id="v-{{ .name | urlize }}-title">{{ partial "roadmap-label" .name }}</h2>
           <p>{{ partial "roadmap-label" .description }}</p>
           {{- if ne .progress nil }}
