@@ -4,7 +4,7 @@ description: "Galette is free and open source membership management software for
 ---
 <p class="lead">Galette is a web application to manage the members of associations, written in PHP, relying on a <a href="https://mariadb.org">MariaDB</a> or <a href="https://postgresql.org">PostgreSQL</a> database.</p>
 
-{{< cards level="2" >}}
+{{< cards level="2" class="three" >}}
 {{< card icon="scale" title="Free software" meta="GPL licence" >}}
 Anyone can use, study, change and redistribute it under the terms of the [GPL licence](https://www.gnu.org/licenses/quick-guide-gplv3.html).
 {{< /card >}}
@@ -20,9 +20,9 @@ The name is a French acronym for “Gestionnaire d'Adhérents en Ligne Extrêmem
 
 ## What Galette does
 
-From the start, Galette has focused on managing members and their membership fees. Accounting, for instance, was left out: too far from that goal, and too heavy to develop and maintain. [Why Galette?]({{< ref "why" >}}) explains this choice.
+Managing members and their membership fees, not accounting: [Why Galette?]({{< ref "why" >}}) explains this choice. The core stays generic, and more specific needs are covered by [plugins]({{< ref "plugins" >}}).
 
-Core features aim to be generic, to suit as many associations as possible. More specific needs are covered by [plugins]({{< ref "plugins" >}}): {{< doclink path="plugins/auto.html" >}}run a car club{{< /doclink >}}, {{< doclink path="plugins/objectslend.html" >}}lend equipment{{< /doclink >}}… Have a feature idea? Suggest it on [GitHub Discussions]({{% param "galette_discussions_url" %}}), or [help build it]({{< ref "contribute" >}}).
+Have a feature idea? Suggest it on [ideas.galette.eu](https://ideas.galette.eu), or [help build it]({{< ref "contribute" >}}).
 
 ## Releases and support
 

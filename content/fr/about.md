@@ -5,7 +5,7 @@ description: "Galette, logiciel libre de gestion des adhérents pour les associa
 ---
 <p class="lead">Galette est une application web de gestion des adhérents pour les associations, écrite en PHP, qui s'appuie sur une base <a href="https://mariadb.org">MariaDB</a> ou <a href="https://postgresql.org">PostgreSQL</a>.</p>
 
-{{< cards level="2" >}}
+{{< cards level="2" class="three" >}}
 {{< card icon="scale" title="Libre" meta="Licence GPL" >}}
 Chacun peut l'utiliser, l'étudier, le modifier et le redistribuer selon les termes de la [licence GPL](https://www.gnu.org/licenses/quick-guide-gplv3.fr.html).
 {{< /card >}}
@@ -21,9 +21,9 @@ Le nom est un acronyme : « Gestionnaire d'Adhérents en Ligne Extrêmement Tara
 
 ## Ce que fait Galette
 
-Depuis le début, Galette se concentre sur la gestion des adhérents et des cotisations. La comptabilité, par exemple, a été écartée : trop loin de cet objectif, et trop lourde à développer et à maintenir. [Pourquoi Galette ?]({{< ref "why" >}}) détaille ce choix.
+La gestion des adhérents et des cotisations, et pas la comptabilité : [Pourquoi Galette ?]({{< ref "why" >}}) explique ce choix. Le cœur reste générique, et les besoins plus spécifiques passent par des [plugins]({{< ref "plugins" >}}).
 
-Les fonctionnalités du cœur se veulent génériques, pour convenir au plus grand nombre. Les besoins plus spécifiques passent par des [plugins]({{< ref "plugins" >}}) : {{< doclink path="plugins/auto.html" >}}gérer un club automobile{{< /doclink >}}, {{< doclink path="plugins/objectslend.html" >}}prêter du matériel{{< /doclink >}}… Une idée de fonctionnalité ? Proposez-la sur les [GitHub Discussions]({{% param "galette_discussions_url" %}}), ou [contribuez]({{< ref "contribute" >}}) à son développement.
+Une idée de fonctionnalité ? Proposez-la sur [ideas.galette.eu](https://ideas.galette.eu), ou [contribuez]({{< ref "contribute" >}}) à son développement.
 
 ## Versions et support
 
