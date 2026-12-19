@@ -17,7 +17,7 @@ The objective was to port the Galette website while preserving its original desi
 
 ### 2. Layout & Design
 - **Base Structure:** Defined in `layouts/_default/baseof.html`.
-- **CSS Architecture:** Uses SASS (`assets/sass/`). Main entry point is `main.scss`, which imports modular files from `galette/`.
+- **CSS Architecture:** Uses SASS (`assets/sass/`). Main entry point is `theme.scss`, which imports modular files from `theme/`.
 - **Known Fixes:**
     - Removed redundant `<body>` tags in partials that were breaking the layout.
     - Simplified CSS selectors (removed strict `body >` children) to accommodate Hugo's generated HTML structure.
