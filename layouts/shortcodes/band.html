@@ -1,6 +1,9 @@
-{{- /* A band of the home page. Params: title, id, color (yellow or grey, black when missing), list (class of the list) */ -}}
+{{- /* A band of a presentation page. Params: title, id, color (yellow or grey, black when missing), list (class of the list), text (under the title, optional) */ -}}
 <section class="band{{ with .Get "color" }} {{ . }}{{ end }}" id="{{ .Get "id" }}" aria-labelledby="{{ .Get "id" }}-title"><div class="in">
 <h2 id="{{ .Get "id" }}-title">{{ .Get "title" }}</h2>
+{{- with .Get "text" }}
+<p class="intro">{{ . }}</p>
+{{- end }}
 <ul class="{{ .Get "list" }}">
 {{ .Inner }}
 </ul>

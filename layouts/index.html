@@ -2,18 +2,7 @@
 <header class="band yellow hero">
   <img class="biscuit" src="{{ "assets/images/biscuit.svg" | relURL }}" alt="" width="440" height="432">
   <div class="in">
-    <div class="top">
-      <nav id="main-menu" aria-label="{{ i18n "menus.main" }}">
-        <a href="{{ .RelPermalink }}" aria-current="page">{{ i18n "menus.home" }}</a>
-        <a href="#features">{{ i18n "menus.features" }}</a>
-        <a href="{{ relref . "plugins" }}">{{ i18n "menus.plugins" }}</a>
-        <a href="{{ .Site.Params.galette_doc_url }}/{{ .Lang }}/master/">{{ i18n "menus.doc" }}</a>
-        <a href="{{ "posts" | relLangURL }}/">{{ i18n "menus.posts" }}</a>
-        <a href="{{ relref . "contribute" }}">{{ i18n "menus.contribute" }}</a>
-        <a href="{{ relref . "contact" }}">{{ i18n "menus.contact" }}</a>
-      </nav>
-      {{ partial "languages.html" . }}
-    </div>
+    {{ partial "top.html" . }}
     <div class="two">
       <div>
         <p class="name">Galette</p>
