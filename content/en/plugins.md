@@ -11,10 +11,10 @@ description: "Extend Galette, free and open source association management softwa
 ## Online payment
 
 {{< cards class="two-cols" >}}
-{{< card icon="card" title="HelloAsso" url="https://galette-plugins.github.io/plugin-helloasso/" button="Plugin website" >}}
+{{< card logo="helloasso" title="HelloAsso" url="https://galette-plugins.github.io/plugin-helloasso/" button="Plugin website" >}}
 Membership fees and donations paid through HelloAsso, the payment platform for French associations; the contribution is recorded as soon as the payment is validated.
 {{< /card >}}
-{{< card icon="card" title="Stripe" url="https://galette-plugins.github.io/plugin-stripe/" button="Plugin website" >}}
+{{< card logo="stripe" title="Stripe" url="https://galette-plugins.github.io/plugin-stripe/" button="Plugin website" >}}
 The same principle with Stripe, for membership fees and donations.
 {{< /card >}}
 {{< /cards >}}
@@ -22,10 +22,10 @@ The same principle with Stripe, for membership fees and donations.
 ## Activities and events
 
 {{< cards class="two-cols" >}}
-{{< card icon="calendar" title="Events" url="https://galette-plugins.github.io/plugin-events/" button="Plugin website" >}}
+{{< card logo="events" title="Events" url="https://galette-plugins.github.io/plugin-events/" button="Plugin website" >}}
 Organize events and manage your members' bookings.
 {{< /card >}}
-{{< card icon="checklist" title="Activities" url="https://galette-plugins.github.io/plugin-activities/" button="Plugin website" >}}
+{{< card logo="activities" title="Activities" url="https://galette-plugins.github.io/plugin-activities/" button="Plugin website" >}}
 Manage the association's activities and members' subscriptions to each of them.
 {{< /card >}}
 {{< /cards >}}
@@ -33,10 +33,10 @@ Manage the association's activities and members' subscriptions to each of them.
 ## Equipment and vehicles
 
 {{< cards class="two-cols" >}}
-{{< card icon="package" title="ObjectsLend" url="https://galette-plugins.github.io/plugin-objectslend/" button="Plugin website" >}}
+{{< card logo="objectslend" title="ObjectsLend" url="https://galette-plugins.github.io/plugin-objectslend/" button="Plugin website" >}}
 Lend and rent equipment to members, keeping track of who borrowed what.
 {{< /card >}}
-{{< card icon="car" title="Auto" url="https://galette-plugins.github.io/plugin-auto/" button="Plugin website" >}}
+{{< card logo="auto" title="Auto" url="https://galette-plugins.github.io/plugin-auto/" button="Plugin website" >}}
 For car clubs: the vehicles of each member and their history.
 {{< /card >}}
 {{< /cards >}}
@@ -44,13 +44,13 @@ For car clubs: the vehicles of each member and their history.
 ## Members map, single sign-on and legal notices
 
 {{< cards >}}
-{{< card icon="pin" title="Maps" url="https://galette-plugins.github.io/plugin-maps/" button="Plugin website" >}}
+{{< card logo="maps" title="Maps" url="https://galette-plugins.github.io/plugin-maps/" button="Plugin website" >}}
 A map of the members who agreed to appear on it, on OpenStreetMap: no API key, self-hostable.
 {{< /card >}}
-{{< card icon="key" title="OAuth2" url="https://galette-plugins.github.io/plugin-oauth2/" button="Plugin website" >}}
+{{< card logo="oauth2" title="OAuth2" url="https://galette-plugins.github.io/plugin-oauth2/" button="Plugin website" >}}
 Your members log in to your other tools (Nextcloud, Flarum…) with their Galette account: access follows the membership.
 {{< /card >}}
-{{< card icon="file" title="LegalNotices" url="https://galette-plugins.github.io/plugin-legalnotices/" button="Plugin website" >}}
+{{< card logo="legalnotices" title="LegalNotices" url="https://galette-plugins.github.io/plugin-legalnotices/" button="Plugin website" >}}
 Legal notices pages, and cookies consent if you integrate external services.
 {{< /card >}}
 {{< /cards >}}

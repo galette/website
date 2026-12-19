@@ -11,10 +11,10 @@ description: "Étendez Galette, logiciel libre de gestion d'association, avec se
 ## Paiement en ligne
 
 {{< cards class="two-cols" >}}
-{{< card icon="card" title="HelloAsso" url="https://galette-plugins.github.io/plugin-helloasso/" button="Site du plugin" >}}
+{{< card logo="helloasso" title="HelloAsso" url="https://galette-plugins.github.io/plugin-helloasso/" button="Site du plugin" >}}
 Cotisations et dons payés par HelloAsso, la plateforme des associations françaises ; la contribution est enregistrée dès le paiement validé.
 {{< /card >}}
-{{< card icon="card" title="Stripe" url="https://galette-plugins.github.io/plugin-stripe/" button="Site du plugin" >}}
+{{< card logo="stripe" title="Stripe" url="https://galette-plugins.github.io/plugin-stripe/" button="Site du plugin" >}}
 Le même principe avec Stripe, pour les cotisations et les dons.
 {{< /card >}}
 {{< /cards >}}
@@ -22,10 +22,10 @@ Le même principe avec Stripe, pour les cotisations et les dons.
 ## Activités et événements
 
 {{< cards class="two-cols" >}}
-{{< card icon="calendar" title="Events" url="https://galette-plugins.github.io/plugin-events/" button="Site du plugin" >}}
+{{< card logo="events" title="Events" url="https://galette-plugins.github.io/plugin-events/" button="Site du plugin" >}}
 Organisez des événements et gérez les réservations de vos adhérents.
 {{< /card >}}
-{{< card icon="checklist" title="Activities" url="https://galette-plugins.github.io/plugin-activities/" button="Site du plugin" >}}
+{{< card logo="activities" title="Activities" url="https://galette-plugins.github.io/plugin-activities/" button="Site du plugin" >}}
 Gérez les activités de l'association et les inscriptions des adhérents à chacune d'elles.
 {{< /card >}}
 {{< /cards >}}
@@ -33,10 +33,10 @@ Gérez les activités de l'association et les inscriptions des adhérents à cha
 ## Matériel et véhicules
 
 {{< cards class="two-cols" >}}
-{{< card icon="package" title="ObjectsLend" url="https://galette-plugins.github.io/plugin-objectslend/" button="Site du plugin" >}}
+{{< card logo="objectslend" title="ObjectsLend" url="https://galette-plugins.github.io/plugin-objectslend/" button="Site du plugin" >}}
 Prêt et location de matériel aux adhérents, avec le suivi de qui a emprunté quoi.
 {{< /card >}}
-{{< card icon="car" title="Auto" url="https://galette-plugins.github.io/plugin-auto/" button="Site du plugin" >}}
+{{< card logo="auto" title="Auto" url="https://galette-plugins.github.io/plugin-auto/" button="Site du plugin" >}}
 Pour les clubs automobiles : les véhicules de chaque adhérent et leur historique.
 {{< /card >}}
 {{< /cards >}}
@@ -44,13 +44,13 @@ Pour les clubs automobiles : les véhicules de chaque adhérent et leur historiq
 ## Carte des adhérents, connexion unique et mentions légales
 
 {{< cards >}}
-{{< card icon="pin" title="Maps" url="https://galette-plugins.github.io/plugin-maps/" button="Site du plugin" >}}
+{{< card logo="maps" title="Maps" url="https://galette-plugins.github.io/plugin-maps/" button="Site du plugin" >}}
 Une carte des adhérents qui ont accepté d'y figurer, sur OpenStreetMap : sans clé d'API, auto-hébergeable.
 {{< /card >}}
-{{< card icon="key" title="OAuth2" url="https://galette-plugins.github.io/plugin-oauth2/" button="Site du plugin" >}}
+{{< card logo="oauth2" title="OAuth2" url="https://galette-plugins.github.io/plugin-oauth2/" button="Site du plugin" >}}
 Vos adhérents se connectent avec leur compte Galette à vos autres outils (Nextcloud, Flarum…) : l'accès suit l'adhésion.
 {{< /card >}}
-{{< card icon="file" title="LegalNotices" url="https://galette-plugins.github.io/plugin-legalnotices/" button="Site du plugin" >}}
+{{< card logo="legalnotices" title="LegalNotices" url="https://galette-plugins.github.io/plugin-legalnotices/" button="Site du plugin" >}}
 Des pages de mentions légales, et la gestion du consentement aux cookies si vous intégrez des services externes.
 {{< /card >}}
 {{< /cards >}}

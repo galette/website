@@ -1,6 +1,6 @@
 {{- /*
   A card: contribute ways, contact channels, features…
-  Params: img + alt (optional screenshot), icon, title, meta, anchor (detailed section, optional), url or page (main action as a URL or a page reference, optional), button (action label)
+  Params: img + alt (optional screenshot), icon (or logo, for a plugin), title, meta, anchor (detailed section, optional), url or page (main action as a URL or a page reference, optional), button (action label)
 */ -}}
 {{- $url := .Get "url" -}}
 {{- with .Get "page" }}{{ $url = relref $.Page . }}{{ end -}}
@@ -11,9 +11,13 @@
   <img class="card-img" src="{{ . }}" alt="{{ $.Get "alt" }}" loading="lazy">
   {{- end }}
   <div class="card-header">
+    {{- with .Get "logo" }}
+    <img class="card-logo" src="{{ printf "assets/images/plugins/%s.svg" . | relURL }}" alt="" width="64" height="64">
+    {{- else }}
     <div class="card-icon" aria-hidden="true">
       {{ partial "icon.html" (.Get "icon") }}
     </div>
+    {{- end }}
     <h{{ $level }} class="card-title">{{ with .Get "anchor" }}<a href="#{{ . }}">{{ $.Get "title" }}</a>{{ else }}{{ .Get "title" }}{{ end }}</h{{ $level }}>
   </div>
   {{- with .Get "meta" }}
