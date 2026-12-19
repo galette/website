@@ -1,0 +1,14 @@
+{{- /* Links at the top of the presentation pages: home page, and pages with the layout "landing" */ -}}
+{{- $home := .Site.Home.RelPermalink -}}
+<div class="top">
+  <nav id="main-menu" aria-label="{{ i18n "menus.main" }}">
+    <a href="{{ $home }}"{{ if .IsHome }} aria-current="page"{{ end }}>{{ i18n "menus.home" }}</a>
+    <a href="{{ if not .IsHome }}{{ $home }}{{ end }}#features">{{ i18n "menus.features" }}</a>
+    <a href="{{ relref . "plugins" }}">{{ i18n "menus.plugins" }}</a>
+    <a href="{{ .Site.Params.galette_doc_url }}/{{ .Lang }}/master/">{{ i18n "menus.doc" }}</a>
+    <a href="{{ "posts" | relLangURL }}/">{{ i18n "menus.posts" }}</a>
+    <a href="{{ relref . "contribute" }}">{{ i18n "menus.contribute" }}</a>
+    <a href="{{ relref . "contact" }}">{{ i18n "menus.contact" }}</a>
+  </nav>
+  {{ partial "languages.html" . }}
+</div>

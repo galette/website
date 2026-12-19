@@ -1,0 +1,11 @@
+{{- /* Last band of a presentation page: text, main button (url, button) and link to a page (page, anchor, link). Params: id, title */ -}}
+<section class="band yellow" aria-labelledby="{{ .Get "id" }}"><div class="in comm">
+<div>
+<h2 id="{{ .Get "id" }}">{{ .Get "title" }}</h2>
+<p class="intro">{{ .Inner | markdownify }}</p>
+</div>
+<div class="go">
+<a class="btn" href="{{ .Get "url" }}">{{ .Get "button" }}</a>
+<a class="btn alt" href="{{ relref .Page (.Get "page") }}{{ with .Get "anchor" }}#{{ . }}{{ end }}">{{ .Get "link" }}</a>
+</div>
+</div></section>

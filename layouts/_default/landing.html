@@ -1,0 +1,14 @@
+{{- /* Presentation page made of bands, as the home page. Front matter: layout: landing, and intro (text under the title) */ -}}
+{{ define "home" }}
+<header class="band yellow hero">
+  <img class="biscuit" src="{{ "assets/images/biscuit.svg" | relURL }}" alt="" width="440" height="432">
+  <div class="in">
+    {{ partial "top.html" . }}
+    <h1>{{ .Title }}</h1>
+    <p class="intro">{{ .Params.intro | markdownify }}</p>
+  </div>
+</header>
+<main id="content" tabindex="-1">
+  {{ .Content }}
+</main>
+{{ end }}
