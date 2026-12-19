@@ -3,10 +3,8 @@
   <article class="h-entry post-item" id="{{ partial "post-id.html" . | strings.TrimSpace }}">
     <h2 class="p-name"><a href="{{ .RelPermalink }}" class="u-url">{{ .Title }}</a></h2>
     <p class="post-meta">{{ partial "post-meta.html" . }}</p>
-    <div class="p-summary post-excerpt">
-      {{ .Content }}
-    </div>
-    {{ partial "share.html" . }}
+    <p class="p-summary">{{ or .Description (.Summary | plainify | truncate 180) }}</p>
+    <a class="post-more" href="{{ .RelPermalink }}">{{ i18n "pages.posts.more" }}<span class="sr-only">{{ i18n "pages.posts.more_about" (dict "title" .Title) }}</span></a>
   </article>
   {{- end }}
   {{ partial "pagination.html" . }}
