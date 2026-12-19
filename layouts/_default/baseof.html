@@ -8,9 +8,7 @@
     {{ partial "footer.html" . }}
   </body>
   {{- else }}
-  {{- /* Contents of the page, when it has several headings */ -}}
-  {{- $toc := "" }}
-  {{- if .IsPage }}{{ if ge (len (findRE `<a href="#` .TableOfContents)) 2 }}{{ $toc = .TableOfContents }}{{ end }}{{ end }}
+  {{- $toc := trim (partial "toc.html" .) "\n " }}
   <body>
     <a class="skip" href="#content">{{ i18n "global.skip" }}</a>
     {{ partial "bar.html" . }}
@@ -24,7 +22,7 @@
       <nav class="side toc" aria-label="{{ i18n "global.on_this_page" }}">
         <details open>
           <summary>{{ i18n "global.on_this_page" }}</summary>
-          {{ . }}
+          {{ . | safeHTML }}
         </details>
       </nav>
       {{- end }}

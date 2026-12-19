@@ -1,6 +1,6 @@
 {{ define "main" }}
   {{- range .Paginator.Pages }}
-  <article class="h-entry post-item">
+  <article class="h-entry post-item" id="{{ partial "post-id.html" . | strings.TrimSpace }}">
     <h2 class="p-name"><a href="{{ .RelPermalink }}" class="u-url">{{ .Title }}</a></h2>
     <p class="post-meta">{{ partial "post-meta.html" . }}</p>
     <div class="p-summary post-excerpt">
