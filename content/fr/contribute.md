@@ -65,12 +65,3 @@ Pas besoin non plus de maîtriser le format de la documentation : proposez votre
 Avant de vous lancer, venez en parler sur les [canaux de discussion]({{< ref "contact" >}}) ou les [GitHub Discussions]({{% param "galette_discussions_url" %}}) : vous saurez si la fonctionnalité a sa place dans Galette et comment l'aborder. Les plugins, souvent assez simples, sont une bonne porte d'entrée, mais les contributions au cœur sont tout aussi bienvenues.
 
 Le code de Galette, des plugins, de la documentation et du site est sur [GitHub](https://github.com/galette) ; les pull requests y sont relues par l'équipe. Toutes les informations utiles pour démarrer sont dans {{< doclink path="source_code.html" branch="develop" >}}la documentation du code source{{< /doclink >}}.
-
-## Faire un don {#donate}
-
-Galette est gratuit, sans version payante ni publicité. Les dons financent le temps consacré à son développement et à sa maintenance, le matériel, et l'hébergement des services du projet (démo, nightly, listes).
-
-* [Faire un don par carte bancaire]({{% param "donate_stripe_url" %}}) via Stripe (des frais de transaction s'appliquent)
-* pour un virement, un chèque ou un autre moyen, [contactez-nous]({{< ref "contact" >}})
-
-Merci pour votre soutien !

@@ -64,12 +64,3 @@ You don't need to know the documentation format either: propose your text on [Gi
 Before you start, come and talk about it on the [communication channels]({{< ref "contact" >}}) or on [GitHub Discussions]({{% param "galette_discussions_url" %}}): you will know whether the feature fits in Galette and how to approach it. Plugins, often quite simple, are a good starting point, but contributions to the core are just as welcome.
 
 The code of Galette, its plugins, documentation and website lives on [GitHub](https://github.com/galette), where pull requests are reviewed by the team. Everything you need to get started is in the {{< doclink path="source_code.html" branch="develop" >}}source code documentation{{< /doclink >}}.
-
-## Make a donation {#donate}
-
-Galette is free, with no paid edition and no ads. Donations pay for the time spent developing and maintaining it, for hardware, and for hosting the project services (demo, nightly builds, mailing lists).
-
-* [Donate by card]({{% param "donate_stripe_url" %}}) through Stripe (transaction fees apply)
-* for a bank transfer, a check or any other way, [get in touch]({{< ref "contact" >}})
-
-Thank you for your support!

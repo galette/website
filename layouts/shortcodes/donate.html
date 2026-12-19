@@ -2,7 +2,7 @@
   Donation banner. The Open Collective button only shows once
   params.donate_opencollective_url is set in hugo.toml.
 */ -}}
-<aside class="donate-banner" aria-labelledby="donate-banner-title">
+<aside id="donate" class="donate-banner" aria-labelledby="donate-banner-title">
   <div class="donate-banner-icon" aria-hidden="true">
     {{ partial "icon.html" "heart" }}
   </div>
@@ -16,6 +16,6 @@
     {{- with .Site.Params.donate_opencollective_url }}
     <a class="donate-button secondary" href="{{ . }}">{{ i18n "pages.contribute.donate.recurring" }}</a>
     {{- end }}
-    <a class="donate-more" href="#donate">{{ i18n "pages.contribute.donate.more" }}</a>
+    <a class="donate-more" href="{{ relref .Page "contact" }}">{{ i18n "pages.contribute.donate.more" }}</a>
   </div>
 </aside>
