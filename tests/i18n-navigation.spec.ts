@@ -80,7 +80,11 @@ const pagesFR = [
 // Menus identifiers to test (except tracker and demo). The presentation pages have a shorter menu.
 const mainMenuItems = ['home', 'about', 'history', 'posts', 'contribute', 'contact'];
 const landingMenuItems = ['home', 'features', 'plugins', 'posts', 'contribute', 'contact'];
-const menuItems = (url: string) => (['/', '/fr/', '/why-galette/', '/fr/pourquoi-galette/'].includes(url) ? landingMenuItems : mainMenuItems);
+const landingPages = [
+  '/', '/why-galette/', '/membership-management/', '/membership-fees-management/', '/member-communication/',
+  '/fr/', '/fr/pourquoi-galette/', '/fr/gestion-des-adherents/', '/fr/gestion-des-cotisations/', '/fr/communication-adherents/',
+];
+const menuItems = (url: string) => (landingPages.includes(url) ? landingMenuItems : mainMenuItems);
 
 // ==============================================================================
 // Tests for EN pages (no language prefix)
