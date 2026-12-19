@@ -1,6 +1,6 @@
 ---
 title: "Contact"
-description: "How to reach the Galette community: GitHub Discussions for questions, where to report bugs and ideas, Matrix, Discord and IRC chat rooms, mailing lists and Mastodon."
+description: "How to reach the Galette community: GitHub Discussions for questions, where to report bugs and ideas, Matrix, Discord and IRC chat rooms, mailing list and Mastodon."
 ---
 <p class="lead">A question, a bug, an idea? Here is where to go.</p>
 
@@ -17,7 +17,7 @@ Let's talk it through before turning it into a feature request.
 {{< card icon="chat" title="Chat live" anchor="instant-messaging" meta="Matrix · Discord · IRC" url="https://matrix.to/#/%23galette:matrix.org" button="Join the room" >}}
 For quick exchanges, or just to say hello.
 {{< /card >}}
-{{< card icon="mail" title="Mailing lists" anchor="mailing-lists" meta="Users · development" url="https://lists.mailman3.com/postorius/lists/galette-users.mailman3.com/" button="Subscribe" >}}
+{{< card icon="mail" title="Mailing list" anchor="mailing-lists" meta="Help · announcements" url="https://lists.mailman3.com/postorius/lists/galette-users.mailman3.com/" button="Subscribe" >}}
 For those who prefer to talk by email.
 {{< /card >}}
 {{< card icon="rss" title="Follow the news" anchor="social-networks" meta="Mastodon · RSS feed" url="https://framapiaf.org/@galette" button="Follow on Mastodon" >}}
@@ -33,12 +33,11 @@ The rooms are open to everyone and every topic. Answers are not always instant: 
 * <span id="discord"></span>**Discord**: [the Galette server](https://discord.gg/98g2e3xka8).
 * <span id="irc"></span>**IRC**: `#galette` on `irc.oftc.net`. The channel is bridged with Matrix; without a client that stays connected, you won't see messages sent while you were away.
 
-## Mailing lists {#mailing-lists}
+## Mailing list {#mailing-lists}
 
-* [galette-users](https://lists.mailman3.com/postorius/lists/galette-users.mailman3.com/): help and general discussions,
-* [galette-devel](https://lists.mailman3.com/postorius/lists/galette-devel.mailman3.com/): technical and development topics.
+[galette-users](https://lists.mailman3.com/postorius/lists/galette-users.mailman3.com/) is for help, general discussions and release announcements.
 
-You must be subscribed to post on a list: from the list page, subscribe with your email address or a Mailman account. Archives are online, and you can reply from there too: [users](https://lists.mailman3.com/hyperkitty/list/galette-users@mailman3.com/), [development](https://lists.mailman3.com/hyperkitty/list/galette-devel@mailman3.com/). Discussions older than March 2024 are on [The Mail Archive](https://www.mail-archive.com/search?l=all&q=galette&a=1).
+You must be subscribed to post: from the list page, subscribe with your email address or a Mailman account. Archives are online, and you can reply from there too: [galette-users](https://lists.mailman3.com/hyperkitty/list/galette-users@mailman3.com/). The development list, galette-devel, is closed, but [its archives](https://lists.mailman3.com/hyperkitty/list/galette-devel@mailman3.com/) are still available. Discussions older than March 2024 are on [The Mail Archive](https://www.mail-archive.com/search?l=all&q=galette&a=1).
 
 ## Bugs and feature requests {#bugs-and-feature-requests}
 
