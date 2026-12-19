@@ -11,12 +11,11 @@ document.querySelectorAll('.pick details').forEach((list) => {
   });
 });
 
-/* Light or dark: as the visitor's system, until they choose. The name of the button says what a click gives. */
+/* Dark, until the visitor chooses light. The name of the button says what a click gives. */
 const button = document.getElementById('theme');
 if (button) {
   const root = document.documentElement;
-  const system = matchMedia('(prefers-color-scheme: dark)');
-  const isDark = () => (root.dataset.theme ? root.dataset.theme === 'dark' : system.matches);
+  const isDark = () => root.dataset.theme !== 'light';
   const name = () => {
     button.title = isDark() ? button.dataset.light : button.dataset.dark;
     button.setAttribute('aria-label', button.title);
@@ -26,7 +25,6 @@ if (button) {
     try { localStorage.setItem('doc-theme', root.dataset.theme); } catch (e) { /* private browsing */ }
     name();
   });
-  system.addEventListener('change', name);
   name();
   button.hidden = false;
 }
