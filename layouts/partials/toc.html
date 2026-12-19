@@ -1,0 +1,17 @@
+{{- /* Contents of the page: versions of the roadmap, posts of the list, or headings when there are several */ -}}
+{{- if and (eq .Layout "roadmap") hugo.Data.roadmap -}}
+<ul>
+  {{- range hugo.Data.roadmap.upcoming }}
+  <li><a href="#v-{{ .name | urlize }}">{{ partial "roadmap-label" .name }}</a></li>
+  {{- end }}
+  <li><a href="#released">{{ i18n "roadmap.already_released" }}</a></li>
+</ul>
+{{- else if and .IsSection (eq .Section "posts") -}}
+<ul>
+  {{- range .Paginator.Pages }}
+  <li><a href="#{{ partial "post-id.html" . | strings.TrimSpace }}">{{ .Title }}</a></li>
+  {{- end }}
+</ul>
+{{- else if .IsPage -}}
+{{- if ge (len (findRE `<a href="#` .TableOfContents)) 2 }}{{ .TableOfContents }}{{ end -}}
+{{- end -}}
