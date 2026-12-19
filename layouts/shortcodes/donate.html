@@ -3,9 +3,7 @@
   params.donate_opencollective_url is set in hugo.toml.
 */ -}}
 <aside id="donate" class="donate-banner" aria-labelledby="donate-banner-title">
-  <div class="donate-banner-icon" aria-hidden="true">
-    {{ partial "icon.html" "heart" }}
-  </div>
+  <img class="donate-banner-icon" src="{{ "assets/images/icons/heart.svg" | relURL }}" alt="" width="64" height="64">
   <div class="donate-banner-text">
     <p id="donate-banner-title" class="donate-banner-title">{{ i18n "pages.contribute.donate.title" }}</p>
     <p>{{ i18n "pages.contribute.donate.text" }}</p>

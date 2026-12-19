@@ -11,13 +11,8 @@
   <img class="card-img" src="{{ . }}" alt="{{ $.Get "alt" }}" loading="lazy">
   {{- end }}
   <div class="card-header">
-    {{- with .Get "logo" }}
-    <img class="card-logo" src="{{ printf "assets/images/plugins/%s.svg" . | relURL }}" alt="" width="64" height="64">
-    {{- else }}
-    <div class="card-icon" aria-hidden="true">
-      {{ partial "icon.html" (.Get "icon") }}
-    </div>
-    {{- end }}
+    {{- $image := printf "icons/%s" (.Get "icon") }}{{ with .Get "logo" }}{{ $image = printf "plugins/%s" . }}{{ end }}
+    <img class="card-logo" src="{{ printf "assets/images/%s.svg" $image | relURL }}" alt="" width="64" height="64">
     <h{{ $level }} class="card-title">{{ with .Get "anchor" }}<a href="#{{ . }}">{{ $.Get "title" }}</a>{{ else }}{{ .Get "title" }}{{ end }}</h{{ $level }}>
   </div>
   {{- with .Get "meta" }}
