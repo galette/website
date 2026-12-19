@@ -77,10 +77,10 @@ const pagesFR = [
   { url: '/fr/plugins/', title: 'Plugins' },
 ];
 
-// Menus identifiers to test (except tracker and demo). The home page has a shorter menu.
+// Menus identifiers to test (except tracker and demo). The presentation pages have a shorter menu.
 const mainMenuItems = ['home', 'about', 'history', 'posts', 'contribute', 'contact'];
-const homeMenuItems = ['home', 'features', 'plugins', 'posts', 'contribute', 'contact'];
-const menuItems = (url: string) => (['/', '/fr/'].includes(url) ? homeMenuItems : mainMenuItems);
+const landingMenuItems = ['home', 'features', 'plugins', 'posts', 'contribute', 'contact'];
+const menuItems = (url: string) => (['/', '/fr/', '/why-galette/', '/fr/pourquoi-galette/'].includes(url) ? landingMenuItems : mainMenuItems);
 
 // ==============================================================================
 // Tests for EN pages (no language prefix)
