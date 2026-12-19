@@ -12,7 +12,7 @@ description: "Galette 0.7.2, première version sponsorisée, financée par l'AFU
 <p>L'AFUL et moi même sommes très heureux de vous présenter cette nouvelle mouture de Galette, qui est quelque peu particulière... Il s'agit en effet de la toute première version subventionnée.</p>
 
 
-<p><a href="http://aful.org/" hreflang="fr">L'AFUL est une association dédiée à la promotion des logiciels libres et des standards ouverts</a>.</p>
+<p><a href="https://aful.org/" hreflang="fr">L'AFUL est une association dédiée à la promotion des logiciels libres et des standards ouverts</a>.</p>
 
 
 <p>Késako une «&nbsp;Version subventionnée&nbsp;» ?<br />
@@ -29,4 +29,4 @@ Il s'agit simplement d'une version dont certains développements ont été finan
 <li>ajout d'un bouton sur le tableau de bord pour envoyer rapidement un mailing aux adhérents en retard.</li>
 </ul>
 
-<p>Lisez également <a href="http://aful.org/nouvelles/paiement-couts-developpements-galette" hreflang="fr">la nouvelle de l'AFUL sur le soutien à Galette</a> :-)</p>
+<p>Lisez également <a href="https://aful.org/nouvelles/paiement-couts-developpements-galette" hreflang="fr">la nouvelle de l'AFUL sur le soutien à Galette</a> :-)</p>

@@ -41,7 +41,7 @@ Chacune de ces versions s'est vue étoffée des fonctionnalités commandées, ma
 <p>Les plugins Auto et Maps ont également bénéficié de nouveautés qui ont été subventionnées.</p>
 
 
-<p>Il va sans dire, au vu des améliorations apportées, que ces développements bénéficient directement à la communauté. Je tiens à remercier une fois encore <a href="http://aful.org/" hreflang="fr">l'association AFUL</a>, <a href="https://france.debian.net/" hreflang="fr">l'association Debian France</a>, la société Exsequenda ainsi que <a href="http://www.leclub404.com/" hreflang="fr">l'association Club 404</a> qui ont subventionné ces versions. Il y a aussi deux particuliers qui ont subventionné des développements&nbsp;: Loïs et Roland, merci aussi à eux.</p>
+<p>Il va sans dire, au vu des améliorations apportées, que ces développements bénéficient directement à la communauté. Je tiens à remercier une fois encore <a href="https://aful.org/" hreflang="fr">l'association AFUL</a>, <a href="https://france.debian.net/" hreflang="fr">l'association Debian France</a>, la société Exsequenda ainsi que <a href="http://www.leclub404.com/" hreflang="fr">l'association Club 404</a> qui ont subventionné ces versions. Il y a aussi deux particuliers qui ont subventionné des développements&nbsp;: Loïs et Roland, merci aussi à eux.</p>
 
 
 <p>Venons-en à la partie dons. Il n'y avait aucun objectif précis, juste de permettre aux personnes ou associations qui ne peuvent ou ne souhaitent commander une fonctionnalité (ces commandes ont un coût, mine de rien) de contribuer d'une autre façon (en essayant de me motiver :p).</p>
