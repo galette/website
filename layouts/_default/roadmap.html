@@ -18,10 +18,10 @@
   {{- $order := slice "done" "progress" "planned" "hold" "idea" }}
   {{- /* Plugins named at the beginning of the title have their logo */ -}}
   {{- $logos := dict "Activities" "activities" "Auto" "auto" "Events" "events" "Maps" "maps" "Objects lend" "objectslend" "OAuth2" "oauth2" }}
-  {{- /* Icon of a version: plaster for maintenance, oven for major versions, hourglass when there is no number yet */ -}}
+  {{- /* Icon of a version: plaster for maintenance (1.4.1), oven for major versions (1.4.0), hourglass when there is no number yet */ -}}
   {{- $icon := newScratch }}
   {{- with $data }}{{ range .upcoming }}
-  {{- $icon.SetInMap "icons" .name (cond .maintenance "fix" (cond (gt (len (findRE `^[0-9]` .name)) 0) "oven" "later")) }}
+  {{- $icon.SetInMap "icons" .name (cond (findRE `^\d+\.\d+\.0$` .name | len | lt 0) "oven" (cond (findRE `^\d` .name | len | lt 0) "fix" "later")) }}
   {{- end }}{{ end }}
   {{- $icons := $icon.Get "icons" }}
   <article class="roadmap">
