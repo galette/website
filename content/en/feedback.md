@@ -5,7 +5,7 @@ description: "How to report a Galette bug or suggest a feature: where to go, whi
 ---
 <p class="lead">A bug and an idea do not go to the same place. Either way, five minutes are enough.</p>
 
-{{< cards class="two-cols" >}}
+{{< cards class="two-cols" level="2" >}}
 {{< card icon="bug" title="Report a bug" anchor="bug" meta="An error, something wrong" url="https://github.com/galette/galette/issues/new/choose" button="Open the form" >}}
 On GitHub, with a guided form. A Google account is enough to sign in.
 {{< /card >}}

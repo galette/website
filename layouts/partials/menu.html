@@ -1,0 +1,22 @@
+{{- $page := . -}}
+<nav id="main-menu" class="side menu" aria-label="{{ i18n "menus.main" }}">
+  <details open>
+    <summary>{{ i18n "menus.main" }}</summary>
+    <ul>
+      {{- range .Site.Menus.main }}
+      <li>
+        {{- if .HasChildren }}
+        <span class="menu-section">{{ i18n (printf "menus.%s" .Identifier) }}</span>
+        <ul>
+          {{- range .Children }}
+          <li>{{ partial "menu-link.html" (dict "entry" . "page" $page) }}</li>
+          {{- end }}
+        </ul>
+        {{- else }}
+        {{ partial "menu-link.html" (dict "entry" . "page" $page) }}
+        {{- end }}
+      </li>
+      {{- end }}
+    </ul>
+  </details>
+</nav>

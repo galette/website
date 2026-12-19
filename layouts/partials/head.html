@@ -2,12 +2,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {{ partial "seo/metatags" . }}
-  {{ $css := resources.Get "sass/main.scss" | css.Sass (dict "transpiler" "dartsass" "includePaths" (slice "assets/sass")) | resources.Minify }}
-  {{/* Unfingerprinted copy at a stable path, for pages outside Hugo (download listing theme) */}}
-  {{ $css.Publish }}
-  {{ $style := $css | resources.Fingerprint }}
+  {{- /* Former stylesheet, at a stable path: the theme of the download listing loads it */ -}}
+  {{- $options := dict "transpiler" "dartsass" "includePaths" (slice "assets/sass") }}
+  {{- (resources.Get "sass/main.scss" | css.Sass $options | resources.Minify).Publish }}
+  {{- $style := resources.Get "sass/theme.scss" | css.Sass $options | resources.Minify | resources.Fingerprint }}
   <link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}">
+  {{- if not .IsHome }}
+  {{- /* Before the page is drawn, so that it does not flash in the other theme */}}
+  <script>try{const t=localStorage.getItem('doc-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
   <link rel="stylesheet" href="{{ "assets/js/fancybox/jquery.fancybox.min.css" | relURL }}">
+  {{- end }}
+  {{- $js := resources.Get "js/theme.js" | resources.Minify | resources.Fingerprint }}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
   <link type="application/atom+xml" rel="alternate" href="{{ "feed.xml" | relLangURL }}" title="Galette">
   <link rel="apple-touch-icon" href="{{ "assets/images/favicon.png" | relURL }}">
   <link rel="icon" type="image/png" href="{{ "assets/images/favicon.png" | relURL }}">

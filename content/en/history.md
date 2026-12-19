@@ -3,8 +3,6 @@ title: "History"
 slug: "history"
 description: "The history of Galette, free membership management software born in 2003 at ALDIL, the Lyon LUG: key milestones, the founding email, where the name comes from, and a few fortunes."
 ---
-{{< toc >}}
-
 Galette was born from a very practical need: an association in Lyon, France, looking for a way to manage its members. More than twenty years later, here is how it got there.
 
 ## Key milestones

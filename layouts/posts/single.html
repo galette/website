@@ -1,51 +1,24 @@
 {{ define "main" }}
-<article class="post">
-  <header class="post-header">
+  <article class="post">
     <p class="post-meta">
-      {{- if .Params.tags -}}
-        {{- if reflect.IsSlice .Params.tags -}}
-          {{- range .Params.tags -}}
-            {{- $tagKey := printf "tags.%s" . -}}
-            {{- $translated := i18n $tagKey -}}
-            <span class="tag {{ . }}">{{ if $translated }}{{ $translated }}{{ else }}{{ . }}{{ end }}</span>
-          {{- end -}}
-        {{- else -}}
-          {{- $tagKey := printf "tags.%s" .Params.tags -}}
-          {{- $translated := i18n $tagKey -}}
-          <span class="tag {{ .Params.tags }}">{{ if $translated }}{{ $translated }}{{ else }}{{ .Params.tags }}{{ end }}</span>
-        {{- end -}}
-      {{- end }}
-      <time datetime="{{ .Date.Format "2006-01-02" }}">
-        {{ .Date.Format (i18n "global.date_format") }}
-      </time>
+      {{ partial "post-meta.html" . }}
       {{- with .Params.author | default .Site.Params.author }}
-        • <span>{{ . }}</span>
+      <span>{{ . }}</span>
       {{- end }}
     </p>
-  </header>
-
-  <div class="post-content">
-    {{ .Content }}
-  </div>
-
-  {{ partial "share.html" . }}
-
-  {{- $nextPage := .NextInSection -}}
-  {{- $prevPage := .PrevInSection -}}
-  {{- if or $nextPage $prevPage }}
-  <footer class="posts-navigation">
-    <nav>
-      {{- if $prevPage }}
-        <a href="{{ $prevPage.RelPermalink }}" title="{{ i18n "global.prevpost" }}">« {{ $prevPage.Title }}</a>
-      {{- end }}
-      {{- if and $prevPage $nextPage }} - {{ end }}
-      {{- if $nextPage }}
-        <a href="{{ $nextPage.RelPermalink }}" title="{{ i18n "global.nextpost" }}">{{ $nextPage.Title }} »</a>
-      {{- end }}
-    </nav>
-  </footer>
+    <div class="post-content">
+      {{ .Content }}
+    </div>
+    {{ partial "share.html" . }}
+  </article>
+  {{- if or .PrevInSection .NextInSection }}
+  <nav class="turn" aria-label="{{ i18n "global.neighbours" }}">
+    {{- with .PrevInSection }}
+    <a rel="prev" href="{{ .RelPermalink }}"><span>{{ i18n "global.prev_label" }}</span>{{ .Title }}</a>
+    {{- end }}
+    {{- with .NextInSection }}
+    <a rel="next" class="next" href="{{ .RelPermalink }}"><span>{{ i18n "global.next_label" }}</span>{{ .Title }}</a>
+    {{- end }}
+  </nav>
   {{- end }}
-</article>
 {{ end }}
-
-

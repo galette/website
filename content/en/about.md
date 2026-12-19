@@ -4,7 +4,7 @@ description: "Galette is free and open source membership management software for
 ---
 <p class="lead">Galette is a web application to manage the members of associations, written in PHP, relying on a <a href="https://mariadb.org">MariaDB</a> or <a href="https://postgresql.org">PostgreSQL</a> database.</p>
 
-{{< cards >}}
+{{< cards level="2" >}}
 {{< card icon="scale" title="Free software" meta="GPL licence" >}}
 Anyone can use, study, change and redistribute it under the terms of the [GPL licence](https://www.gnu.org/licenses/quick-guide-gplv3.html).
 {{< /card >}}

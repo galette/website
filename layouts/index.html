@@ -1,56 +1,58 @@
-{{ define "main" }}
-  <div class="home">
-    <div class="hero">
-      <h1 class="slogan">{{ i18n "global.slogan" }}</h1>
-      <p class="hero-text">{{ i18n "home.hero.text" }}</p>
-      <div class="hero-actions">
-        <a class="hero-button primary" href="https://demo.galette.eu/">{{ i18n "home.hero.demo" }}</a>
-        <a class="hero-button" href="{{ .Site.Params.galette_stable_url }}">{{ i18n "home.hero.download" }} {{ .Site.Params.galette_last_release }}</a>
-        <a class="hero-link" href="{{ relref . "why" }}">{{ i18n "menus.why" }}</a>
+{{ define "home" }}
+<header class="band yellow hero">
+  <img class="biscuit" src="{{ "assets/images/biscuit.svg" | relURL }}" alt="" width="440" height="432">
+  <div class="in">
+    <div class="top">
+      <nav id="main-menu" aria-label="{{ i18n "menus.main" }}">
+        <a href="{{ .RelPermalink }}" aria-current="page">{{ i18n "menus.home" }}</a>
+        <a href="#features">{{ i18n "menus.features" }}</a>
+        <a href="{{ relref . "plugins" }}">{{ i18n "menus.plugins" }}</a>
+        <a href="{{ .Site.Params.galette_doc_url }}/{{ .Lang }}/master/">{{ i18n "menus.doc" }}</a>
+        <a href="{{ "posts" | relLangURL }}/">{{ i18n "menus.posts" }}</a>
+        <a href="{{ relref . "contribute" }}">{{ i18n "menus.contribute" }}</a>
+        <a href="{{ relref . "contact" }}">{{ i18n "menus.contact" }}</a>
+      </nav>
+      {{ partial "languages.html" . }}
+    </div>
+    <div class="two">
+      <div>
+        <p class="name">Galette</p>
+        <h1>{{ i18n "global.slogan" }}</h1>
+        <p class="intro">{{ i18n "home.hero.text" }}</p>
+        <div class="go">
+          <a class="btn" href="https://demo.galette.eu/">{{ i18n "home.hero.demo" }}</a>
+          <a class="btn alt" href="{{ .Site.Params.galette_stable_url }}">{{ i18n "home.hero.download" }} {{ .Site.Params.galette_last_release }}</a>
+          <a href="{{ relref . "why" }}">{{ i18n "menus.why" }}</a>
+        </div>
       </div>
-      <figure class="hero-shot">
-        <a href="{{ "assets/images/screenshots/desktop.png" | relURL }}" data-fancybox="gallery">
-          <img src="{{ "assets/images/screenshots/desktop.png" | relURL }}" alt="{{ i18n "home.hero.alt" }}" width="1024" height="640">
-        </a>
-      </figure>
+      {{ partial "art/screen.html" . }}
     </div>
-
-    {{ .Content }}
   </div>
-
-  <section class="home-news" aria-labelledby="home-news-title">
-    <h2 id="home-news-title">{{ i18n "pages.posts.recent" }}</h2>
-    <div class="news-list">
-      {{ range first 3 (where .Site.RegularPages "Type" "posts") }}
-        <article class="news-item">
-          <p class="post-meta">
-            {{- with .Params.tags -}}
-              {{- range (cond (reflect.IsSlice .) . (slice .)) -}}
-                {{- $translated := i18n (printf "tags.%s" .) -}}
-                <span class="p-category tag {{ . }}">{{ or $translated . }}</span>
-              {{- end -}}
-            {{- end }}
-            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format (i18n "global.date_format") }}</time>
-          </p>
-          <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-          <p>{{ or .Description (.Summary | plainify | truncate 180) }}</p>
-        </article>
-      {{ end }}
+</header>
+<main id="content" tabindex="-1">
+  {{ .Content }}
+  <section class="band" aria-labelledby="news"><div class="in">
+    <h2 id="news">{{ i18n "pages.posts.recent" }}</h2>
+    <ul class="news">
+      {{- range first 3 (where .Site.RegularPages "Type" "posts") }}
+      <li>
+        <p class="post-meta">{{ partial "post-meta.html" . }}</p>
+        <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        <p>{{ or .Description (.Summary | plainify | truncate 180) }}</p>
+      </li>
+      {{- end }}
+    </ul>
+    <a class="more" href="{{ "posts" | relLangURL }}/">{{ i18n "pages.posts.all" }}</a>
+  </div></section>
+  <section class="band yellow" aria-labelledby="community"><div class="in comm">
+    <div>
+      <h2 id="community">{{ i18n "home.community.title" }}</h2>
+      <p class="intro">{{ i18n "home.community.text" }}</p>
     </div>
-    <div class="pagination">
-      <a href="{{ "posts" | relLangURL }}" class="buttom">{{ i18n "pages.posts.all" }}</a>
+    <div class="go">
+      <a class="btn" href="{{ relref . "contribute" }}">{{ i18n "home.community.contribute" }}</a>
+      <a class="btn alt" href="{{ relref . "contribute" }}#donate">{{ i18n "global.donate" }}</a>
     </div>
-  </section>
-
-  <aside class="community-banner" aria-labelledby="community-title">
-    <div class="community-banner-icon">{{ partial "icon.html" "users" }}</div>
-    <div class="community-banner-text">
-      <p id="community-title" class="community-banner-title">{{ i18n "home.community.title" }}</p>
-      <p>{{ i18n "home.community.text" }}</p>
-    </div>
-    <div class="community-banner-actions">
-      <a class="community-button primary" href="{{ relref . "contribute" }}">{{ i18n "home.community.contribute" }}</a>
-      <a class="community-button" href="{{ relref . "contribute" }}#donate">{{ i18n "global.donate" }}</a>
-    </div>
-  </aside>
+  </div></section>
+</main>
 {{ end }}

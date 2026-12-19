@@ -1,0 +1,80 @@
+/**
+# This file is part of Galette.
+#
+# Galette is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# Galette is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with Foobar.  If not, see https://www.gnu.org/licenses/
+*/
+
+/* Home page: bands, large biscuit and a single dark version, as the presentation pages of the plugins */
+body.home {
+--bg:#19191a;--ink:#f3f2ef;--soft:#b9bcbe;--line:#3c3c3d;--grey:#303032;--box:#303032;--head:#fff;--link:#8ccbe6;--focus:#f3f2ef;
+color-scheme:dark;background:var(--bg);color:var(--ink);line-height:1.5;
+:focus-visible{outline-color:var(--focus)}
+*{min-width:0}
+h1,h2,h3,h4,p,ul{margin:0;padding:0;color:inherit}ul{list-style:none;padding:0}
+h1{font-size:clamp(36px,4.6vw,56px);line-height:1.05;text-wrap:balance}
+h2{border:0;font-size:clamp(28px,3.6vw,38px);line-height:1.1;text-wrap:balance}
+h3{font-size:21px;line-height:1.25}
+a{color:inherit}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px);position:relative;overflow:hidden}
+.in{max-width:1200px;margin:auto;position:relative}
+.yellow{background:var(--y);color:var(--k);--focus:#242424}
+.grey{background:var(--grey);color:#fff;--focus:#fff}.grey p{color:#cfd0d0}
+.intro{font-size:clamp(18px,1.7vw,20px);margin-top:18px;max-width:34em}
+.btn{display:inline-block;background:var(--k);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:6px}
+.btn:hover{background:#000}
+.go{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;margin-top:28px}
+.btn.alt{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.btn.alt:hover{background:#0001}
+/* header */
+.hero{padding-top:18px}
+.biscuit{position:absolute;width:clamp(340px,33vw,440px);right:-90px;top:-120px}
+.top,.top nav:first-child{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px}.top{position:relative;z-index:2;font-size:16px;margin-bottom:clamp(36px,5vw,64px);padding-right:clamp(120px,27vw,340px)}
+.top nav>a{display:inline-block;padding:6px 0;text-decoration:none}.top nav>a:hover{text-decoration:underline}.top [aria-current]{font-weight:700}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:center}
+.name{font-weight:700;font-size:26px;margin-bottom:22px}
+.laptop{margin:90px 5% 24px;padding:1.8% 1.8% 2%;background:#111;border-radius:18px 18px 0 0;position:relative}
+.laptop::after{content:"";position:absolute;left:-6%;right:-6%;top:100%;height:16px;background:linear-gradient(#f1f2f2,#a9acae);border-radius:2px 2px 14px 14px}
+.scr *{box-sizing:border-box}
+.scr{container-type:inline-size;background:#fff;border-radius:5px;overflow:hidden}
+.ui{color:#4f4f4f;font:clamp(11px,2.5cqw,15px)/1.35 Lato,system-ui,sans-serif}
+.ui b{display:block;background:#ffcc5e;color:#242424;text-align:center;font-size:1.35em;padding:.4em}
+.ui p{display:flex;gap:.8em;padding:.8em 1em}.ui p span{background:#e0e1e2;color:#424242;font-weight:700;border-radius:4px;padding:.4em .8em}
+.ui table{border-collapse:collapse;width:100%}
+.ui th{background:#f9fafb;color:#006d97;text-align:left}.ui th,.ui td{border-top:1px solid #c6c6c6;padding:.6em 1em}
+.ui u{color:#006287}.ok{background:#e1fde1}.soon{background:#ffe9ab}.late{background:#ffe9e9}
+/* bands */
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,48px);margin-top:34px}
+.feat svg{display:block;width:100%;height:auto;border-radius:10px;background:var(--grey);font-family:"PT Sans",system-ui,sans-serif}
+.feat h3{font-size:24px;margin-top:18px}.feat p{color:var(--soft);margin:6px 0 8px}
+.more{color:var(--y);font-weight:700;display:inline-block;padding:3px 0}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:30px}
+.facts.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.facts li{background:rgb(255 255 255/.55);border-radius:8px;padding:20px 22px}.facts h3{margin-bottom:6px}
+.grey .facts li{background:rgb(255 255 255/.09)}
+.news{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(24px,4vw,56px);margin:34px 0 18px}
+.news li{border-top:1px solid var(--line);padding:18px 0 24px}.news p{color:var(--soft)}.news h3{margin:4px 0 8px}
+.news h3 a{text-decoration:none}.news h3 a:hover{text-decoration:underline}
+.comm{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 48px}.comm .intro{margin-top:12px}.comm .go{margin-top:14px}
+@media(max-width:860px){
+.two{grid-template-columns:minmax(0,1fr)}.biscuit{width:190px;right:-58px;top:-58px}
+.top{padding-right:130px;min-height:110px;align-content:flex-start}.laptop{margin-top:8px}
+.facts,.facts.three,.news{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){.feat,.facts,.facts.three,.news{grid-template-columns:minmax(0,1fr)}.ui .x{display:none}}
+
+main a{color:inherit}main .more{color:var(--y)}main .btn{color:#fff}main .btn.alt{color:inherit}
+.biscuit{height:auto}
+.after{margin-top:20px}
+.news .post-meta{margin-bottom:6px}
+main :is(td,th){vertical-align:middle}
+}

@@ -1,0 +1,18 @@
+{{- /* Header of the pages to read. The home page has its own. */ -}}
+<header class="bar">
+  <img src="{{ "assets/images/biscuit.svg" | relURL }}" alt="" width="158" height="155">
+  <div class="in">
+    <p class="site"><a href="{{ relLangURL "" }}">Galette</a></p>
+    <div class="tools">
+      <nav aria-label="Galette">
+        <a href="https://demo.galette.eu/">{{ i18n "menus.demo" }}</a>
+        <a href="{{ .Site.Params.galette_doc_url }}/{{ .Lang }}/master/">{{ i18n "menus.doc" }}</a>
+        <a href="https://galette.eu/download/">{{ i18n "global.downloads" }}</a>
+      </nav>
+      {{ partial "languages.html" . }}
+      <button type="button" id="theme" data-dark="{{ i18n "global.theme_dark" }}" data-light="{{ i18n "global.theme_light" }}" hidden>
+        <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
