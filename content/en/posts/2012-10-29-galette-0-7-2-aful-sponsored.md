@@ -11,7 +11,7 @@ description: "Galette 0.7.2, the first sponsored release, funded by AFUL, a Fren
 <p>AFUL and I are really proud to present you that new Galette release, which is quite special... Indeed, that is the first sponsored version.</p>
 
 
-<p><a href="http://aful.org/" hreflang="fr">AFUL is a french non profit organization dedicated to FOSS and open standards promotion</a>.</p>
+<p><a href="https://aful.org/" hreflang="fr">AFUL is a french non profit organization dedicated to FOSS and open standards promotion</a>.</p>
 
 
 <p>But what is a "Sponsored version"?<br />
@@ -28,4 +28,4 @@ A version that contains developments paid by someone and reversed to the communi
 <li>a button to quickly send mailings to late members has been added on the dashboard.</li>
 </ul>
 
-<p>Read also <a href="http://aful.org/nouvelles/paiement-couts-developpements-galette" hreflang="fr">AFUL's news about their Galette support</a> :-)</p>
+<p>Read also <a href="https://aful.org/nouvelles/paiement-couts-developpements-galette" hreflang="fr">AFUL's news about their Galette support</a> :-)</p>

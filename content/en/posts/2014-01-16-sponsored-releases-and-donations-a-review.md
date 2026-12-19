@@ -40,7 +40,7 @@ Every release includes ordered features, as well as some others I've take in cha
 <p>Auto and Maps plugins also get sponsored enhancements.</p>
 
 
-<p>It is useless to say that those enhancements are directly benefic for the community. I'd like to thanks once again <a href="http://aful.org/" hreflang="fr">AFUL non profit organization</a>, <a href="https://france.debian.net/" hreflang="fr">Debian France non profit organization</a>, the Exsequenda company, and <a href="http://www.leclub404.com/" hreflang="fr">Club 404 non profit organization</a> which has sponsored those releases. Loïs and Roland also sponsored developments, as individuals, thanks to them.</p>
+<p>It is useless to say that those enhancements are directly benefic for the community. I'd like to thanks once again <a href="https://aful.org/" hreflang="fr">AFUL non profit organization</a>, <a href="https://france.debian.net/" hreflang="fr">Debian France non profit organization</a>, the Exsequenda company, and <a href="http://www.leclub404.com/" hreflang="fr">Club 404 non profit organization</a> which has sponsored those releases. Loïs and Roland also sponsored developments, as individuals, thanks to them.</p>
 
 
 <p>Let's talk about donations. There were no specific target here, just another way for those who did not want to contribute or order new features (thoses orders have a cost, would you believe?) to contribute (trying to motivate me :p).</p>
