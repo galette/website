@@ -1,0 +1,17 @@
+{{- /* Language list: the languages this page exists in */ -}}
+{{- with .Translations }}
+<nav class="pick langselector" aria-label="{{ i18n "global.languages" }}">
+  <details>
+    <summary>
+      <svg width="14" height="14" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8a14 14 0 0 1 0 18.4a14 14 0 0 1 0-18.4"/></svg>
+      {{ i18n (printf "langs.%s" $.Lang) }}
+      <svg class="chev" width="11" height="11" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5.5 9.2 12 15.4l6.5-6.2"/></svg>
+    </summary>
+    <ul>
+      {{- range . }}
+      <li><a href="{{ .RelPermalink }}" lang="{{ .Lang }}" hreflang="{{ .Lang }}">{{ i18n (printf "langs.%s" .Lang) }}</a></li>
+      {{- end }}
+    </ul>
+  </details>
+</nav>
+{{- end -}}

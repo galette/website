@@ -77,8 +77,10 @@ const pagesFR = [
   { url: '/fr/plugins/', title: 'Plugins' },
 ];
 
-// Menus identifiers to test (except tracker and demo)
+// Menus identifiers to test (except tracker and demo). The home page has a shorter menu.
 const mainMenuItems = ['home', 'about', 'history', 'posts', 'contribute', 'contact'];
+const homeMenuItems = ['home', 'features', 'plugins', 'posts', 'contribute', 'contact'];
+const menuItems = (url: string) => (['/', '/fr/'].includes(url) ? homeMenuItems : mainMenuItems);
 
 // ==============================================================================
 // Tests for EN pages (no language prefix)
@@ -90,13 +92,13 @@ test.describe('English pages', () => {
       await playwright.goto(page.url);
 
       // Check main menu labels
-      const sidebar = playwright.locator('#sidebar nav#main-menu');
+      const menu = playwright.locator('#main-menu');
 
-      for (const menuId of mainMenuItems) {
+      for (const menuId of menuItems(page.url)) {
         const expectedLabel = translationsEN[`menus.${menuId}`]?.other;
         expect(expectedLabel, `Translation menus.${menuId} should exist in en.yaml`).toBeDefined();
 
-        const menuItem = sidebar.locator(`a:has-text("${expectedLabel}")`);
+        const menuItem = menu.locator(`a:has-text("${expectedLabel}")`);
         await expect(menuItem, `Menu item "${menuId}" should display "${expectedLabel}"`).toBeVisible();
       }
     });
@@ -135,7 +137,7 @@ test.describe('English pages', () => {
       await playwright.goto(page.url);
 
       const langSelector = playwright.locator('.langselector a');
-      const expectedLabel = translationsEN['langs.label.fr']?.other;
+      const expectedLabel = translationsEN['langs.fr']?.other;
 
       await expect(langSelector, `Language selector should show "${expectedLabel}"`).toContainText(expectedLabel);
 
@@ -155,13 +157,13 @@ test.describe('French pages', () => {
       await playwright.goto(page.url);
 
       // Check main menu labels
-      const sidebar = playwright.locator('#sidebar nav#main-menu');
+      const menu = playwright.locator('#main-menu');
 
-      for (const menuId of mainMenuItems) {
+      for (const menuId of menuItems(page.url)) {
         const expectedLabel = translationsFR[`menus.${menuId}`]?.other;
         expect(expectedLabel, `Translation menus.${menuId} should exist in fr.yaml`).toBeDefined();
 
-        const menuItem = sidebar.locator(`a:has-text("${expectedLabel}")`);
+        const menuItem = menu.locator(`a:has-text("${expectedLabel}")`);
         await expect(menuItem, `Menu item "${menuId}" should display "${expectedLabel}"`).toBeVisible();
       }
     });
@@ -200,7 +202,7 @@ test.describe('French pages', () => {
       await playwright.goto(page.url);
 
       const langSelector = playwright.locator('.langselector a');
-      const expectedLabel = translationsFR['langs.label.en']?.other;
+      const expectedLabel = translationsFR['langs.en']?.other;
 
       await expect(langSelector, `Lang selector must display "${expectedLabel}"`).toContainText(expectedLabel);
 

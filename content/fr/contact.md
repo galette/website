@@ -4,7 +4,7 @@ description: "Comment joindre la communauté Galette : GitHub Discussions pour l
 ---
 <p class="lead">Une question, un bogue, une idée ? Voici où aller.</p>
 
-{{< cards >}}
+{{< cards level="2" >}}
 {{< card icon="question" title="Poser une question" meta="Installation, utilisation, configuration" url="https://github.com/orgs/galette/discussions/categories/q-a" button="Poser ma question" >}}
 Les questions et leurs réponses restent consultables par tous : quelqu'un a peut-être déjà eu le même souci.
 {{< /card >}}

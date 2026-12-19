@@ -1,0 +1,10 @@
+{{- /* A band of the home page. Params: title, id, color (yellow or grey, black when missing), list (class of the list) */ -}}
+<section class="band{{ with .Get "color" }} {{ . }}{{ end }}" id="{{ .Get "id" }}" aria-labelledby="{{ .Get "id" }}-title"><div class="in">
+<h2 id="{{ .Get "id" }}-title">{{ .Get "title" }}</h2>
+<ul class="{{ .Get "list" }}">
+{{ .Inner }}
+</ul>
+{{- with .Get "after" }}
+<p class="after">{{ . }} <a href="{{ relref $.Page ($.Get "page") }}">{{ $.Get "link" }}</a></p>
+{{- end }}
+</div></section>

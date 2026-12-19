@@ -4,6 +4,8 @@
 */ -}}
 {{- $url := .Get "url" -}}
 {{- with .Get "page" }}{{ $url = relref $.Page . }}{{ end -}}
+{{- /* Cards at the top of a page come before any heading of level 2 */ -}}
+{{- $level := 3 }}{{ with .Parent }}{{ with .Get "level" }}{{ $level = . }}{{ end }}{{ end -}}
 <div class="card">
   {{- with .Get "img" }}
   <img class="card-img" src="{{ . }}" alt="{{ $.Get "alt" }}" loading="lazy">
@@ -12,7 +14,7 @@
     <div class="card-icon" aria-hidden="true">
       {{ partial "icon.html" (.Get "icon") }}
     </div>
-    <h3 class="card-title">{{ with .Get "anchor" }}<a href="#{{ . }}">{{ $.Get "title" }}</a>{{ else }}{{ .Get "title" }}{{ end }}</h3>
+    <h{{ $level }} class="card-title">{{ with .Get "anchor" }}<a href="#{{ . }}">{{ $.Get "title" }}</a>{{ else }}{{ .Get "title" }}{{ end }}</h{{ $level }}>
   </div>
   {{- with .Get "meta" }}
   <p class="card-meta">{{ . }}</p>

@@ -5,7 +5,7 @@ description: "Galette, logiciel libre de gestion des adhérents pour les associa
 ---
 <p class="lead">Galette est une application web de gestion des adhérents pour les associations, écrite en PHP, qui s'appuie sur une base <a href="https://mariadb.org">MariaDB</a> ou <a href="https://postgresql.org">PostgreSQL</a>.</p>
 
-{{< cards >}}
+{{< cards level="2" >}}
 {{< card icon="scale" title="Libre" meta="Licence GPL" >}}
 Chacun peut l'utiliser, l'étudier, le modifier et le redistribuer selon les termes de la [licence GPL](https://www.gnu.org/licenses/quick-guide-gplv3.fr.html).
 {{< /card >}}

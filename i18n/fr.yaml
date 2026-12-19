@@ -12,8 +12,6 @@ home.hero.demo:
   other: "Essayer la démo"
 home.hero.download:
   other: "Télécharger"
-home.hero.alt:
-  other: "Tableau de bord de Galette"
 home.community.title:
   other: "Galette est fait par sa communauté"
 home.community.text:
@@ -36,8 +34,6 @@ global.built:
   other: "Construit avec"
 global.subscribe_rss:
   other: "Flux RSS"
-global.toc:
-  other: "Table des matières"
 global.nextpost:
   other: "Aller au billet suivant"
 global.prevpost:
@@ -46,8 +42,6 @@ global.date_format:
   other: "02/01/2006"
 global.donate:
   other: "Donner"
-global.tosupport:
-  other: "pour soutenir !"
 share.label:
   other: "Partager"
 share.mastodon:
@@ -58,10 +52,6 @@ langs.en:
   other: "English"
 langs.fr:
   other: "Français"
-langs.label.en:
-  other: "Show in English"
-langs.label.fr:
-  other: "Voir en français"
 pages.about:
   other: "À propos"
 pages.home:
@@ -200,3 +190,77 @@ roadmap.version.not-scheduled-yet:
   other: "Pas encore planifié"
 roadmap.version.released:
   other: "Publiée"
+global.skip:
+  other: "Aller au contenu"
+global.languages:
+  other: "Langues"
+global.sitemap:
+  other: "Plan du site"
+global.downloads:
+  other: "Téléchargements"
+global.nightly:
+  other: "Version nightly"
+global.follow:
+  other: "Nous suivre"
+global.theproject:
+  other: "Le projet"
+global.theme_dark:
+  other: "Thème sombre"
+global.theme_light:
+  other: "Thème clair"
+global.on_this_page:
+  other: "Sur cette page"
+global.neighbours:
+  other: "Billets voisins"
+global.prev_label:
+  other: "Précédent"
+global.next_label:
+  other: "Suivant"
+home.hero.alt:
+  other: "La liste des adhérents, avec l'état de leurs cotisations : à jour, bientôt échue ou en retard"
+home.screen.title:
+  other: "Liste des adhérents"
+home.screen.count:
+  other: "48 membres"
+home.screen.add:
+  other: "+ Ajouter un adhérent"
+home.screen.name:
+  other: "Nom"
+home.screen.status:
+  other: "Statut"
+home.screen.state:
+  other: "État cotisations"
+home.screen.ok:
+  other: "377 jours restants"
+home.screen.ok_date:
+  other: "(fin le 31/12/2027)"
+home.screen.soon:
+  other: "12 jours restants"
+home.screen.soon_date:
+  other: "(fin le 31/12/2026)"
+home.screen.late:
+  other: "En retard de 49 jours"
+home.screen.late_date:
+  other: "(depuis le 31/10/2026)"
+home.art.founder:
+  other: "Membre fondateur"
+home.art.active:
+  other: "Membre actif"
+home.art.board:
+  other: "Bureau"
+home.art.choir:
+  other: "Chorale"
+home.art.december:
+  other: "décembre"
+home.art.receipt:
+  other: "Reçu"
+home.art.fee:
+  other: "Cotisation annuelle"
+home.art.amount:
+  other: "25,00 €"
+home.art.meeting:
+  other: "Assemblée générale"
+home.art.card:
+  other: "Carte de membre 2027"
+home.art.number:
+  other: "N° 0042"

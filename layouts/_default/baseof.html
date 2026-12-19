@@ -1,26 +1,37 @@
 <!DOCTYPE html>
 <html lang="{{ .Lang }}">
   {{ partial "head.html" . }}
-  <body>
-    {{ partial "header.html" . }}
-    <main class="wrapper">
-        <header>
-            <div class="header-wrapper">
-                <div class="header-title">
-                    {{- /* Home page main heading is the slogan, in the hero */ -}}
-                    {{ if not .IsHome }}
-                    <h1>{{ .Title }}</h1>
-                    {{ end }}
-                </div>
-                {{ partial "langselector.html" . }}
-            </div>
-            {{ partial "galettebar.html" . }}
-        </header>
-        <section id="content" aria-label="Content">
-            {{ block "main" . }}{{ end }}
-        </section>
-        {{ partial "sidebar.html" . }}
-    </main>
+  {{- if .IsHome }}
+  <body class="home">
+    <a class="skip" href="#content">{{ i18n "global.skip" }}</a>
+    {{ block "home" . }}{{ end }}
     {{ partial "footer.html" . }}
   </body>
+  {{- else }}
+  {{- /* Contents of the page, when it has several headings */ -}}
+  {{- $toc := "" }}
+  {{- if .IsPage }}{{ if ge (len (findRE `<a href="#` .TableOfContents)) 2 }}{{ $toc = .TableOfContents }}{{ end }}{{ end }}
+  <body>
+    <a class="skip" href="#content">{{ i18n "global.skip" }}</a>
+    {{ partial "bar.html" . }}
+    <div class="cols">
+      {{ partial "menu.html" . }}
+      <main id="content" tabindex="-1">
+        <h1>{{ .Title }}</h1>
+        {{ block "main" . }}{{ end }}
+      </main>
+      {{- with $toc }}
+      <nav class="side toc" aria-label="{{ i18n "global.on_this_page" }}">
+        <details open>
+          <summary>{{ i18n "global.on_this_page" }}</summary>
+          {{ . }}
+        </details>
+      </nav>
+      {{- end }}
+    </div>
+    {{ partial "footer.html" . }}
+    <script src="{{ "assets/js/jquery-3.5.1.min.js" | relURL }}"></script>
+    <script src="{{ "assets/js/fancybox/jquery.fancybox.min.js" | relURL }}"></script>
+  </body>
+  {{- end }}
 </html>

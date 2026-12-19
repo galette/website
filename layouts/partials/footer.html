@@ -1,9 +1,48 @@
-<footer>
-    {{ i18n "global.built" }} <a href="https://gohugo.io/">Hugo</a> -
-    <a href="https://creativecommons.org/licenses/by-sa/4.0" title="{{ i18n "global.license" }}">CC BY-SA 4.0</a> -
-    <a rel="cc:attributionURL" href="{{ .Site.Home.Permalink }}"><span rel="cc:attributionName">© Johan Cwiklinski</span></a>
-    <br/>
-    {{ partial "social.html" . }}
+{{- $doc := printf "%s/%s" .Site.Params.galette_doc_url .Lang -}}
+<footer class="foot">
+  <div class="in">
+    <nav class="map" aria-label="{{ i18n "global.sitemap" }}">
+      <div>
+        <h2>Galette</h2>
+        <ul>
+          <li><a href="{{ relref . "why" }}">{{ i18n "menus.why" }}</a></li>
+          <li><a href="https://demo.galette.eu/">{{ i18n "menus.demo" }}</a></li>
+          <li><a href="https://galette.eu/download/">{{ i18n "global.downloads" }}</a></li>
+          <li><a href="{{ .Site.Params.galette_nightly_url }}">{{ i18n "global.nightly" }}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>{{ i18n "menus.doc" }}</h2>
+        <ul>
+          <li><a href="{{ $doc }}/master/installation/index.html">{{ i18n "menus.docinstall" }}</a></li>
+          <li><a href="{{ $doc }}/master/usermanual/index.html">{{ i18n "menus.docuser" }}</a></li>
+          <li><a href="{{ $doc }}/develop/faq/index.html">{{ i18n "menus.faq" }}</a></li>
+          <li><a href="{{ $doc }}/master/plugins/index.html">{{ i18n "menus.docplugins" }}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>{{ i18n "global.theproject" }}</h2>
+        <ul>
+          <li><a href="{{ relref . "about" }}">{{ i18n "pages.about" }}</a></li>
+          <li><a href="{{ relref . "history" }}">{{ i18n "menus.history" }}</a></li>
+          <li><a href="{{ relref . "roadmap" }}">{{ i18n "menus.roadmap" }}</a></li>
+          <li><a href="{{ relref . "feedback" }}">{{ i18n "menus.tracker" }}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>{{ i18n "global.follow" }}</h2>
+        <ul>
+          <li><a href="https://github.com/{{ .Site.Params.github_username }}">GitHub</a></li>
+          <li><a rel="me" href="https://{{ .Site.Params.mastodon_instance }}/@{{ .Site.Params.mastodon_username }}">Mastodon</a></li>
+          <li><a href="https://matrix.to/#/%23galette:matrix.org">Matrix</a></li>
+          <li><a href="https://discord.gg/98g2e3xka8">Discord</a></li>
+          <li><a class="rss-subscribe" href="{{ "feed.xml" | relLangURL }}">{{ i18n "global.subscribe_rss" }}</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="end">
+      <strong>galette.eu</strong>
+      <p>{{ i18n "global.built" }} <a href="https://gohugo.io/">Hugo</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="{{ i18n "global.license" }}">CC BY-SA 4.0</a>, <a rel="cc:attributionURL" href="{{ .Site.Home.Permalink }}"><span rel="cc:attributionName">© Johan Cwiklinski</span></a></p>
+    </div>
+  </div>
 </footer>
-<script src="{{ "assets/js/jquery-3.5.1.min.js" | relURL }}"></script>
-<script src="{{ "assets/js/fancybox/jquery.fancybox.min.js" | relURL }}"></script>

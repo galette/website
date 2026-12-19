@@ -12,8 +12,6 @@ home.hero.demo:
   other: "Try the demo"
 home.hero.download:
   other: "Download"
-home.hero.alt:
-  other: "Galette dashboard"
 home.community.title:
   other: "Galette is made by its community"
 home.community.text:
@@ -36,8 +34,6 @@ global.built:
   other: "Built with"
 global.subscribe_rss:
   other: "RSS feed"
-global.toc:
-  other: "Table of contents"
 global.nextpost:
   other: "Go to next post"
 global.prevpost:
@@ -46,8 +42,6 @@ global.date_format:
   other: "2006-01-02"
 global.donate:
   other: "Donate"
-global.tosupport:
-  other: "to support!"
 share.label:
   other: "Share"
 share.mastodon:
@@ -58,10 +52,6 @@ langs.en:
   other: "English"
 langs.fr:
   other: "Français"
-langs.label.en:
-  other: "Show in English"
-langs.label.fr:
-  other: "Voir en français"
 pages.about:
   other: "About"
 pages.home:
@@ -188,3 +178,77 @@ roadmap.status.hold:
   other: "On hold"
 roadmap.status.idea:
   other: "Idea"
+global.skip:
+  other: "Skip to content"
+global.languages:
+  other: "Languages"
+global.sitemap:
+  other: "Site map"
+global.downloads:
+  other: "Downloads"
+global.nightly:
+  other: "Nightly build"
+global.follow:
+  other: "Follow us"
+global.theproject:
+  other: "The project"
+global.theme_dark:
+  other: "Dark theme"
+global.theme_light:
+  other: "Light theme"
+global.on_this_page:
+  other: "On this page"
+global.neighbours:
+  other: "Nearby posts"
+global.prev_label:
+  other: "Previous"
+global.next_label:
+  other: "Next"
+home.hero.alt:
+  other: "The members list, with the state of their dues: up to date, about to expire or late"
+home.screen.title:
+  other: "Members list"
+home.screen.count:
+  other: "48 members"
+home.screen.add:
+  other: "+ Add a member"
+home.screen.name:
+  other: "Name"
+home.screen.status:
+  other: "Status"
+home.screen.state:
+  other: "State of dues"
+home.screen.ok:
+  other: "377 days remaining"
+home.screen.ok_date:
+  other: "(ending on 2027-12-31)"
+home.screen.soon:
+  other: "12 days remaining"
+home.screen.soon_date:
+  other: "(ending on 2026-12-31)"
+home.screen.late:
+  other: "Late of 49 days"
+home.screen.late_date:
+  other: "(since 2026-10-31)"
+home.art.founder:
+  other: "Founder member"
+home.art.active:
+  other: "Active member"
+home.art.board:
+  other: "Board"
+home.art.choir:
+  other: "Choir"
+home.art.december:
+  other: "December"
+home.art.receipt:
+  other: "Receipt"
+home.art.fee:
+  other: "Annual fee"
+home.art.amount:
+  other: "€25.00"
+home.art.meeting:
+  other: "General meeting"
+home.art.card:
+  other: "2027 member card"
+home.art.number:
+  other: "No. 0042"

@@ -3,8 +3,6 @@ title: "Histoire"
 slug: "histoire"
 description: "L'histoire de Galette, logiciel libre de gestion des adhérents né en 2003 à l'ALDIL, le GULL lyonnais : les grandes étapes, le mail fondateur, l'origine du nom et quelques fortunes."
 ---
-{{< toc >}}
-
 Galette est né d'un besoin très concret : celui d'une association de Lyon qui cherchait comment gérer ses adhérents. Plus de vingt ans plus tard, voici le chemin parcouru.
 
 ## Les grandes étapes

@@ -1,0 +1,2 @@
+{{- /* A feature on the home page. Params: art (drawing, in partials/art), title, page, link */ -}}
+<li>{{ partial (printf "art/%s.html" (.Get "art")) .Page }}<h3>{{ .Get "title" }}</h3><p>{{ .Inner | markdownify }}</p><a class="more" href="{{ relref .Page (.Get "page") }}">{{ .Get "link" }}</a></li>

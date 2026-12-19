@@ -5,7 +5,7 @@ description: "Comment signaler un bogue de Galette ou proposer une évolution : 
 ---
 <p class="lead">Un bogue et une idée ne se déposent pas au même endroit. Dans les deux cas, cinq minutes suffisent.</p>
 
-{{< cards class="two-cols" >}}
+{{< cards class="two-cols" level="2" >}}
 {{< card icon="bug" title="Signaler un bogue" anchor="bogue" meta="Une erreur, un comportement anormal" url="https://github.com/galette/galette/issues/new/choose" button="Ouvrir le formulaire" >}}
 Sur GitHub, avec un formulaire guidé. Un compte Google suffit pour s'y connecter.
 {{< /card >}}

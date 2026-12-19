@@ -4,7 +4,7 @@ description: "How to reach the Galette community: GitHub Discussions for questio
 ---
 <p class="lead">A question, a bug, an idea? Here is where to go.</p>
 
-{{< cards >}}
+{{< cards level="2" >}}
 {{< card icon="question" title="Ask a question" meta="Installation, usage, configuration" url="https://github.com/orgs/galette/discussions/categories/q-a" button="Ask my question" >}}
 Questions and answers stay visible to everyone: someone may already have had the same issue.
 {{< /card >}}

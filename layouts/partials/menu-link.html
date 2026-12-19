@@ -1,9 +1,10 @@
 {{- /*
-  Link of a main menu entry.
+  Link of a main menu entry. Params: entry, page (the current one).
   A page that only exists in another language
   has no URL in the current language: link to the page in the language it exists in.
 */ -}}
-{{- $entry := . }}
+{{- $entry := .entry }}
+{{- $page := .page }}
 {{- $url := $entry.URL }}
 {{- $lang := "" }}
 {{- if and (not $url) $entry.PageRef }}
@@ -15,5 +16,8 @@
       {{- end }}
     {{- end }}
   {{- end }}
-{{- end -}}
-<a href="{{ $url }}"{{ with $lang }} hreflang="{{ . }}"{{ end }}>{{ i18n (printf "menus.%s" $entry.Identifier) }}</a>
+{{- end }}
+{{- /* A post belongs to the list of posts, without being it */ -}}
+{{- $current := "" }}
+{{- if $page.IsMenuCurrent "main" $entry }}{{ $current = "page" }}{{ else if and (eq $entry.Identifier "posts") (eq $page.Section "posts") }}{{ $current = "true" }}{{ end -}}
+<a href="{{ $url }}"{{ with $lang }} hreflang="{{ . }}"{{ end }}{{ with $current }} aria-current="{{ . }}"{{ end }}>{{ i18n (printf "menus.%s" $entry.Identifier) }}</a>

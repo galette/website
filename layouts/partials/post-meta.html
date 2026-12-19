@@ -1,0 +1,7 @@
+{{- /* Tags and date of a post */ -}}
+{{- with .Params.tags }}
+  {{- range (cond (reflect.IsSlice .) . (slice .)) }}
+<span class="p-category tag {{ . }}">{{ or (i18n (printf "tags.%s" .)) . }}</span>
+  {{- end }}
+{{- end }}
+<time class="dt-published" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format (i18n "global.date_format") }}</time>

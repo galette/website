@@ -1,4 +1,4 @@
-{{- /* Cards grid. Optional param: class (e.g. "two-cols") */ -}}
+{{- /* Cards grid. Optional params: class (e.g. "two-cols"), level (of the titles, 3 by default) */ -}}
 <div class="cards{{ with .Get "class" }} {{ . }}{{ end }}">
 {{ .Inner }}
 </div>
