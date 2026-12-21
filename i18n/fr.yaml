@@ -268,3 +268,11 @@ home.art.card:
   other: "Carte de membre 2027"
 home.art.number:
   other: "N° 0042"
+version.status.ok:
+  other: "Développé"
+version.status.run:
+  other: "En cours"
+version.status.plan:
+  other: "Prévu"
+version.status.idea:
+  other: "À l'étude"

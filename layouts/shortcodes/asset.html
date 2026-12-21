@@ -1,0 +1,2 @@
+{{- /* Address of an image of the site, from assets/images: {{< asset "2.0/roles.webp" >}} */ -}}
+{{ printf "assets/images/%s" (.Get 0) | relURL }}

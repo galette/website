@@ -1,0 +1,2 @@
+{{- /* A change on a version page. Params: title, status (ok, run, plan or idea, optional) */ -}}
+<li><h3>{{ .Get "title" }}{{ with .Get "status" }} {{ partial "version-status.html" . }}{{ end }}</h3><p>{{ .Inner | markdownify }}</p></li>

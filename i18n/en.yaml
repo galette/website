@@ -256,3 +256,11 @@ home.art.card:
   other: "2027 member card"
 home.art.number:
   other: "No. 0042"
+version.status.ok:
+  other: "Developed"
+version.status.run:
+  other: "In progress"
+version.status.plan:
+  other: "Planned"
+version.status.idea:
+  other: "Under study"

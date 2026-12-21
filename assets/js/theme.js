@@ -72,3 +72,11 @@ if (entries.length) {
   addEventListener('scroll', spy, { passive: true });
   spy();
 }
+
+/* Slider of a version page: the second screen is cut where the cursor is */
+document.querySelectorAll('.cmp').forEach((cmp) => {
+  const range = cmp.querySelector('input[type="range"]');
+  const set = () => cmp.style.setProperty('--x', `${range.value}%`);
+  range.addEventListener('input', set);
+  set();
+});

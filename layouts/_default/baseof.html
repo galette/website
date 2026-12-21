@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="{{ .Lang }}">
   {{ partial "head.html" . }}
-  {{- if or .IsHome (eq .Layout "landing") }}
+  {{- if or .IsHome (in (slice "landing" "version") .Layout) }}
   <body class="home">
     <a class="skip" href="#content">{{ i18n "global.skip" }}</a>
     {{ block "home" . }}{{ end }}

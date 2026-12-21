@@ -1,0 +1,94 @@
+/**
+# This file is part of Galette.
+#
+# Galette is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# Galette is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with Foobar.  If not, see https://www.gnu.org/licenses/
+*/
+
+/* Page of a major version (layout "version"): a presentation page, with the number in the header, a slider and states on the changes */
+@media(min-width:901px){html:has(.sections){scroll-padding-top:72px}}
+body.home .v2 {
+/* header */
+.two{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.num{display:flex;align-items:flex-end;font-weight:700;font-size:clamp(120px,15vw,210px);line-height:.78;letter-spacing:-.04em;margin:0 0 22px}
+.num img{height:.74em;width:auto;margin-left:.02em}
+.legend{display:flex;flex-wrap:wrap;gap:10px 8px;margin-top:26px;font-size:15px}.legend .st{margin:0 6px 0 0}
+.about{margin-top:26px;max-width:46ch;font-size:16px}.about a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+/* compare slider */
+.cmpw{position:relative;margin-top:40px}
+.cmp{position:relative;border-radius:10px;overflow:hidden;box-shadow:0 18px 40px #0005;aspect-ratio:16/10;width:100%;user-select:none;touch-action:pan-y;container-type:inline-size}
+.pane{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top left;display:block}
+.pane.after{clip-path:inset(0 0 0 var(--x,50%))}
+.tag{position:absolute;bottom:10px;font-weight:700;font-size:13px;line-height:1.4;padding:4px 10px;border-radius:4px;z-index:3;pointer-events:none}
+.tag.l{left:10px;background:#5f6366;color:#fff}.tag.r{right:10px;background:var(--k);color:var(--y)}
+.handle{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;margin-left:-1.5px;background:var(--k);z-index:2;pointer-events:none}
+.handle::after{content:"◀ ▶";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--k);color:var(--y);font-size:12px;padding:10px 8px;border-radius:20px;white-space:nowrap}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:4;margin:0}
+.cmp input:focus-visible~.tag.r{outline:3px solid var(--k);outline-offset:2px}
+.hint{font-size:15px;margin-top:12px}
+/* states */
+.st{display:inline-block;font-size:13px;font-weight:700;line-height:1;padding:5px 9px;border-radius:20px;white-space:nowrap;vertical-align:3px;margin-left:6px;color:var(--k)}
+.st.ok{background:#8fdca5}.st.run{background:var(--y)}.st.plan{background:#8ccbe6}.st.idea{background:#d9d9d6}
+&.yellow .st.run,.yellow .st.run{background:var(--k);color:var(--y)}
+/* the four large changes, and the links to the bands */
+.pils{padding:26px max(5vw,16px);background:var(--k)}
+.pil{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:1200px;margin:auto}
+.pil div{padding:4px clamp(14px,2vw,26px);border-left:1px solid #ffffff22}.pil div:first-child{border:0;padding-left:0}
+.pil b{display:block;color:var(--y);font-size:clamp(18px,1.8vw,22px)}.pil span{color:#cfd0d0;font-size:16px}
+.sections{display:flex;gap:4px;overflow-x:auto;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--line);z-index:10}
+.sections a{flex:none;text-decoration:none;font-weight:700;padding:10px 14px;border-radius:22px;font-size:15px}
+.sections a:hover,.sections a:focus-visible{background:#ffffff17}
+/* what does not change */
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:34px 20px;text-align:center}
+.figs a{display:inline-block;color:var(--y);text-decoration:underline;text-decoration-color:rgb(255 182 25/.35);text-decoration-thickness:2px;text-underline-offset:7px}
+.figs a:hover{text-decoration-color:currentColor}
+.figs strong{display:block;white-space:nowrap;font-size:clamp(30px,3.2vw,40px);line-height:1.1;font-variant:small-caps}
+.figs span{display:block;margin-top:10px;color:#cfd0d0}
+/* bands */
+.lead{color:inherit;font-size:clamp(18px,1.7vw,20px);margin-top:18px;max-width:36em}
+.band:not(.yellow) .lead{color:var(--soft)}.grey .lead{color:#cfd0d0}
+.hd{max-width:52em;margin-bottom:30px}.hd p{margin-top:12px;color:var(--soft)}.grey .hd p{color:#cfd0d0}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 clamp(24px,4vw,56px)}
+.feats.one{grid-template-columns:minmax(0,1fr)}.two .feats.one{margin-top:24px}.two>.feats.one{margin-top:0}
+.feats li{border-top:1px solid var(--line);padding:16px 0 20px}.feats h3{margin-bottom:6px}.feats p{color:var(--soft)}
+.yellow .feats li{border-color:#24242433}.yellow .feats p{color:#3d3a33}
+.grey .feats li{border-color:#4a4a4c}.grey .feats p{color:#cfd0d0}
+/* two screens side by side */
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto auto;gap:clamp(16px,3vw,36px)}
+.col{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0;align-content:start}
+.col h3{margin-bottom:10px;font-size:15px;display:flex;align-items:center;gap:8px}
+.col h3::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--y)}
+.shot{display:block;width:100%;height:auto;border-radius:8px;box-shadow:0 10px 30px #0005}
+.col ul{margin-top:14px;padding-left:20px;list-style:disc}.col li{margin-bottom:6px;color:var(--soft)}.col li::marker{color:var(--y)}
+/* a screen in a window */
+.win{margin:0;border-radius:12px;overflow:hidden;background:#1e1f20;box-shadow:0 24px 60px #0006,0 0 0 1px #0002;transform:rotate(-1.2deg)}
+.win-bar{display:flex;align-items:center;gap:7px;padding:10px 14px;background:#2b2c2d}
+.win-bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.win-bar i:nth-child(2){background:#febc2e}.win-bar i:nth-child(3){background:#28c840}
+.win-bar span{margin:0 auto;padding:3px 14px;border-radius:6px;background:#1e1f20;color:#a9aaab;font:13px/1.4 system-ui,sans-serif}
+.win img{display:block;width:100%;height:auto}
+/* mobile application */
+.phones{display:flex;justify-content:center;gap:clamp(12px,3vw,28px)}
+.phone{width:min(240px,42vw);background:#0b0b0c;border-radius:30px;padding:9px;box-shadow:0 18px 40px #0006;border:1px solid #444}
+.phone img{display:block;width:100%;height:auto;border-radius:22px}
+.phones .phone:last-child{margin-top:40px}
+.app{text-align:center;margin-top:18px}
+/* payment */
+.compat{margin-top:clamp(20px,2.4vw,28px);margin-bottom:calc(-1 * clamp(12px,2vw,24px));text-align:center;font-weight:700;font-size:clamp(19px,1.9vw,23px);text-wrap:balance}
+.compat a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:860px){
+.two,.pair{grid-template-columns:minmax(0,1fr)}
+.pil{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 0}.pil div:nth-child(3){border:0;padding-left:0}
+.figs{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+}
+@media(min-width:901px){body.home .v2 .sections{position:sticky;top:0}}

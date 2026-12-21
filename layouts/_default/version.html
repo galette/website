@@ -1,0 +1,38 @@
+{{- /*
+  Presentation of a major version, as the presentation pages, with the number of the version in the header
+  and a slider that compares two screens. Front matter: number (before the biscuit, as "2."), slogan, intro,
+  more_page and more_link (link after the intro), compare (before, after, before_alt, after_alt, before_label,
+  after_label, label, hint, status).
+*/ -}}
+{{ define "home" }}
+{{- $img := "assets/images/" }}
+<header class="band yellow hero v2">
+  <img class="biscuit" src="{{ "assets/images/biscuit.svg" | relURL }}" alt="" width="440" height="432">
+  <div class="in">
+    {{ partial "top.html" . }}
+    <div class="two">
+      <div>
+        <p class="num" aria-label="{{ .Params.number }}0">{{ .Params.number }}<img src="{{ "assets/images/biscuit.svg" | relURL }}" alt="" width="440" height="432"></p>
+        <h1>{{ .Params.slogan }}</h1>
+        <p class="legend">{{ range slice "ok" "run" "plan" "idea" }}{{ partial "version-status.html" . }}{{ end }}</p>
+        <p class="about">{{ .Params.intro | markdownify }} <a href="{{ relref . .Params.more_page }}">{{ .Params.more_link }}</a></p>
+      </div>
+      {{- with .Params.compare }}
+      <div class="cmpw">
+        <div class="cmp">
+          <img class="pane" src="{{ printf "%s%s" $img .before | relURL }}" alt="{{ .before_alt }}" width="1280" height="800">
+          <img class="pane after" src="{{ printf "%s%s" $img .after | relURL }}" alt="{{ .after_alt }}" width="1280" height="800">
+          <div class="handle"></div>
+          <input type="range" min="0" max="100" value="50" aria-label="{{ .label }}">
+          <span class="tag l">{{ .before_label }}</span><span class="tag r">{{ .after_label }}</span>
+        </div>
+        <p class="hint">{{ .hint }}{{ with .status }} {{ partial "version-status.html" . }}{{ end }}</p>
+      </div>
+      {{- end }}
+    </div>
+  </div>
+</header>
+<main id="content" class="v2" tabindex="-1">
+  {{ .Content }}
+</main>
+{{ end }}

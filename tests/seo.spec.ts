@@ -17,6 +17,7 @@ const pairs = [
   { en: '/contribute/', fr: '/fr/contribuer/' },
   { en: '/contact/', fr: '/fr/contact/' },
   { en: '/feedback/', fr: '/fr/bogue-ou-idee/' },
+  { en: '/galette-2-0/', fr: '/fr/galette-2-0/' },
 ];
 
 test.describe('Headings', () => {
