@@ -37,7 +37,9 @@
           <span class="roadmap-vname">{{ i18n "roadmap.released" }}</span>
         </a>
         {{- range $index, $version := $upcoming }}
-        <a class="roadmap-stop" href="#v-{{ .name | urlize }}">
+        {{- /* A version presented on its own page (2.0.0: galette-2-0) leads there, the others to their panel */ -}}
+        {{- $page := site.GetPage (printf "/galette-%s" (replace (strings.TrimSuffix ".0" .name) "." "-")) }}
+        <a class="roadmap-stop" href="{{ with $page }}{{ .RelPermalink }}{{ else }}#v-{{ .name | urlize }}{{ end }}">
           {{- if eq .progress nil }}
           <img class="roadmap-biscuit" src="{{ printf "assets/images/icons/%s.svg" (index $icons .name) | relURL }}" alt="" width="64" height="64">
           {{- else }}
