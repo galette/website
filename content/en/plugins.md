@@ -6,7 +6,7 @@ description: "Extend Galette, free and open source association management softwa
 ---
 <p class="lead">Galette focuses on the essentials: <a href="{{< relref "members.md" >}}">membership management</a>, <a href="{{< relref "fees.md" >}}">membership fees</a> and <a href="{{< relref "communication.md" >}}">communication</a>. Everything else comes with <strong>plugins</strong>, free and open source: you only install what you need, and the core stays simple.</p>
 
-{{< img_link path="/site/assets/images/screenshots/1.3.2/plugins-updates-en.png" alt="The plugins page in Galette" >}}
+{{< img_link path="/site/assets/images/screenshots/pages/plugins-en.png" alt="The plugins page in Galette" >}}
 
 ## Online payment
 

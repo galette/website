@@ -6,7 +6,7 @@ description: "Étendez Galette, logiciel libre de gestion d'association, avec se
 ---
 <p class="lead">Galette se concentre sur l'essentiel : la <a href="{{< relref "members.md" >}}">gestion des adhérents</a>, des <a href="{{< relref "fees.md" >}}">cotisations</a> et la <a href="{{< relref "communication.md" >}}">communication</a>. Le reste passe par des <strong>plugins</strong>, libres et gratuits : vous n'installez que ce dont vous avez besoin, et le cœur reste simple.</p>
 
-{{< img_link path="/site/assets/images/screenshots/1.3.2/plugins-updates-fr.png" alt="La page des plugins dans Galette" >}}
+{{< img_link path="/site/assets/images/screenshots/pages/plugins-fr.png" alt="La page des plugins dans Galette" >}}
 
 ## Paiement en ligne
 
