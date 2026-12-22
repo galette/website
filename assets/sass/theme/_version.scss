@@ -36,6 +36,11 @@ body.home .v2 {
 .cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:4;margin:0}
 .cmp input:focus-visible~.tag.r{outline:3px solid var(--k);outline-offset:2px}
 .hint{font-size:15px;margin-top:12px}
+/* button of the demo, across the lower edge of the slider */
+.try{position:relative;z-index:5;height:0;display:flex;justify-content:center;align-items:center}
+.try a{flex:none;background:var(--k);color:#fff;font-weight:700;font-size:20px;line-height:1.3;text-decoration:none;padding:13px 30px;border-radius:40px;border:2px solid var(--y)}
+.try a:hover{background:#000;color:var(--y)}.try+.hint{margin-top:42px;text-align:center}
+@media(max-width:560px){.try a{font-size:17px;padding:10px 16px}.try+.hint{margin-top:34px}}
 /* states */
 .st{display:inline-block;font-size:13px;font-weight:700;line-height:1;padding:5px 9px;border-radius:20px;white-space:nowrap;vertical-align:3px;margin-left:6px;color:var(--k)}
 .st.ok{background:#8fdca5}.st.run{background:var(--y)}.st.plan{background:#8ccbe6}.st.idea{background:#d9d9d6}

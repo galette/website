@@ -1,7 +1,7 @@
 {{- /*
   Presentation of a major version, as the presentation pages, with the number of the version in the header
   and a slider that compares two screens. Front matter: number (before the biscuit, as "2."), slogan, intro,
-  more_page and more_link (link after the intro), try_url and try_link (button of the demo), compare (before, after, before_alt, after_alt, before_label,
+  more_page and more_link (link after the intro), try_url and try_link (button of the demo, on the slider), compare (before, after, before_alt, after_alt, before_label,
   after_label, label, hint, status).
 */ -}}
 {{ define "home" }}
@@ -16,9 +16,6 @@
         <h1>{{ .Params.slogan }}</h1>
         <p class="legend">{{ range slice "ok" "run" "plan" "idea" }}{{ partial "version-status.html" . }}{{ end }}</p>
         <p class="about">{{ .Params.intro | markdownify }} <a href="{{ relref . .Params.more_page }}">{{ .Params.more_link }}</a></p>
-        {{- with .Params.try_url }}
-        <p class="go"><a class="btn" href="{{ . }}">{{ $.Params.try_link }}</a></p>
-        {{- end }}
       </div>
       {{- with .Params.compare }}
       <div class="cmpw">
@@ -29,6 +26,9 @@
           <input type="range" min="0" max="100" value="50" aria-label="{{ .label }}">
           <span class="tag l">{{ .before_label }}</span><span class="tag r">{{ .after_label }}</span>
         </div>
+        {{- with $.Params.try_url }}
+        <p class="try"><a href="{{ . }}">{{ $.Params.try_link }}</a></p>
+        {{- end }}
         <p class="hint">{{ .hint }}{{ with .status }} {{ partial "version-status.html" . }}{{ end }}</p>
       </div>
       {{- end }}

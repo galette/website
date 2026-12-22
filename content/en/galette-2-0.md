@@ -10,7 +10,7 @@ intro: "Galette is free membership management software for associations: member 
 more_page: "why"
 more_link: "Why Galette?"
 try_url: "https://nightly.galette.eu/"
-try_link: "Try it"
+try_link: "Discover"
 compare:
   before: "2.0/classic.webp"
   after: "2.0/biscuit.webp"

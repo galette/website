@@ -10,7 +10,7 @@ intro: "Galette est un logiciel libre de gestion d'adhérents pour les associati
 more_page: "why"
 more_link: "Pourquoi Galette ?"
 try_url: "https://nightly.galette.eu/"
-try_link: "Essayer"
+try_link: "Découvrir"
 compare:
   before: "2.0/classic.webp"
   after: "2.0/biscuit.webp"
