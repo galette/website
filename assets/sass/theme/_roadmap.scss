@@ -17,6 +17,16 @@
 
 /* Roadmap: a biscuit per version, baked up to its progress, then a panel per version with the features by status */
 main .roadmap {
+/* banner to the page of the next major version: its number and its theme, which comes out of the corner */
+.roadmap-next{container-type:inline-size;position:relative;display:block;height:210px;margin:26px 0;overflow:hidden;border-radius:8px;background:var(--banner);color:#fff;text-decoration:none}
+.roadmap-next img{margin:0;border:0;border-radius:0}
+.roadmap-next .n{position:absolute;left:24px;top:30px;display:flex;align-items:flex-end;color:var(--y);font-weight:700;font-size:112px;line-height:.78;letter-spacing:-.04em}
+.roadmap-next .n img{height:.74em;width:auto;margin-left:.02em}
+.roadmap-next .t{position:absolute;left:24px;bottom:22px;font-weight:700;font-size:21px;line-height:1.2;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.25em}
+.roadmap-next .shot{position:absolute;left:max(300px,52cqw);top:34px;width:460px;max-width:none;height:auto;border-radius:8px 0 0;box-shadow:0 0 0 3px var(--y);transform:rotate(-4deg);transform-origin:0 0;transition:transform .25s}
+.roadmap-next:hover .t{color:var(--y)}.roadmap-next:hover .shot{transform:rotate(-4deg) translate(-8px,-6px)}
+.roadmap-next:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.roadmap-next .shot{transition:none}}
 .roadmap-updated{color:var(--soft);font-size:15px}
 .roadmap-track{position:relative;display:grid;grid-template-columns:repeat(var(--stops),minmax(0,1fr));gap:10px;margin:28px 0 40px}
 .roadmap-track::before{content:"";position:absolute;left:32px;right:calc(100%/var(--stops) - 42px);top:30px;height:4px;background:var(--y)}
@@ -46,6 +56,7 @@ main .roadmap {
 p+.roadmap-bar{margin-top:auto}.roadmap-features li:has(.roadmap-bar) p:last-of-type{margin-bottom:10px}
 dl.roadmap-body{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 20px}dl.roadmap-body dt a{font-weight:700}dl.roadmap-body dd{margin:0}
 @media(max-width:640px){
+.roadmap-next{height:290px}.roadmap-next .n{left:20px;top:24px;font-size:92px}.roadmap-next .t{left:20px;top:112px;bottom:auto;font-size:20px}.roadmap-next .shot{left:20px;top:172px}
 .roadmap-track{grid-template-columns:minmax(0,1fr);gap:14px}.roadmap-track::before{left:30px;right:auto;top:30px;bottom:34px;width:4px;height:auto}
 .roadmap-stop{grid-template-columns:64px minmax(0,1fr);column-gap:14px;align-content:center}.roadmap-biscuit{grid-row:span 2}.roadmap-vname{align-self:end;margin:0}
 .roadmap-head,.roadmap-body{padding-left:16px;padding-right:16px}.roadmap-pct{margin:6px 0 4px}

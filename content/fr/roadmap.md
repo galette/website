@@ -6,6 +6,6 @@ description: "Ce qu'apporteront les prochaines versions de Galette, logiciel lib
 ---
 Ce qu'apporteront les prochaines versions de Galette, des corrections de bogues aux nouvelles fonctionnalités. Les projets évoluent : le contenu et l'ordre des versions à venir peuvent changer.
 
-La prochaine version majeure a sa page : [découvrir Galette 2.0]({{< relref "galette-2-0" >}}).
-
 Les fonctionnalités sont suivies en anglais avec l'ensemble des contributeurs : leurs intitulés et descriptions sont donc affichés en anglais.
+
+{{< next-version >}}

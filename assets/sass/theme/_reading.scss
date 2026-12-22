@@ -22,8 +22,8 @@
 @font-face{font-family:PtSans;font-weight:400;font-style:italic;font-display:swap;src:url('/site/assets/fonts/ptsans-italic-webfont.woff2') format('woff2')}
 @font-face{font-family:PtSans;font-weight:700;font-style:italic;font-display:swap;src:url('/site/assets/fonts/ptsans-bolditalic-webfont.woff2') format('woff2')}
 /* As the visitor's system, until they choose. Paper is always light: browsers do not print the backgrounds. */
-@mixin dark{color-scheme:dark;--bg:#19191a;--ink:#dddcd8;--head:#fff;--soft:#b4b7b9;--line:#414143;--box:#2a2a2c;--link:#8ccbe6;--mark:#5a4410;--note:#3a3019;--tip:#1d3540;--warn:#4a2523;--c1:#8ccbe6;--c2:#9bd6a5;--c3:#ffc07a;--c4:#eba6cb}
-:root{color-scheme:light;--y:#ffb619;--k:#242424;--bg:#fff;--ink:#2c2c2d;--head:#19191a;--soft:#595d60;--line:#d9dadb;--box:#f3f3f2;--link:#005f85;--mark:#ffe9b8;--note:#fff3d6;--tip:#e4f1f7;--warn:#fde6e3;--c1:#00597c;--c2:#1c6b2c;--c3:#8a3b00;--c4:#9a4672;--mono:ui-monospace,"DejaVu Sans Mono",Menlo,Consolas,monospace}
+@mixin dark{color-scheme:dark;--banner:#2a2a2c;--bg:#19191a;--ink:#dddcd8;--head:#fff;--soft:#b4b7b9;--line:#414143;--box:#2a2a2c;--link:#8ccbe6;--mark:#5a4410;--note:#3a3019;--tip:#1d3540;--warn:#4a2523;--c1:#8ccbe6;--c2:#9bd6a5;--c3:#ffc07a;--c4:#eba6cb}
+:root{color-scheme:light;--banner:#19191a;--y:#ffb619;--k:#242424;--bg:#fff;--ink:#2c2c2d;--head:#19191a;--soft:#595d60;--line:#d9dadb;--box:#f3f3f2;--link:#005f85;--mark:#ffe9b8;--note:#fff3d6;--tip:#e4f1f7;--warn:#fde6e3;--c1:#00597c;--c2:#1c6b2c;--c3:#8a3b00;--c4:#9a4672;--mono:ui-monospace,"DejaVu Sans Mono",Menlo,Consolas,monospace}
 @media screen and (prefers-color-scheme:dark){:root:not([data-theme=light]){@include dark}}
 @media screen{:root[data-theme=dark]{@include dark}}
 *{box-sizing:border-box}
