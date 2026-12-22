@@ -123,15 +123,16 @@ compare:
 
 <section class="band" id="later"><div class="in">
 <div class="hd"><h2>Ideas for later {{< status idea >}}</h2>
-<p>Not decided yet. Votes on <a href="https://ideas.galette.eu">ideas.galette.eu</a> count.</p></div>
+<p>Not decided yet. Votes on <a href="https://ideas.galette.eu">ideas.galette.eu</a> count: suggest your ideas and vote for others'.</p></div>
 <ul class="feats">
 {{< change title="Check a membership with a QR code" >}}At the entrance of an event, a scan tells whether the person is up to date.{{< /change >}}
 {{< change title="Several parents per member" >}}Families where each parent has their own rights on the child's record.{{< /change >}}
 {{< change title="Shared searches" >}}A saved search visible to the other managers.{{< /change >}}
 </ul>
+<p class="go"><a class="btn" href="https://ideas.galette.eu">Give your opinion</a><a class="btn alt" href="https://nightly.galette.eu/">Try it</a><a class="btn alt" href="{{< relref "roadmap" >}}">Roadmap</a></p>
 </div></section>
 
-{{< band id="upgrade" title="Moving to 2.0" color="grey" list="facts" text="A major version, which upgrades like the others. Nothing has to be entered again." >}}
+{{< band id="upgrade" title="Moving to 2.0" color="yellow" list="facts" text="A major version, which upgrades like the others. Nothing has to be entered again." >}}
 {{< fact title="From your version" >}}
 The upgrade starts from 1.3, as from much older versions, down to 0.63.
 {{< /fact >}}
@@ -145,7 +146,3 @@ An upgraded instance stays on the current theme, and moves to Biscuit when you d
 Galette asks for it after the upgrade, to show amounts.
 {{< /fact >}}
 {{< /band >}}
-
-{{< closing id="feedback" title="Galette 2.0 is being prepared now" url="https://ideas.galette.eu" button="Give your opinion" page="roadmap" link="Roadmap" >}}
-Suggest your ideas and vote for others': tell us what matters for your association.
-{{< /closing >}}

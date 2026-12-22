@@ -27,7 +27,7 @@ compare:
 
 <section class="band grey" aria-label="Galette, toujours"><div class="in figs">
 <div><a href="{{< relref "why" >}}#free"><strong>Libre</strong></a><span>Code ouvert, sous licence GPL.</span></div>
-<div><a href="{{< relref "why" >}}#free"><strong>Gratuite</strong></a><span>Ni abonnement, ni limites.</span></div>
+<div><a href="{{< relref "why" >}}#free"><strong>Gratuit</strong></a><span>Ni abonnement, ni limites.</span></div>
 <div><a href="{{< relref "why" >}}#data"><strong>Chez vous</strong></a><span>Les données restent à l'association.</span></div>
 <div><a href="{{< relref "plugins" >}}"><strong>Extensible</strong></a><span>Des plugins pour aller plus loin.</span></div>
 </div></section>
@@ -123,15 +123,16 @@ compare:
 
 <section class="band" id="plus-tard"><div class="in">
 <div class="hd"><h2>Des idées pour plus tard {{< status idea >}}</h2>
-<p>Pas encore décidées. Les votes sur <a href="https://ideas.galette.eu">ideas.galette.eu</a> comptent.</p></div>
+<p>Pas encore décidées. Les votes sur <a href="https://ideas.galette.eu">ideas.galette.eu</a> comptent : proposez vos idées et votez pour celles des autres.</p></div>
 <ul class="feats">
 {{< change title="Vérifier une adhésion par QR code" >}}À l'entrée d'un événement, un scan dit si la personne est à jour.{{< /change >}}
 {{< change title="Plusieurs parents par membre" >}}Des familles où chaque parent a ses droits sur la fiche de l'enfant.{{< /change >}}
 {{< change title="Recherches partagées" >}}Une recherche sauvegardée visible des autres gestionnaires.{{< /change >}}
 </ul>
+<p class="go"><a class="btn" href="https://ideas.galette.eu">Donner son avis</a><a class="btn alt" href="https://nightly.galette.eu/">Essayer</a><a class="btn alt" href="{{< relref "roadmap" >}}">Feuille de route</a></p>
 </div></section>
 
-{{< band id="mettre-a-jour" title="Passer en 2.0" color="grey" list="facts" text="Une version majeure, qui se met à jour comme les autres. Rien n'est à ressaisir." >}}
+{{< band id="mettre-a-jour" title="Passer en 2.0" color="yellow" list="facts" text="Une version majeure, qui se met à jour comme les autres. Rien n'est à ressaisir." >}}
 {{< fact title="Depuis votre version" >}}
 La mise à jour part de la 1.3, comme de versions bien plus anciennes, jusqu'à la 0.63.
 {{< /fact >}}
@@ -145,7 +146,3 @@ Une instance mise à jour reste sur le thème actuel, et passe à Biscuit quand 
 Galette la demande après la mise à jour, pour afficher les montants.
 {{< /fact >}}
 {{< /band >}}
-
-{{< closing id="avis" title="Galette 2.0 se prépare maintenant" url="https://ideas.galette.eu" button="Donner son avis" page="roadmap" link="Feuille de route" >}}
-Proposez vos idées et votez pour celles des autres : dites-nous ce qui compte pour votre association.
-{{< /closing >}}

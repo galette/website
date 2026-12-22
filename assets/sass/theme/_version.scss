@@ -50,9 +50,9 @@ body.home .v2 {
 .sections a:hover,.sections a:focus-visible{background:#ffffff17}
 /* what does not change */
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:34px 20px;text-align:center}
-.figs a{display:inline-block;color:var(--y);text-decoration:underline;text-decoration-color:rgb(255 182 25/.35);text-decoration-thickness:2px;text-underline-offset:7px}
-.figs a:hover{text-decoration-color:currentColor}
-.figs strong{display:block;white-space:nowrap;font-size:clamp(30px,3.2vw,40px);line-height:1.1;font-variant:small-caps}
+.figs a{display:inline-block;color:var(--y);text-decoration:none;text-decoration-thickness:2px;text-underline-offset:7px}
+.figs a:hover{text-decoration:underline}
+.figs strong{display:block;color:var(--y);white-space:nowrap;font-size:clamp(30px,3.2vw,40px);line-height:1.1;font-variant:small-caps}
 .figs span{display:block;margin-top:10px;color:#cfd0d0}
 /* bands */
 .lead{color:inherit;font-size:clamp(18px,1.7vw,20px);margin-top:18px;max-width:36em}
@@ -82,6 +82,8 @@ body.home .v2 {
 .phone img{display:block;width:100%;height:auto;border-radius:22px}
 .phones .phone:last-child{margin-top:40px}
 .app{text-align:center;margin-top:18px}
+/* buttons on a dark band */
+.band:not(.yellow) .btn:not(.alt){background:var(--y);color:var(--k)}.band:not(.yellow) .btn:not(.alt):hover{background:#ffc94d}
 /* payment */
 .compat{margin-top:clamp(20px,2.4vw,28px);margin-bottom:calc(-1 * clamp(12px,2vw,24px));text-align:center;font-weight:700;font-size:clamp(19px,1.9vw,23px);text-wrap:balance}
 .compat a{text-decoration:underline;text-underline-offset:3px}
