@@ -1,10 +1,22 @@
-{{- /* Contents of the page: versions of the roadmap, posts of the list, or headings when there are several */ -}}
+{{- /* Contents of the page: versions of the roadmap, releases, posts of the list, or headings when there are several */ -}}
 {{- if and (eq .Layout "roadmap") hugo.Data.roadmap -}}
 <ul>
   {{- range hugo.Data.roadmap.upcoming }}
   <li><a href="#v-{{ .name | urlize }}">{{ partial "roadmap-label" .name }}</a></li>
   {{- end }}
   <li><a href="#released">{{ i18n "roadmap.already_released" }}</a></li>
+</ul>
+{{- else if and (eq .Layout "releases") hugo.Data.releases -}}
+{{- $latest := index hugo.Data.releases 0 }}
+<ul>
+  <li><a href="#stable">{{ i18n "releases.stable" }}</a></li>
+  {{- if gt (len (where hugo.Data.releases "series" $latest.series)) 1 }}
+  <li><a href="#series">{{ i18n "releases.others" (dict "series" $latest.series) }}</a></li>
+  {{- end }}
+  <li><a href="#former">{{ i18n "roadmap.already_released" }}</a></li>
+  {{- range findRE `(?s)<h2 .*?</h2>` .Content }}
+  <li><a href="#{{ index (findRESubmatch `id="?([^" >]+)` .) 0 1 }}">{{ . | plainify }}</a></li>
+  {{- end }}
 </ul>
 {{- else if and .IsSection (eq .Section "posts") -}}
 <ul>

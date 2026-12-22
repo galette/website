@@ -1,0 +1,47 @@
+/**
+# This file is part of Galette.
+#
+# Galette is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# Galette is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with Foobar.  If not, see https://www.gnu.org/licenses/
+*/
+
+/* Releases: the stable version in a banner, those of its series, then the former ones folded by series */
+main .releases {
+.release-stable{position:relative;overflow:hidden;margin:0 0 16px;padding:26px 28px 24px;border-radius:8px;background:var(--banner);color:#fff}
+.release-stable>*{position:relative}.release-stable>img{position:absolute;right:-70px;top:-46px;width:330px;max-width:none;margin:0;border:0;border-radius:0}
+.release-date{margin:0;font-size:18px}.release-stable h2{margin:4px 0 20px;padding:0;border:0;color:var(--y);font-size:112px;line-height:.95;letter-spacing:-.04em}
+.release-main{display:inline-block;padding:13px 24px;border-radius:6px;background:var(--y);color:var(--k);font-weight:700;font-size:20px;text-decoration:none}.release-main:hover{filter:brightness(.94)}
+.release-file{margin:12px 0 18px;font-size:16px;color:#cfd0d0}.release-more{display:flex;flex-wrap:wrap;gap:4px 24px;margin:0}.release-more a{padding:4px 0;color:#fff}
+.release-stable :focus-visible{outline-color:#fff}
+.release-guides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.release-guides a{display:grid;align-content:start;gap:2px;padding:16px 20px;border-radius:8px;background:var(--box);color:var(--head);text-decoration:none}
+.release-guides b{font-size:19px}.release-guides span{color:var(--link);text-decoration:underline;text-underline-offset:.15em}.release-guides a:hover span{text-decoration-thickness:2px}
+.release-list{list-style:none;margin:0 0 1.4em;padding:0}
+.release-list li{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:0;padding:14px 0;border-top:1px solid var(--line)}.release-list li:first-child{border-top:0}
+.release-version{margin-right:8px;font-size:23px}.release-list time{display:inline-block;color:var(--soft);font-size:16px}
+.release-list p{margin:2px 0;font-size:16px;line-height:1.45}.release-links{display:flex;gap:18px;font-size:16px}
+.release-get{flex:none;display:grid;padding:6px 16px;border:2px solid var(--y);border-radius:6px;color:var(--head);font-weight:700;line-height:1.3;text-align:center;text-decoration:none}
+.release-get:hover{background:var(--y);color:var(--k)}.release-get small{font-size:14px;font-weight:400}
+.release-former{position:relative;display:grid;align-content:center;min-height:220px;margin:44px 0 16px;padding:24px 250px 24px 24px;border-radius:8px;background:var(--box);color:var(--head)}
+.release-former h2{margin:0 0 10px;padding:0;border:0;font-size:34px}.release-former p{margin:0}
+.roadmap-jar{position:absolute;right:22px;bottom:8px;width:200px;height:209px;overflow:visible}.roadmap-jar .smoke{opacity:0}
+details{margin:0 0 8px;padding:0 18px}summary{padding:12px 0;color:var(--head)}details[open] summary{margin:0}
+summary b{margin:0 8px 0 4px;font-size:20px}summary span{color:var(--soft);font-weight:400;font-size:16px}details+p{margin-top:16px}
+@media(max-width:640px){
+.release-stable{padding:22px 20px}.release-stable>img{right:-62px;top:-30px;width:190px}.release-date{max-width:calc(100% - 110px)}.release-stable h2{margin-top:14px;font-size:84px}
+.release-main{display:block;padding:13px 10px;text-align:center}.release-guides{grid-template-columns:minmax(0,1fr);gap:10px}
+.release-list li{gap:12px}.release-get{padding:6px 12px}
+.release-list li:has(p){display:block}.release-list li:has(p) .release-get{display:block;margin-top:10px}.release-list li:has(p) small{margin-left:8px}
+.release-former{padding:22px 20px 220px}.roadmap-jar{right:50%;transform:translateX(50%)}
+}
+}

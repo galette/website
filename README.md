@@ -14,3 +14,9 @@ The roadmap page (`content/en/roadmap.md`, `layouts/_default/roadmap.html`) is r
 The deploy workflow refreshes it before each build, the daily one included, with the `ROADMAP_TOKEN` secret: a fine-grained token owned by the galette organization, with the read-only "Projects" organization permission. The data is published with the site (`roadmap/roadmap.json`): when the project cannot be read, the data of the last deployment is used, or the committed `data/roadmap.json` when it is more recent.
 
 To refresh it locally: `ROADMAP_TOKEN=$(gh auth token) python3 bin/fetch_roadmap.py`.
+
+## Releases page
+
+The releases page (`content/en/releases.md`, `layouts/_default/releases.html`) is rendered from `data/releases.json`, which `bin/fetch_releases.py` builds from the [releases of Galette on GitHub](https://github.com/galette/galette/releases), before each deployment. A release is linked to its announcement by the version in the slug of the post, which must have the `release` tag.
+
+The dates in the committed `data/releases.json` are kept: those of the releases up to 1.2.1 are not the ones of GitHub, where they were imported later.

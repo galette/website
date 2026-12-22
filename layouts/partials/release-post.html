@@ -1,0 +1,16 @@
+{{- /*
+  Announcement of a release, in the current language, or false. Params: the version.
+  The first number in the slug of a post tagged "release" is its version: galette-1-3-5, galette-1-1-5.2,
+  galette-0-9-galette-has-come. A post about 0.7 announces 0.7.0.
+*/ -}}
+{{- $found := false }}
+{{- $version := . }}
+{{- range $post := where site.RegularPages "Type" "posts" }}
+  {{- if and (not $found) (in .Params.tags "release") }}
+    {{- with index (findRE `\d+([-.]\d+)+` .Slug 1) 0 }}
+      {{- $number := replace . "-" "." }}
+      {{- if or (eq $number $version) (eq (printf "%s.0" $number) $version) }}{{ $found = $post }}{{ end }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+{{- return $found }}

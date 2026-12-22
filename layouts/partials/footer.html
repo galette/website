@@ -7,7 +7,7 @@
         <ul>
           <li><a href="{{ relref . "why" }}">{{ i18n "menus.why" }}</a></li>
           <li><a href="https://demo.galette.eu/">{{ i18n "menus.demo" }}</a></li>
-          <li><a href="https://galette.eu/download/">{{ i18n "global.downloads" }}</a></li>
+          <li><a href="{{ relref . "releases" }}">{{ i18n "global.downloads" }}</a></li>
           <li><a href="{{ .Site.Params.galette_nightly_url }}">{{ i18n "global.nightly" }}</a></li>
         </ul>
       </div>

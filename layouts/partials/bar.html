@@ -7,7 +7,7 @@
       <nav aria-label="Galette">
         <a href="https://demo.galette.eu/">{{ i18n "menus.demo" }}</a>
         <a href="{{ .Site.Params.galette_doc_url }}/{{ .Lang }}/master/">{{ i18n "menus.doc" }}</a>
-        <a href="https://galette.eu/download/">{{ i18n "global.downloads" }}</a>
+        <a href="{{ relref . "releases" }}">{{ i18n "global.downloads" }}</a>
       </nav>
       {{ partial "languages.html" . }}
       <button type="button" id="theme" data-dark="{{ i18n "global.theme_dark" }}" data-light="{{ i18n "global.theme_light" }}" hidden>

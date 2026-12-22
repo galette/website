@@ -1,0 +1,812 @@
+[
+  {
+    "version": "1.3.5",
+    "series": "1.3",
+    "date": "2026-12-15",
+    "file": "galette-1.3.5.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.3.5/galette-1.3.5.tar.bz2",
+    "size": 14102470,
+    "signature": "https://github.com/galette/galette/releases/download/1.3.5/galette-1.3.5.tar.bz2.asc"
+  },
+  {
+    "version": "1.3.4",
+    "series": "1.3",
+    "date": "2026-11-24",
+    "file": "galette-1.3.4.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.3.4/galette-1.3.4.tar.bz2",
+    "size": 13818141,
+    "signature": "https://github.com/galette/galette/releases/download/1.3.4/galette-1.3.4.tar.bz2.asc"
+  },
+  {
+    "version": "1.3.3",
+    "series": "1.3",
+    "date": "2026-11-11",
+    "file": "galette-1.3.3.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.3.3/galette-1.3.3.tar.bz2",
+    "size": 13816135,
+    "signature": "https://github.com/galette/galette/releases/download/1.3.3/galette-1.3.3.tar.bz2.asc"
+  },
+  {
+    "version": "1.3.2",
+    "series": "1.3",
+    "date": "2026-11-03",
+    "file": "galette-1.3.2.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.3.2/galette-1.3.2.tar.bz2",
+    "size": 13810400,
+    "signature": "https://github.com/galette/galette/releases/download/1.3.2/galette-1.3.2.tar.bz2.asc"
+  },
+  {
+    "version": "1.3.1",
+    "series": "1.3",
+    "date": "2026-10-18",
+    "file": "galette-1.3.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.3.1/galette-1.3.1.tar.bz2",
+    "size": 12992760,
+    "signature": "https://github.com/galette/galette/releases/download/1.3.1/galette-1.3.1.tar.bz2.asc"
+  },
+  {
+    "version": "1.3.0",
+    "series": "1.3",
+    "date": "2026-10-03",
+    "file": "galette-1.3.0.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.3.0/galette-1.3.0.tar.bz2",
+    "size": 12833907,
+    "signature": "https://github.com/galette/galette/releases/download/1.3.0/galette-1.3.0.tar.bz2.asc"
+  },
+  {
+    "version": "1.2.1",
+    "series": "1.2",
+    "date": "2025-12-08",
+    "file": "galette-1.2.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.2.1/galette-1.2.1.tar.bz2",
+    "size": 13185354,
+    "signature": "https://github.com/galette/galette/releases/download/1.2.1/galette-1.2.1.tar.bz2.asc"
+  },
+  {
+    "version": "1.2.0.1",
+    "series": "1.2",
+    "date": "2025-10-12",
+    "file": "galette-1.2.0.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.2.0.1/galette-1.2.0.1.tar.bz2",
+    "size": 12389753,
+    "signature": "https://github.com/galette/galette/releases/download/1.2.0.1/galette-1.2.0.1.tar.bz2.asc"
+  },
+  {
+    "version": "1.2.0",
+    "series": "1.2",
+    "date": "2025-10-09",
+    "file": "galette-1.2.0.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.2.0/galette-1.2.0.tar.bz2",
+    "size": 12388330,
+    "signature": "https://github.com/galette/galette/releases/download/1.2.0/galette-1.2.0.tar.bz2.asc"
+  },
+  {
+    "version": "1.1.6.2",
+    "series": "1.1",
+    "date": "2025-10-03",
+    "file": "galette-1.1.6.2.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.1.6.2/galette-1.1.6.2.tar.bz2",
+    "size": 9691794,
+    "signature": "https://github.com/galette/galette/releases/download/1.1.6.2/galette-1.1.6.2.tar.bz2.asc"
+  },
+  {
+    "version": "1.1.6.1",
+    "series": "1.1",
+    "date": "2025-09-03",
+    "file": "galette-1.1.6.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.1.6.1/galette-1.1.6.1.tar.bz2",
+    "size": 9690952,
+    "signature": "https://github.com/galette/galette/releases/download/1.1.6.1/galette-1.1.6.1.tar.bz2.asc"
+  },
+  {
+    "version": "1.1.6",
+    "series": "1.1",
+    "date": "2025-09-03",
+    "file": "galette-1.1.6.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.1.6/galette-1.1.6.tar.bz2",
+    "size": 9695069,
+    "signature": "https://github.com/galette/galette/releases/download/1.1.6/galette-1.1.6.tar.bz2.asc"
+  },
+  {
+    "version": "1.1.5.2",
+    "series": "1.1",
+    "date": "2025-01-12",
+    "file": "galette-1.1.5.2.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.1.5.2/galette-1.1.5.2.tar.bz2",
+    "size": 9692203,
+    "signature": "https://github.com/galette/galette/releases/download/1.1.5.2/galette-1.1.5.2.tar.bz2.asc"
+  },
+  {
+    "version": "1.1.5.1",
+    "series": "1.1",
+    "date": "2025-01-04",
+    "file": "galette-1.1.5.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.1.5.1/galette-1.1.5.1.tar.bz2",
+    "size": 9695551,
+    "signature": "https://github.com/galette/galette/releases/download/1.1.5.1/galette-1.1.5.1.tar.bz2.asc"
+  },
+  {
+    "version": "1.1.5",
+    "series": "1.1",
+    "date": "2024-12-31",
+    "file": "galette-1.1.5.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.1.5/galette-1.1.5.tar.bz2",
+    "size": 9692833,
+    "signature": null
+  },
+  {
+    "version": "1.1.4",
+    "series": "1.1",
+    "date": "2024-10-20",
+    "file": "galette-1.1.4.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.1.4/galette-1.1.4.tar.bz2",
+    "size": 9602692,
+    "signature": "https://github.com/galette/galette/releases/download/1.1.4/galette-1.1.4.tar.bz2.asc"
+  },
+  {
+    "version": "1.1.3",
+    "series": "1.1",
+    "date": "2024-07-09",
+    "file": "galette-1.1.3.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.1.3/galette-1.1.3.tar.bz2",
+    "size": 9473990,
+    "signature": "https://github.com/galette/galette/releases/download/1.1.3/galette-1.1.3.tar.bz2.asc"
+  },
+  {
+    "version": "1.1.2",
+    "series": "1.1",
+    "date": "2024-07-06",
+    "file": "galette-1.1.2.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.1.2/galette-1.1.2.tar.bz2",
+    "size": 9472727,
+    "signature": "https://github.com/galette/galette/releases/download/1.1.2/galette-1.1.2.tar.bz2.asc"
+  },
+  {
+    "version": "1.1.1",
+    "series": "1.1",
+    "date": "2024-06-15",
+    "file": "galette-1.1.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.1.1/galette-1.1.1.tar.bz2",
+    "size": 9413978,
+    "signature": "https://github.com/galette/galette/releases/download/1.1.1/galette-1.1.1.tar.bz2.asc"
+  },
+  {
+    "version": "1.1.0",
+    "series": "1.1",
+    "date": "2024-06-08",
+    "file": "galette-1.1.0.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.1.0/galette-1.1.0.tar.bz2",
+    "size": 9404704,
+    "signature": "https://github.com/galette/galette/releases/download/1.1.0/galette-1.1.0.tar.bz2.asc"
+  },
+  {
+    "version": "1.0.4",
+    "series": "1.0",
+    "date": "2024-03-23",
+    "file": "galette-1.0.4.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.0.4/galette-1.0.4.tar.bz2",
+    "size": 9119625,
+    "signature": "https://github.com/galette/galette/releases/download/1.0.4/galette-1.0.4.tar.bz2.asc"
+  },
+  {
+    "version": "1.0.3",
+    "series": "1.0",
+    "date": "2024-03-01",
+    "file": "galette-1.0.3.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.0.3/galette-1.0.3.tar.bz2",
+    "size": 9119570,
+    "signature": "https://github.com/galette/galette/releases/download/1.0.3/galette-1.0.3.tar.bz2.asc"
+  },
+  {
+    "version": "1.0.2",
+    "series": "1.0",
+    "date": "2024-02-03",
+    "file": "galette-1.0.2.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.0.2/galette-1.0.2.tar.bz2",
+    "size": 9136103,
+    "signature": "https://github.com/galette/galette/releases/download/1.0.2/galette-1.0.2.tar.bz2.asc"
+  },
+  {
+    "version": "1.0.1",
+    "series": "1.0",
+    "date": "2024-01-16",
+    "file": "galette-1.0.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.0.1/galette-1.0.1.tar.bz2",
+    "size": 9136569,
+    "signature": null
+  },
+  {
+    "version": "1.0.0",
+    "series": "1.0",
+    "date": "2023-12-07",
+    "file": "galette-1.0.0.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/1.0.0/galette-1.0.0.tar.bz2",
+    "size": 9136017,
+    "signature": null
+  },
+  {
+    "version": "0.9.6.1",
+    "series": "0.9",
+    "date": "2021-12-16",
+    "file": "galette-0.9.6.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.9.6.1/galette-0.9.6.1.tar.bz2",
+    "size": 7372566,
+    "signature": "https://github.com/galette/galette/releases/download/0.9.6.1/galette-0.9.6.1.tar.bz2.asc"
+  },
+  {
+    "version": "0.9.6",
+    "series": "0.9",
+    "date": "2021-11-29",
+    "file": "galette-0.9.6.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.9.6/galette-0.9.6.tar.bz2",
+    "size": 7372435,
+    "signature": "https://github.com/galette/galette/releases/download/0.9.6/galette-0.9.6.tar.bz2.asc"
+  },
+  {
+    "version": "0.9.5.2",
+    "series": "0.9",
+    "date": "2021-11-07",
+    "file": "galette-0.9.5.2.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.9.5.2/galette-0.9.5.2.tar.bz2",
+    "size": 7129290,
+    "signature": "https://github.com/galette/galette/releases/download/0.9.5.2/galette-0.9.5.2.tar.bz2.asc"
+  },
+  {
+    "version": "0.9.5.1",
+    "series": "0.9",
+    "date": "2021-10-23",
+    "file": "galette-0.9.5.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.9.5.1/galette-0.9.5.1.tar.bz2",
+    "size": 7148203,
+    "signature": "https://github.com/galette/galette/releases/download/0.9.5.1/galette-0.9.5.1.tar.bz2.asc"
+  },
+  {
+    "version": "0.9.5",
+    "series": "0.9",
+    "date": "2021-07-23",
+    "file": "galette-0.9.5.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.9.5/galette-0.9.5.tar.bz2",
+    "size": 6800817,
+    "signature": "https://github.com/galette/galette/releases/download/0.9.5/galette-0.9.5.tar.bz2.asc"
+  },
+  {
+    "version": "0.9.4.2",
+    "series": "0.9",
+    "date": "2020-11-01",
+    "file": "galette-0.9.4.2.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.9.4.2/galette-0.9.4.2.tar.bz2",
+    "size": 7065192,
+    "signature": "https://github.com/galette/galette/releases/download/0.9.4.2/galette-0.9.4.2.tar.bz2.asc"
+  },
+  {
+    "version": "0.9.4.1",
+    "series": "0.9",
+    "date": "2020-10-18",
+    "file": "galette-0.9.4.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.9.4.1/galette-0.9.4.1.tar.bz2",
+    "size": 7081492,
+    "signature": "https://github.com/galette/galette/releases/download/0.9.4.1/galette-0.9.4.1.tar.bz2.asc"
+  },
+  {
+    "version": "0.9.4",
+    "series": "0.9",
+    "date": "2020-07-04",
+    "file": "galette-0.9.4.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.9.4/galette-0.9.4.tar.bz2",
+    "size": 7077480,
+    "signature": "https://github.com/galette/galette/releases/download/0.9.4/galette-0.9.4.tar.bz2.asc"
+  },
+  {
+    "version": "0.9.3.1",
+    "series": "0.9",
+    "date": "2020-02-13",
+    "file": "galette-0.9.3.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.9.3.1/galette-0.9.3.1.tar.bz2",
+    "size": 5590993,
+    "signature": "https://github.com/galette/galette/releases/download/0.9.3.1/galette-0.9.3.1.tar.bz2.asc"
+  },
+  {
+    "version": "0.9.3",
+    "series": "0.9",
+    "date": "2019-12-01",
+    "file": "galette-0.9.3.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.9.3/galette-0.9.3.tar.bz2",
+    "size": 5596388,
+    "signature": "https://github.com/galette/galette/releases/download/0.9.3/galette-0.9.3.tar.bz2.asc"
+  },
+  {
+    "version": "0.9.2.1",
+    "series": "0.9",
+    "date": "2019-01-27",
+    "file": "galette-0.9.2.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.9.2.1/galette-0.9.2.1.tar.bz2",
+    "size": 5495322,
+    "signature": "https://github.com/galette/galette/releases/download/0.9.2.1/galette-0.9.2.1.tar.bz2.asc"
+  },
+  {
+    "version": "0.9.2",
+    "series": "0.9",
+    "date": "2018-12-25",
+    "file": "galette-0.9.2.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.9.2/galette-0.9.2.tar.bz2",
+    "size": 5507271,
+    "signature": "https://github.com/galette/galette/releases/download/0.9.2/galette-0.9.2.tar.bz2.asc"
+  },
+  {
+    "version": "0.9.1.2",
+    "series": "0.9",
+    "date": "2018-05-26",
+    "file": "galette-0.9.1.2.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.9.1.2/galette-0.9.1.2.tar.bz2",
+    "size": 4136953,
+    "signature": "https://github.com/galette/galette/releases/download/0.9.1.2/galette-0.9.1.2.tar.bz2.asc"
+  },
+  {
+    "version": "0.9.1.1",
+    "series": "0.9",
+    "date": "2018-05-09",
+    "file": "galette-0.9.1.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.9.1.1/galette-0.9.1.1.tar.bz2",
+    "size": 4136295,
+    "signature": "https://github.com/galette/galette/releases/download/0.9.1.1/galette-0.9.1.1.tar.bz2.asc"
+  },
+  {
+    "version": "0.9.1",
+    "series": "0.9",
+    "date": "2018-04-30",
+    "file": "galette-0.9.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.9.1/galette-0.9.1.tar.bz2",
+    "size": 4134271,
+    "signature": "https://github.com/galette/galette/releases/download/0.9.1/galette-0.9.1.tar.bz2.asc"
+  },
+  {
+    "version": "0.9",
+    "series": "0.9",
+    "date": "2017-12-21",
+    "file": "galette-0.9.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.9/galette-0.9.tar.bz2",
+    "size": 4058387,
+    "signature": "https://github.com/galette/galette/releases/download/0.9/galette-0.9.tar.bz2.asc"
+  },
+  {
+    "version": "0.8.3.4",
+    "series": "0.8",
+    "date": "2017-05-18",
+    "file": "galette-0.8.3.4.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.8.3.4/galette-0.8.3.4.tar.bz2",
+    "size": 3170566,
+    "signature": "https://github.com/galette/galette/releases/download/0.8.3.4/galette-0.8.3.4.tar.bz2.asc"
+  },
+  {
+    "version": "0.8.3.3",
+    "series": "0.8",
+    "date": "2016-12-24",
+    "file": "galette-0.8.3.3.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.8.3.3/galette-0.8.3.3.tar.bz2",
+    "size": 3170644,
+    "signature": "https://github.com/galette/galette/releases/download/0.8.3.3/galette-0.8.3.3.tar.bz2.asc"
+  },
+  {
+    "version": "0.8.3.2",
+    "series": "0.8",
+    "date": "2016-12-16",
+    "file": "galette-0.8.3.2.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.8.3.2/galette-0.8.3.2.tar.bz2",
+    "size": 3170554,
+    "signature": "https://github.com/galette/galette/releases/download/0.8.3.2/galette-0.8.3.2.tar.bz2.asc"
+  },
+  {
+    "version": "0.8.3.1",
+    "series": "0.8",
+    "date": "2016-12-15",
+    "file": "galette-0.8.3.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.8.3.1/galette-0.8.3.1.tar.bz2",
+    "size": 3170686,
+    "signature": "https://github.com/galette/galette/releases/download/0.8.3.1/galette-0.8.3.1.tar.bz2.asc"
+  },
+  {
+    "version": "0.8.3",
+    "series": "0.8",
+    "date": "2016-10-18",
+    "file": "galette-0.8.3.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.8.3/galette-0.8.3.tar.bz2",
+    "size": 3170152,
+    "signature": null
+  },
+  {
+    "version": "0.8.2.3",
+    "series": "0.8",
+    "date": "2016-06-06",
+    "file": "galette-0.8.2.3.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.8.2.3/galette-0.8.2.3.tar.bz2",
+    "size": 3151727,
+    "signature": "https://github.com/galette/galette/releases/download/0.8.2.3/galette-0.8.2.3.tar.bz2.asc"
+  },
+  {
+    "version": "0.8.2.2",
+    "series": "0.8",
+    "date": "2015-10-19",
+    "file": "galette-0.8.2.2.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.8.2.2/galette-0.8.2.2.tar.bz2",
+    "size": 3148126,
+    "signature": "https://github.com/galette/galette/releases/download/0.8.2.2/galette-0.8.2.2.tar.bz2.asc"
+  },
+  {
+    "version": "0.8.2.1",
+    "series": "0.8",
+    "date": "2015-08-02",
+    "file": "galette-0.8.2.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.8.2.1/galette-0.8.2.1.tar.bz2",
+    "size": 3148280,
+    "signature": "https://github.com/galette/galette/releases/download/0.8.2.1/galette-0.8.2.1.tar.bz2.asc"
+  },
+  {
+    "version": "0.8.2",
+    "series": "0.8",
+    "date": "2015-06-09",
+    "file": "galette-0.8.2.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.8.2/galette-0.8.2.tar.bz2",
+    "size": 3146078,
+    "signature": "https://github.com/galette/galette/releases/download/0.8.2/galette-0.8.2.tar.bz2.asc"
+  },
+  {
+    "version": "0.8.1",
+    "series": "0.8",
+    "date": "2014-10-29",
+    "file": "galette-0.8.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.8.1/galette-0.8.1.tar.bz2",
+    "size": 3096680,
+    "signature": "https://github.com/galette/galette/releases/download/0.8.1/galette-0.8.1.tar.bz2.asc"
+  },
+  {
+    "version": "0.8",
+    "series": "0.8",
+    "date": "2014-09-14",
+    "file": "galette-0.8.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.8/galette-0.8.tar.bz2",
+    "size": 3095160,
+    "signature": "https://github.com/galette/galette/releases/download/0.8/galette-0.8.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.8",
+    "series": "0.7",
+    "date": "2013-12-22",
+    "file": "galette-0.7.8.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.8/galette-0.7.8.tar.bz2",
+    "size": 2894340,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.8/galette-0.7.8.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.7",
+    "series": "0.7",
+    "date": "2013-11-29",
+    "file": "galette-0.7.7.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.7/galette-0.7.7.tar.bz2",
+    "size": 2894046,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.7/galette-0.7.7.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.6.1",
+    "series": "0.7",
+    "date": "2013-10-29",
+    "file": "galette-0.7.6.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.6.1/galette-0.7.6.1.tar.bz2",
+    "size": 2889259,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.6.1/galette-0.7.6.1.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.6",
+    "series": "0.7",
+    "date": "2013-10-19",
+    "file": "galette-0.7.6.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.6/galette-0.7.6.tar.bz2",
+    "size": 2888585,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.6/galette-0.7.6.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.5.5",
+    "series": "0.7",
+    "date": "2013-10-12",
+    "file": "galette-0.7.5.5.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.5.5/galette-0.7.5.5.tar.bz2",
+    "size": 2886461,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.5.5/galette-0.7.5.5.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.5.4",
+    "series": "0.7",
+    "date": "2013-10-06",
+    "file": "galette-0.7.5.4.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.5.4/galette-0.7.5.4.tar.bz2",
+    "size": 2886120,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.5.4/galette-0.7.5.4.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.5.3",
+    "series": "0.7",
+    "date": "2013-09-18",
+    "file": "galette-0.7.5.3.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.5.3/galette-0.7.5.3.tar.bz2",
+    "size": 2886240,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.5.3/galette-0.7.5.3.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.5.2",
+    "series": "0.7",
+    "date": "2013-09-11",
+    "file": "galette-0.7.5.2.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.5.2/galette-0.7.5.2.tar.bz2",
+    "size": 2886412,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.5.2/galette-0.7.5.2.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.5.1",
+    "series": "0.7",
+    "date": "2013-08-26",
+    "file": "galette-0.7.5.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.5.1/galette-0.7.5.1.tar.bz2",
+    "size": 2993695,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.5.1/galette-0.7.5.1.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.5",
+    "series": "0.7",
+    "date": "2013-08-17",
+    "file": "galette-0.7.5.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.5/galette-0.7.5.tar.bz2",
+    "size": 2993383,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.5/galette-0.7.5.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.4.5",
+    "series": "0.7",
+    "date": "2013-07-05",
+    "file": "galette-0.7.4.5.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.4.5/galette-0.7.4.5.tar.bz2",
+    "size": 3043843,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.4.5/galette-0.7.4.5.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.4.4",
+    "series": "0.7",
+    "date": "2013-06-29",
+    "file": "galette-0.7.4.4.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.4.4/galette-0.7.4.4.tar.bz2",
+    "size": 3029264,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.4.4/galette-0.7.4.4.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.4.3",
+    "series": "0.7",
+    "date": "2013-06-22",
+    "file": "galette-0.7.4.3.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.4.3/galette-0.7.4.3.tar.bz2",
+    "size": 3033534,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.4.3/galette-0.7.4.3.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.4.2",
+    "series": "0.7",
+    "date": "2013-05-11",
+    "file": "galette-0.7.4.2.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.4.2/galette-0.7.4.2.tar.bz2",
+    "size": 3082240,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.4.2/galette-0.7.4.2.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.4.1",
+    "series": "0.7",
+    "date": "2013-05-01",
+    "file": "galette-0.7.4.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.4.1/galette-0.7.4.1.tar.bz2",
+    "size": 3023428,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.4.1/galette-0.7.4.1.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.4",
+    "series": "0.7",
+    "date": "2013-02-23",
+    "file": "galette-0.7.4.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.4/galette-0.7.4.tar.bz2",
+    "size": 3022071,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.4/galette-0.7.4.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.3.2",
+    "series": "0.7",
+    "date": "2013-01-19",
+    "file": "galette-0.7.3.2.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.3.2/galette-0.7.3.2.tar.bz2",
+    "size": 2949083,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.3.2/galette-0.7.3.2.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.3.1",
+    "series": "0.7",
+    "date": "2013-01-05",
+    "file": "galette-0.7.3.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.3.1/galette-0.7.3.1.tar.bz2",
+    "size": 2949676,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.3.1/galette-0.7.3.1.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.3",
+    "series": "0.7",
+    "date": "2013-01-01",
+    "file": "galette-0.7.3.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.3/galette-0.7.3.tar.bz2",
+    "size": 2947848,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.3/galette-0.7.3.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.2.9",
+    "series": "0.7",
+    "date": "2012-12-22",
+    "file": "galette-0.7.2.9.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.2.9/galette-0.7.2.9.tar.bz2",
+    "size": 2846996,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.2.9/galette-0.7.2.9.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.2.8",
+    "series": "0.7",
+    "date": "2012-12-19",
+    "file": "galette-0.7.2.8.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.2.8/galette-0.7.2.8.tar.bz2",
+    "size": 2847321,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.2.8/galette-0.7.2.8.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.2.7",
+    "series": "0.7",
+    "date": "2012-12-14",
+    "file": "galette-0.7.2.7.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.2.7/galette-0.7.2.7.tar.bz2",
+    "size": 2847520,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.2.7/galette-0.7.2.7.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.2.6",
+    "series": "0.7",
+    "date": "2012-12-09",
+    "file": "galette-0.7.2.6.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.2.6/galette-0.7.2.6.tar.bz2",
+    "size": 2847498,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.2.6/galette-0.7.2.6.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.2.5",
+    "series": "0.7",
+    "date": "2012-12-07",
+    "file": "galette-0.7.2.5.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.2.5/galette-0.7.2.5.tar.bz2",
+    "size": 2847248,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.2.5/galette-0.7.2.5.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.2.4",
+    "series": "0.7",
+    "date": "2012-12-05",
+    "file": "galette-0.7.2.4.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.2.4/galette-0.7.2.4.tar.bz2",
+    "size": 2908160,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.2.4/galette-0.7.2.4.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.2.3",
+    "series": "0.7",
+    "date": "2012-12-04",
+    "file": "galette-0.7.2.3.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.2.3/galette-0.7.2.3.tar.bz2",
+    "size": 2908160,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.2.3/galette-0.7.2.3.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.2.2",
+    "series": "0.7",
+    "date": "2012-11-21",
+    "file": "galette-0.7.2.2.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.2.2/galette-0.7.2.2.tar.bz2",
+    "size": 2869038,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.2.2/galette-0.7.2.2.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.2.1",
+    "series": "0.7",
+    "date": "2012-11-19",
+    "file": "galette-0.7.2.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.2.1/galette-0.7.2.1.tar.bz2",
+    "size": 2869064,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.2.1/galette-0.7.2.1.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.2",
+    "series": "0.7",
+    "date": "2012-10-29",
+    "file": "galette-0.7.2.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.2/galette-0.7.2.tar.bz2",
+    "size": 2865734,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.2/galette-0.7.2.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.1.7",
+    "series": "0.7",
+    "date": "2012-10-18",
+    "file": "galette-0.7.1.7.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.1.7/galette-0.7.1.7.tar.bz2",
+    "size": 2842993,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.1.7/galette-0.7.1.7.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.1.6",
+    "series": "0.7",
+    "date": "2012-10-18",
+    "file": "galette-0.7.1.6.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.1.6/galette-0.7.1.6.tar.bz2",
+    "size": 2836208,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.1.6/galette-0.7.1.6.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.1.5",
+    "series": "0.7",
+    "date": "2012-10-08",
+    "file": "galette-0.7.1.5.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.1.5/galette-0.7.1.5.tar.bz2",
+    "size": 2840190,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.1.5/galette-0.7.1.5.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.1.4",
+    "series": "0.7",
+    "date": "2012-10-07",
+    "file": "galette-0.7.1.4.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.1.4/galette-0.7.1.4.tar.bz2",
+    "size": 2838147,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.1.4/galette-0.7.1.4.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.1.3",
+    "series": "0.7",
+    "date": "2012-10-07",
+    "file": "galette-0.7.1.3.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.1.3/galette-0.7.1.3.tar.bz2",
+    "size": 2838931,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.1.3/galette-0.7.1.3.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.1.2",
+    "series": "0.7",
+    "date": "2012-10-07",
+    "file": "galette-0.7.1.2.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.1.2/galette-0.7.1.2.tar.bz2",
+    "size": 2838332,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.1.2/galette-0.7.1.2.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.1.1",
+    "series": "0.7",
+    "date": "2012-10-07",
+    "file": "galette-0.7.1.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.1.1/galette-0.7.1.1.tar.bz2",
+    "size": 2835958,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.1.1/galette-0.7.1.1.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.1",
+    "series": "0.7",
+    "date": "2012-10-06",
+    "file": "galette-0.7.1.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.1/galette-0.7.1.tar.bz2",
+    "size": 2826906,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.1/galette-0.7.1.tar.bz2.asc"
+  },
+  {
+    "version": "0.7.0",
+    "series": "0.7",
+    "date": "2012-02-20",
+    "file": "galette-0.7.0.tar.bz2",
+    "url": "https://github.com/galette/galette/releases/download/0.7.0/galette-0.7.0.tar.bz2",
+    "size": 2969121,
+    "signature": "https://github.com/galette/galette/releases/download/0.7.0/galette-0.7.0.tar.bz2.asc"
+  }
+]
