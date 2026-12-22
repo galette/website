@@ -10,7 +10,7 @@ intro: "Galette is free membership management software for associations: member 
 more_page: "why"
 more_link: "Why Galette?"
 try_url: "https://nightly.galette.eu/"
-try_link: "Discover"
+try_link: "Try it"
 compare:
   before: "2.0/classic.webp"
   after: "2.0/biscuit.webp"
@@ -118,7 +118,6 @@ compare:
 <ul class="feats">
 {{< change title="ObjectsLend 3.0" status="ok" >}}Catalog, bookings, calendar, email reminders, QR codes.{{< /change >}}
 {{< change title="Events 3.0" status="run" >}}Bookings and public pages reworked for the new version.{{< /change >}}
-{{< change title="Simpler installation" status="run" >}}One confirmation is enough, and all the plugin databases are upgraded at once.{{< /change >}}
 {{< change title="Settings in the same place" status="ok" >}}Plugin settings join the configuration menu.{{< /change >}}
 </ul>
 </div></section>

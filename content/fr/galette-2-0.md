@@ -10,7 +10,7 @@ intro: "Galette est un logiciel libre de gestion d'adhérents pour les associati
 more_page: "why"
 more_link: "Pourquoi Galette ?"
 try_url: "https://nightly.galette.eu/"
-try_link: "Découvrir"
+try_link: "Essayer"
 compare:
   before: "2.0/classic.webp"
   after: "2.0/biscuit.webp"
@@ -118,7 +118,6 @@ compare:
 <ul class="feats">
 {{< change title="ObjectsLend 3.0" status="ok" >}}Catalogue, réservations, calendrier, rappels par courriel, QR codes.{{< /change >}}
 {{< change title="Events 3.0" status="run" >}}Réservations et pages publiques reprises pour la nouvelle version.{{< /change >}}
-{{< change title="Installation simplifiée" status="run" >}}Une confirmation suffit, et toutes les bases de plugins se mettent à jour d'un coup.{{< /change >}}
 {{< change title="Réglages au même endroit" status="ok" >}}Les réglages des plugins rejoignent le menu de configuration.{{< /change >}}
 </ul>
 </div></section>
