@@ -112,6 +112,8 @@ menus.history:
   other: "History"
 menus.roadmap:
   other: "Roadmap"
+menus.releases:
+  other: "Releases"
 menus.posts:
   other: "Posts"
 menus.contribute:
@@ -157,7 +159,7 @@ roadmap.released:
 roadmap.already_released:
   other: "Already eaten up"
 roadmap.releases:
-  other: "Every released version and what it brought, on GitHub"
+  other: "Every released version, to download"
 roadmap.done_pct:
   other: "{{ .pct }}% done"
 roadmap.maintenance:
@@ -266,3 +268,46 @@ version.status.idea:
   other: "Under study"
 home.hero.next:
   other: "Galette gets a fresh look"
+releases.stable:
+  other: "Stable version"
+releases.released_on:
+  other: "Stable version, released on {{ .date }}"
+releases.get:
+  other: "Download Galette {{ .version }}"
+releases.ready:
+  other: "The complete archive, ready to install."
+releases.read_announcement:
+  other: "Read the announcement"
+releases.changelog:
+  other: "Changelog"
+releases.signature:
+  other: "Signature"
+releases.install:
+  other: "First installation"
+releases.install_guide:
+  other: "Follow the installation guide"
+releases.update:
+  other: "Update"
+releases.update_guide:
+  other: "Back up your database, then follow the guide"
+releases.others:
+  other: "Other {{ .series }} versions"
+releases.unmaintained:
+  other: "These versions are no longer maintained: they no longer get fixes, not even security ones. For a new installation, use {{ .version }}."
+releases.count:
+  one: "{{ .Count }} version"
+  other: "{{ .Count }} versions"
+releases.years:
+  other: "{{ .from }} to {{ .to }}"
+releases.older:
+  other: "Versions older than 0.7 are in the <a href=\"{{ .url }}\">archives</a>."
+releases.announcement:
+  other: "Announcement"
+releases.download:
+  other: "Download"
+releases.of:
+  other: "{{ .what }} of Galette {{ .version }}"
+releases.download_of:
+  other: "Download Galette {{ .version }}, {{ .size }}"
+releases.size:
+  other: "{{ .size }} MB"

@@ -1,0 +1,63 @@
+{{- /*
+  Releases page, rendered from data/releases.json (see bin/fetch_releases.py), latest version first.
+  The sections after the releases come from the content file.
+*/ -}}
+{{ define "main" }}
+  {{- $releases := hugo.Data.releases }}
+  {{- /* Published with the site: bin/fetch_releases.py falls back on it when GitHub cannot be read */ -}}
+  {{- if eq .Lang hugo.Sites.Default.Language.Lang }}{{ (resources.FromString "releases/releases.json" (jsonify (dict "indent" "  ") $releases)).Publish }}{{ end }}
+  {{- $doc := printf "%s/%s/master" .Site.Params.galette_doc_url .Lang }}
+  {{- $latest := index $releases 0 }}
+  <article class="releases">
+    <section class="release-stable" id="stable" aria-labelledby="stable-title">
+      <img src="{{ "assets/images/biscuit.svg" | relURL }}" alt="" width="440" height="432">
+      <p class="release-date">{{ i18n "releases.released_on" (dict "date" (printf `<time datetime="%s">%s</time>` $latest.date (time.Format "2 January 2006" $latest.date))) | safeHTML }}</p>
+      <h2 id="stable-title">{{ $latest.version }}</h2>
+      <a class="release-main" href="{{ $latest.url }}">{{ i18n "releases.get" (dict "version" $latest.version) }}</a>
+      <p class="release-file">{{ $latest.file }}, {{ i18n "releases.size" (dict "size" (lang.FormatNumber 1 (div $latest.size 1000000.0))) }}<br>{{ i18n "releases.ready" }}</p>
+      <p class="release-more">
+        {{- with partial "release-post.html" $latest.version }}<a href="{{ .RelPermalink }}">{{ i18n "releases.read_announcement" }}</a>{{ end }}
+        <a href="{{ $doc }}/changelog.html">{{ i18n "releases.changelog" }}</a>
+        {{ with $latest.signature }}<a href="{{ . }}">{{ i18n "releases.signature" }}</a>{{ end -}}
+      </p>
+    </section>
+    <div class="release-guides">
+      <a href="{{ $doc }}/installation/index.html"><b>{{ i18n "releases.install" }}</b><span>{{ i18n "releases.install_guide" }}</span></a>
+      <a href="{{ $doc }}/installation/update.html"><b>{{ i18n "releases.update" }}</b><span>{{ i18n "releases.update_guide" }}</span></a>
+    </div>
+
+    {{- with after 1 (where $releases "series" $latest.series) }}
+    <h2 id="series">{{ i18n "releases.others" (dict "series" $latest.series) }}</h2>
+    <ul class="release-list">
+      {{- range . }}
+      {{ partial "release-row.html" (dict "release" . "summary" true) }}
+      {{- end }}
+    </ul>
+    {{- end }}
+
+    <section class="release-former" id="former" aria-labelledby="former-title">
+      <h2 id="former-title">{{ i18n "roadmap.already_released" }}</h2>
+      <p>{{ i18n "releases.unmaintained" (dict "version" $latest.version) }}</p>
+      {{ partial "roadmap-jar.html" . }}
+    </section>
+    {{- $former := where $releases "series" "ne" $latest.series }}
+    {{- $series := slice }}
+    {{- range $former }}{{ $series = $series | append .series }}{{ end }}
+    {{- range uniq $series }}
+    {{- $mine := where $former "series" . }}
+    {{- $from := time.Format "2006" (index (last 1 $mine) 0).date }}
+    {{- $to := time.Format "2006" (index $mine 0).date }}
+    <details>
+      <summary><b>{{ . }}</b> <span>{{ i18n "releases.count" (len $mine) }}, {{ if eq $from $to }}{{ $to }}{{ else }}{{ i18n "releases.years" (dict "from" $from "to" $to) }}{{ end }}</span></summary>
+      <ul class="release-list">
+        {{- range $mine }}
+        {{ partial "release-row.html" (dict "release" .) }}
+        {{- end }}
+      </ul>
+    </details>
+    {{- end }}
+    <p>{{ i18n "releases.older" (dict "url" "https://galette.eu/download/archives/") | safeHTML }}</p>
+
+    {{ .Content }}
+  </article>
+{{ end }}

@@ -112,6 +112,8 @@ menus.history:
   other: "Histoire"
 menus.roadmap:
   other: "Feuille de route"
+menus.releases:
+  other: "Versions"
 menus.posts:
   other: "Publications"
 menus.contribute:
@@ -157,7 +159,7 @@ roadmap.released:
 roadmap.already_released:
   other: "Déjà dévorées"
 roadmap.releases:
-  other: "Toutes les versions publiées et leurs nouveautés, sur GitHub"
+  other: "Toutes les versions publiées, à télécharger"
 roadmap.done_pct:
   other: "{{ .pct }} % réalisés"
 roadmap.maintenance:
@@ -278,3 +280,46 @@ version.status.idea:
   other: "À l'étude"
 home.hero.next:
   other: "Galette fait peau neuve"
+releases.stable:
+  other: "Version stable"
+releases.released_on:
+  other: "Version stable, sortie le {{ .date }}"
+releases.get:
+  other: "Télécharger Galette {{ .version }}"
+releases.ready:
+  other: "L'archive complète, prête à installer."
+releases.read_announcement:
+  other: "Lire l'annonce"
+releases.changelog:
+  other: "Journal des modifications"
+releases.signature:
+  other: "Signature"
+releases.install:
+  other: "Première installation"
+releases.install_guide:
+  other: "Suivre le guide d'installation"
+releases.update:
+  other: "Mise à jour"
+releases.update_guide:
+  other: "Sauvegarder sa base, puis suivre le guide"
+releases.others:
+  other: "Les autres versions {{ .series }}"
+releases.unmaintained:
+  other: "Ces versions ne sont plus maintenues : elles ne reçoivent plus de correctifs, même de sécurité. Pour une nouvelle installation, prenez la {{ .version }}."
+releases.count:
+  one: "{{ .Count }} version"
+  other: "{{ .Count }} versions"
+releases.years:
+  other: "{{ .from }} à {{ .to }}"
+releases.older:
+  other: "Les versions antérieures à la 0.7 sont dans les <a href=\"{{ .url }}\">archives</a>."
+releases.announcement:
+  other: "Annonce"
+releases.download:
+  other: "Télécharger"
+releases.of:
+  other: "{{ .what }} de Galette {{ .version }}"
+releases.download_of:
+  other: "Télécharger Galette {{ .version }}, {{ .size }}"
+releases.size:
+  other: "{{ .size }} Mo"

@@ -101,8 +101,8 @@
       </section>
       {{- end }}
 
-      {{- /* Released versions are not listed: their releases tell what they brought */ -}}
-      <a class="roadmap-out" id="released" href="https://github.com/galette/galette/releases">
+      {{- /* Released versions are not listed: the releases page has them */ -}}
+      <a class="roadmap-out" id="released" href="{{ relref $ "releases" }}">
         <span class="t">{{ i18n "roadmap.already_released" }}</span>
         <span class="d">{{ i18n "roadmap.releases" }}</span>
         {{ partial "roadmap-jar.html" . }}

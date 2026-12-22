@@ -32,6 +32,11 @@ jobs:
         env:
           ROADMAP_TOKEN: ${{ secrets.ROADMAP_TOKEN }}
         run: python3 bin/fetch_roadmap.py
+      # Releases page data, from the releases of Galette on GitHub
+      - name: Update releases data
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 bin/fetch_releases.py
       - name: Build
         run: hugo --gc --minify --baseURL https://galette.eu/site/
       - name: Deploy to Dedicated Server
