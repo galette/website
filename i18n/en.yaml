@@ -155,7 +155,9 @@ roadmap.versions:
 roadmap.released:
   other: "Released"
 roadmap.already_released:
-  other: "Already released"
+  other: "Already out of the oven"
+roadmap.releases:
+  other: "Every released version and what it brought, on GitHub"
 roadmap.done_pct:
   other: "{{ .pct }}% done"
 roadmap.maintenance:
