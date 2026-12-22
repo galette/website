@@ -51,7 +51,7 @@ Galette, its documentation and the official plugins are translated on [Weblate](
 
 The source language is English: if you spot a mistake in the English text itself, report it instead of working around it in a translation.
 
-{{< img_link path="/site/assets/images/screenshots/weblate.png" alt="Translation platform Weblate screenshot" >}}
+{{< img_link path="/site/assets/images/screenshots/pages/weblate-en.png" alt="Translation platform Weblate screenshot" >}}
 
 ## Write documentation {#document}
 

@@ -52,7 +52,7 @@ Les traductions de Galette, de sa documentation et des plugins officiels se font
 
 La langue source est l'anglais : si vous repérez une erreur dans le texte anglais lui-même, signalez-la plutôt que de la corriger dans une traduction.
 
-{{< img_link path="/site/assets/images/screenshots/weblate.png" alt="Capture d'écran de la plateforme de traduction Weblate" >}}
+{{< img_link path="/site/assets/images/screenshots/pages/weblate-fr.png" alt="Capture d'écran de la plateforme de traduction Weblate" >}}
 
 ## Documenter {#documenter}
 
