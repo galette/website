@@ -6,3 +6,4 @@ https://apicy.fr/*
 ^https://bugs\.galette\.eu/
 ^https://hosted\.weblate\.org/
 ^https://github\.com/galette/galette/releases/download/
+^https://github\.com/galette-plugins/plugin-[a-z0-9]+/releases/

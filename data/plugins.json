@@ -1,0 +1,13 @@
+[
+  {"id": "helloasso", "name": "HelloAsso"},
+  {"id": "stripe", "name": "Stripe"},
+  {"id": "paypal", "name": "PayPal", "former": true},
+  {"id": "events", "name": "Events"},
+  {"id": "activities", "name": "Activities"},
+  {"id": "objectslend", "name": "ObjectsLend"},
+  {"id": "auto", "name": "Auto"},
+  {"id": "maps", "name": "Maps"},
+  {"id": "oauth2", "name": "OAuth2"},
+  {"id": "legalnotices", "name": "LegalNotices"},
+  {"id": "fullcard", "name": "FullCard", "former": true}
+]

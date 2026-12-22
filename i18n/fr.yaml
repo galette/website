@@ -104,6 +104,8 @@ menus.communication:
   other: "Communication"
 menus.plugins:
   other: "Plugins"
+menus.pluginreleases:
+  other: "Versions des plugins"
 menus.aboutsection:
   other: "À propos"
 menus.about:
@@ -323,3 +325,55 @@ releases.download_of:
   other: "Télécharger Galette {{ .version }}, {{ .size }}"
 releases.size:
   other: "{{ .size }} Mo"
+plugin_releases.which:
+  other: "Quelle est votre version de Galette ?"
+plugin_releases.where:
+  other: "Vous la trouverez en bas de page, une fois connecté à Galette. Un plugin prévu pour une version plus ancienne sera désactivé."
+plugin_releases.for:
+  other: "Plugins pour Galette {{ .series }}"
+plugin_releases.unmaintained:
+  other: "Galette {{ .series }} n'est plus maintenue. Mieux vaut <a href=\"{{ .url }}\">passer à la version stable</a>, puis prendre les plugins pour Galette {{ .latest }}."
+plugin_releases.missing:
+  other: "Pas de version pour Galette {{ .series }} : {{ .plugins }}."
+plugin_releases.from:
+  other: "À partir de Galette {{ .version }}."
+plugin_releases.former:
+  other: "N'est plus développé"
+plugin_releases.website:
+  other: "Site du plugin"
+plugin_releases.website_of:
+  other: "Site du plugin {{ .plugin }}"
+plugin_releases.changes:
+  other: "Nouveautés"
+plugin_releases.changes_of:
+  other: "Nouveautés de {{ .what }}"
+plugin_releases.previous:
+  other: "Versions précédentes :"
+plugin_releases.download_previous:
+  other: "Télécharger {{ .what }}"
+plugin_releases.download_of:
+  other: "Télécharger {{ .what }}, {{ .size }}"
+plugin_releases.size:
+  other: "{{ .size }} Ko"
+plugin_releases.about_helloasso:
+  other: "Cotisations et dons payés par HelloAsso."
+plugin_releases.about_stripe:
+  other: "Cotisations et dons payés par Stripe."
+plugin_releases.about_paypal:
+  other: "Cotisations et dons payés par PayPal."
+plugin_releases.about_events:
+  other: "Événements et réservations."
+plugin_releases.about_activities:
+  other: "Activités et inscriptions des adhérents."
+plugin_releases.about_objectslend:
+  other: "Prêt et location de matériel."
+plugin_releases.about_auto:
+  other: "Véhicules des adhérents, pour les clubs automobiles."
+plugin_releases.about_maps:
+  other: "Carte des adhérents."
+plugin_releases.about_oauth2:
+  other: "Connexion à vos autres outils avec le compte Galette."
+plugin_releases.about_legalnotices:
+  other: "Mentions légales et consentement aux cookies."
+plugin_releases.about_fullcard:
+  other: "Bulletin d'adhésion en PDF, à imprimer."

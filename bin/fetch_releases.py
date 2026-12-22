@@ -37,7 +37,7 @@ from pathlib import Path
 
 from fetch_roadmap import http
 
-API = "https://api.github.com/repos/galette/galette/releases?per_page=100&page={}"
+API = "https://api.github.com/repos/{}/releases?per_page=100&page={}"
 OUTPUT = Path(__file__).resolve().parent.parent / "data" / "releases.json"
 # Published by layouts/_default/releases.html on each deployment
 FALLBACK_URL = os.environ.get("RELEASES_FALLBACK_URL", "https://galette.eu/site/releases/releases.json")
@@ -48,11 +48,11 @@ def warn(message):
     print(f"::warning title=Releases::{message}", file=sys.stderr)
 
 
-def fetch(token):
-    """Every release of the repository"""
+def fetch(repository, token):
+    """Every release of a repository"""
     releases, page = [], 1
     while True:
-        batch = json.loads(http(API.format(page), token=token))
+        batch = json.loads(http(API.format(repository, page), token=token))
         releases += batch
         if len(batch) < 100:
             return releases
@@ -83,25 +83,33 @@ def build(releases, dates):
     return sorted(kept, key=lambda r: [int(n) for n in r["version"].split(".")], reverse=True)
 
 
-def main():
+def update(output, fallback_url, read):
+    """Write the data given by read(committed), or those of the last deployment, or keep the committed ones"""
     try:
-        committed = json.loads(OUTPUT.read_text())
+        committed = json.loads(output.read_text())
     except (OSError, ValueError):
         committed = []
     try:
-        data = build(fetch(os.environ.get("GITHUB_TOKEN")), {r["version"]: r["date"] for r in committed})
+        data = read(committed)
     except Exception as e:
         reason = f"cannot read the releases ({e})"
         try:
-            data = json.loads(http(FALLBACK_URL))
+            data = json.loads(http(fallback_url))
             if len(data) <= len(committed) or not all(r["version"] and r["url"] for r in data):
                 raise ValueError("nothing newer")
         except Exception as f:
-            warn(f"{reason}; deployed data not used ({f}), committed {OUTPUT.name} is")
+            warn(f"{reason}; deployed data not used ({f}), committed {output.name} is")
             return
         warn(f"{reason}; data of the last deployment is used")
-    OUTPUT.write_text(json.dumps(data, indent=2) + "\n")
-    print(f"{OUTPUT.name}: {len(data)} releases, latest is {data[0]['version']}")
+    output.write_text(json.dumps(data, indent=2) + "\n")
+    print(f"{output.name}: {len(data)} releases")
+
+
+def main():
+    def read(committed):
+        return build(fetch("galette/galette", os.environ.get("GITHUB_TOKEN")), {r["version"]: r["date"] for r in committed})
+
+    update(OUTPUT, FALLBACK_URL, read)
 
 
 if __name__ == "__main__":

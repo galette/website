@@ -1,0 +1,30 @@
+{{- /*
+  A plugin in the list of a version of Galette.
+  Params: plugin (from data/plugins.json), releases (its releases for this version, latest first)
+*/ -}}
+{{- $plugin := .plugin }}
+{{- $release := index .releases 0 }}
+{{- $what := printf "%s %s" $plugin.name $release.version }}
+{{- $size := "" }}
+{{- if ge $release.size 1000000 }}{{ $size = i18n "releases.size" (dict "size" (lang.FormatNumber 1 (div $release.size 1000000.0))) }}
+{{- else }}{{ $size = i18n "plugin_releases.size" (dict "size" (math.Round (div $release.size 1000.0))) }}{{ end -}}
+<li>
+  <img src="{{ printf "assets/images/plugins/%s.svg" $plugin.id | relURL }}" alt="" width="56" height="56" loading="lazy">
+  <div>
+    <strong class="release-version">{{ $plugin.name }} {{ $release.version }}</strong> <time datetime="{{ $release.date }}">{{ time.Format "2 January 2006" $release.date }}</time>
+    <p>{{ i18n (printf "plugin_releases.about_%s" $plugin.id) }}
+    {{- /* Within a series, the plugin may ask for more than its first version */ -}}
+    {{- if not (in (slice $release.series (printf "%s.0" $release.series)) $release.galette) }} {{ i18n "plugin_releases.from" (dict "version" $release.galette) }}{{ end }}</p>
+    <span class="release-links">
+      {{- if $plugin.former }}<span class="plugin-former">{{ i18n "plugin_releases.former" }}</span>
+      {{- else }}<a href="https://galette-plugins.github.io/plugin-{{ $plugin.id }}/" aria-label="{{ i18n "plugin_releases.website_of" (dict "plugin" $plugin.name) }}">{{ i18n "plugin_releases.website" }}</a>{{ end }}
+      <a href="https://github.com/galette-plugins/plugin-{{ $plugin.id }}/releases/tag/{{ $release.version }}" aria-label="{{ i18n "plugin_releases.changes_of" (dict "what" $what) }}">{{ i18n "plugin_releases.changes" }}</a>
+    </span>
+    {{- with after 1 .releases }}
+    <span class="plugin-previous">{{ i18n "plugin_releases.previous" }}
+      {{- range $i, $r := . }}{{ if $i }},{{ end }} <a href="{{ .url }}" aria-label="{{ i18n "plugin_releases.download_previous" (dict "what" (printf "%s %s" $plugin.name .version)) }}">{{ .version }}</a>{{ if ne .galette $release.galette }} (Galette {{ .galette }}){{ end }}{{ end -}}
+    </span>
+    {{- end }}
+  </div>
+  <a class="release-get" href="{{ $release.url }}" aria-label="{{ i18n "plugin_releases.download_of" (dict "what" $what "size" $size) }}">{{ i18n "releases.download" }}<small>{{ $size }}</small></a>
+</li>

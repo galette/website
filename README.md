@@ -20,3 +20,9 @@ To refresh it locally: `ROADMAP_TOKEN=$(gh auth token) python3 bin/fetch_roadmap
 The releases page (`content/en/releases.md`, `layouts/_default/releases.html`) is rendered from `data/releases.json`, which `bin/fetch_releases.py` builds from the [releases of Galette on GitHub](https://github.com/galette/galette/releases), before each deployment. A release is linked to its announcement by the version in the slug of the post, which must have the `release` tag.
 
 The dates in the committed `data/releases.json` are kept: those of the releases up to 1.2.1 are not the ones of GitHub, where they were imported later.
+
+## Plugin releases page
+
+The plugin releases page (`content/en/plugin-releases.md`, `layouts/_default/plugin-releases.html`) is rendered from `data/plugin_releases.json`, which `bin/fetch_plugin_releases.py` builds before each deployment from the releases of the plugins listed in `data/plugins.json`. A release is shown under the version of Galette its `_define.php` asks for (`compver`).
+
+To add a plugin: its entry in `data/plugins.json`, its icon in `static/assets/images/plugins/`, and its description in the `i18n` files (`plugin_releases.about_…`). A plugin that is no longer developed is marked as `former`.

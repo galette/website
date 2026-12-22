@@ -37,6 +37,11 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 bin/fetch_releases.py
+      # Plugin releases page data, from their releases in the galette-plugins organization
+      - name: Update plugin releases data
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 bin/fetch_plugin_releases.py
       - name: Build
         run: hugo --gc --minify --baseURL https://galette.eu/site/
       - name: Deploy to Dedicated Server

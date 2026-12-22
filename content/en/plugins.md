@@ -58,7 +58,7 @@ Legal notices pages, and cookies consent if you integrate external services.
 ## Installing a plugin
 
 {{< steps >}}
-1. **Download** the plugin from its website, which also tells the compatible Galette versions.
+1. **Download** the plugin from the [plugin releases]({{< relref "plugin-releases.md" >}}) page, choosing your version of Galette.
 2. **Extract it** into the `plugins` directory of your Galette installation.
 3. **Enable it** from the Galette plugins page, which also creates its tables: no command line needed.
 {{< /steps >}}
