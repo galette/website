@@ -6,7 +6,7 @@ description: "Télécharger Galette, logiciel libre de gestion des adhérents : 
 ---
 ## Docker et YunoHost {#docker}
 
-Galette existe aussi sous forme d'[image Docker](https://hub.docker.com/r/galette/galette), avec une sélection de plugins officiels ; la base de données est à prévoir à part. Elle est également dans le catalogue de [YunoHost](https://apps.yunohost.org/app/galette). La version proposée peut être un peu en retard sur la version stable : vérifiez-la avant d'installer.
+Galette existe aussi sous forme d'[image Docker](https://hub.docker.com/r/galette/galette), avec une sélection de plugins officiels ; la base de données est à prévoir à part. Galette est également dans le catalogue de [YunoHost](https://apps.yunohost.org/app/galette). La version proposée peut être un peu en retard sur la version stable : vérifiez-la avant d'installer.
 
 Tout est expliqué dans {{< doclink path="installation/other_methods.html" >}}la documentation{{< /doclink >}}.
 
