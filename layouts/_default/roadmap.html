@@ -104,12 +104,14 @@
 
       <section class="roadmap-release" id="released" aria-labelledby="released-title">
         <div class="roadmap-head"><h2 id="released-title">{{ i18n "roadmap.already_released" }}</h2></div>
-        <dl class="roadmap-body">
-          {{- range .released }}
-          <dt><a href="https://github.com/galette/galette/releases/tag/{{ .name }}">Galette {{ .name }}</a></dt>
-          <dd>{{ if .items }}<span lang="en">{{ delimit (apply .items "index" "." "title") " · " }}</span>{{ else }}{{ i18n "roadmap.bug_fixes" }}{{ end }}</dd>
-          {{- end }}
-        </dl>
+        <div class="roadmap-body">
+          {{- /* Only their number: what they brought is told by their release */ -}}
+          <ul class="roadmap-rack">
+            {{- range $index, $version := .released }}
+            <li{{ if strings.HasSuffix .name ".0" }} class="major"{{ end }}><a href="https://github.com/galette/galette/releases/tag/{{ .name }}" aria-label="Galette {{ .name }}">{{ partial "roadmap-biscuit.html" (dict "id" (printf "r-%d" $index) "progress" 100 "text" .name) }}</a></li>
+            {{- end }}
+          </ul>
+        </div>
       </section>
       {{- end }}
     </div>

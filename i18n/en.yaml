@@ -170,8 +170,6 @@ roadmap.steps:
   other: "{{ .done }} of {{ .total }} steps done"
 roadmap.needs:
   other: "Needs {{ .what }} first"
-roadmap.bug_fixes:
-  other: "Bug fixes"
 roadmap.status.done:
   other: "Ready"
 roadmap.status.progress:
