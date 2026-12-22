@@ -35,9 +35,6 @@
         <a class="roadmap-stop" href="#released">
           {{ partial "roadmap-biscuit.html" (dict "id" "t-released" "progress" 100 "text" "✓") }}
           <span class="roadmap-vname">{{ i18n "roadmap.released" }}</span>
-          {{- with .released }}
-          <span class="roadmap-vlabel">{{ (index (last 1 .) 0).name }} – {{ (index . 0).name }}</span>
-          {{- end }}
         </a>
         {{- range $index, $version := $upcoming }}
         <a class="roadmap-stop" href="#v-{{ .name | urlize }}">
@@ -102,17 +99,12 @@
       </section>
       {{- end }}
 
-      <section class="roadmap-release" id="released" aria-labelledby="released-title">
-        <div class="roadmap-head"><h2 id="released-title">{{ i18n "roadmap.already_released" }}</h2></div>
-        <div class="roadmap-body">
-          {{- /* Only their number: what they brought is told by their release */ -}}
-          <ul class="roadmap-rack">
-            {{- range $index, $version := .released }}
-            <li{{ if strings.HasSuffix .name ".0" }} class="major"{{ end }}><a href="https://github.com/galette/galette/releases/tag/{{ .name }}" aria-label="Galette {{ .name }}">{{ partial "roadmap-biscuit.html" (dict "id" (printf "r-%d" $index) "progress" 100 "text" .name) }}</a></li>
-            {{- end }}
-          </ul>
-        </div>
-      </section>
+      {{- /* Released versions are not listed: their releases tell what they brought */ -}}
+      <a class="roadmap-out" id="released" href="https://github.com/galette/galette/releases">
+        <span class="t">{{ i18n "roadmap.already_released" }}</span>
+        <span class="d">{{ i18n "roadmap.releases" }}</span>
+        {{ partial "roadmap-jar.html" . }}
+      </a>
       {{- end }}
     </div>
   </article>

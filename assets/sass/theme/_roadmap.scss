@@ -54,17 +54,20 @@ main .roadmap {
 .roadmap-features p{margin:0}.roadmap-features .roadmap-dep{margin-top:6px;font-size:15px;font-style:italic;color:var(--soft)}
 .roadmap-bar{display:block;height:6px;margin-top:auto;border-radius:3px;overflow:hidden;background:var(--line);transform:translateY(4px)}.roadmap-bar i{display:block;height:100%;background:var(--y)}
 p+.roadmap-bar{margin-top:auto}.roadmap-features li:has(.roadmap-bar) p:last-of-type{margin-bottom:10px}
-/* released versions: baked biscuits cooling on a wire rack, the major ones bigger */
-.roadmap-rack{list-style:none;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 22px;margin:4px 0;padding:18px 20px;border:4px solid var(--soft);border-radius:14px;background:repeating-linear-gradient(90deg,transparent 0 16px,var(--line) 16px 19px)}
-.roadmap-rack li{margin:0;padding:0}.roadmap-rack a{display:block;border-radius:50%;transition:transform .2s}
-.roadmap-rack .roadmap-biscuit{width:92px;height:92px}.roadmap-rack .major .roadmap-biscuit{width:124px;height:124px}
-.roadmap-rack a:hover{transform:translateY(-4px) rotate(-6deg)}.roadmap-rack a:focus-visible{outline:3px solid var(--link);outline-offset:3px}
-@media(prefers-reduced-motion:reduce){.roadmap-rack a{transition:none}.roadmap-rack a:hover{transform:none}}
+/* released versions: a jar of biscuits, which opens on hover, leads to their releases */
+.roadmap-out{position:relative;display:grid;align-content:center;gap:10px;min-height:250px;padding:24px 250px 24px 24px;border-radius:8px;overflow:hidden;background:#242424;color:#fff;text-decoration:none}
+.roadmap-out .t{color:var(--y);font-weight:700;font-size:34px;line-height:1.1}
+.roadmap-out .d{font-size:18px;line-height:1.4;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.25em}
+.roadmap-out .roadmap-jar{position:absolute;right:20px;bottom:8px;width:220px;height:230px;overflow:visible}
+.roadmap-jar .lid,.roadmap-jar .hop{transition:transform .3s}.roadmap-jar .lid{transform-origin:170px 74px}
+.roadmap-out:is(:hover,:focus-visible) .lid{transform:translate(8px,-4px) rotate(32deg)}.roadmap-out:is(:hover,:focus-visible) .hop{transform:translate(-22px,-46px)}
+.roadmap-out:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.roadmap-jar .lid,.roadmap-jar .hop{transition:none}}
 @media(max-width:640px){
 .roadmap-next{height:290px}.roadmap-next .n{left:20px;top:24px;font-size:92px}.roadmap-next .t{left:20px;top:112px;bottom:auto;font-size:20px}.roadmap-next .shot{left:20px;top:172px}
 .roadmap-track{grid-template-columns:minmax(0,1fr);gap:14px}.roadmap-track::before{left:30px;right:auto;top:30px;bottom:34px;width:4px;height:auto}
 .roadmap-stop{grid-template-columns:64px minmax(0,1fr);column-gap:14px;align-content:center}.roadmap-biscuit{grid-row:span 2}.roadmap-vname{align-self:end;margin:0}
 .roadmap-head,.roadmap-body{padding-left:16px;padding-right:16px}.roadmap-pct{margin:6px 0 4px}
-.roadmap-rack{gap:10px 14px;padding:14px 10px}.roadmap-rack .roadmap-biscuit{width:78px;height:78px}.roadmap-rack .major .roadmap-biscuit{width:104px;height:104px}
+.roadmap-out{align-content:start;padding:22px 20px 230px}.roadmap-out .t{font-size:30px}.roadmap-out .roadmap-jar{right:50%;width:191px;height:200px;transform:translateX(50%)}
 }
 }
