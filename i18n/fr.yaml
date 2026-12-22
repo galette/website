@@ -276,3 +276,7 @@ version.status.plan:
   other: "Prévu"
 version.status.idea:
   other: "À l'étude"
+home.hero.next:
+  other: "Galette 2.0 se prépare"
+home.hero.next_link:
+  other: "Découvrir"

@@ -43,6 +43,8 @@ main .yellow strong{color:inherit}
 .top nav>a{display:inline-block;padding:6px 0;text-decoration:none}.top nav>a:hover{text-decoration:underline}.top [aria-current]{font-weight:700}
 .two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:center}
 .name{font-weight:700;font-size:26px;margin-bottom:22px}
+.announce{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 10px;background:var(--k);color:#fff;text-decoration:none;font-weight:700;font-size:15px;border-radius:22px;padding:6px 6px 6px 16px;margin-bottom:22px}
+.announce span{background:var(--y);color:var(--k);border-radius:16px;padding:3px 12px}.announce:hover span{background:#fff}
 .laptop{margin:90px 5% 24px;padding:1.8% 1.8% 2%;background:#111;border-radius:18px 18px 0 0;position:relative}
 .laptop::after{content:"";position:absolute;left:-6%;right:-6%;top:100%;height:16px;background:linear-gradient(#f1f2f2,#a9acae);border-radius:2px 2px 14px 14px}
 .scr *{box-sizing:border-box}
