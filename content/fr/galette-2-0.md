@@ -9,6 +9,8 @@ slogan: "Libérez la gestion de votre association"
 intro: "Galette est un logiciel libre de gestion d'adhérents pour les associations : fiches des membres, cotisations, courriels, cartes et documents."
 more_page: "why"
 more_link: "Pourquoi Galette ?"
+try_url: "https://nightly.galette.eu/"
+try_link: "Essayer"
 compare:
   before: "2.0/classic.webp"
   after: "2.0/biscuit.webp"
@@ -129,7 +131,7 @@ compare:
 {{< change title="Plusieurs parents par membre" >}}Des familles où chaque parent a ses droits sur la fiche de l'enfant.{{< /change >}}
 {{< change title="Recherches partagées" >}}Une recherche sauvegardée visible des autres gestionnaires.{{< /change >}}
 </ul>
-<p class="go"><a class="btn" href="https://ideas.galette.eu">Donner son avis</a><a class="btn alt" href="https://nightly.galette.eu/">Essayer</a><a class="btn alt" href="{{< relref "roadmap" >}}">Feuille de route</a></p>
+<p class="go"><a class="btn" href="https://ideas.galette.eu">Donner son avis</a><a class="btn alt" href="{{< relref "roadmap" >}}">Feuille de route</a></p>
 </div></section>
 
 {{< band id="mettre-a-jour" title="Passer en 2.0" color="yellow" list="facts" text="Une version majeure, qui se met à jour comme les autres. Rien n'est à ressaisir." >}}

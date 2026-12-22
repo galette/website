@@ -9,6 +9,8 @@ slogan: "Free your association management"
 intro: "Galette is free membership management software for associations: member records, fees, emails, cards and documents."
 more_page: "why"
 more_link: "Why Galette?"
+try_url: "https://nightly.galette.eu/"
+try_link: "Try it"
 compare:
   before: "2.0/classic.webp"
   after: "2.0/biscuit.webp"
@@ -129,7 +131,7 @@ compare:
 {{< change title="Several parents per member" >}}Families where each parent has their own rights on the child's record.{{< /change >}}
 {{< change title="Shared searches" >}}A saved search visible to the other managers.{{< /change >}}
 </ul>
-<p class="go"><a class="btn" href="https://ideas.galette.eu">Give your opinion</a><a class="btn alt" href="https://nightly.galette.eu/">Try it</a><a class="btn alt" href="{{< relref "roadmap" >}}">Roadmap</a></p>
+<p class="go"><a class="btn" href="https://ideas.galette.eu">Give your opinion</a><a class="btn alt" href="{{< relref "roadmap" >}}">Roadmap</a></p>
 </div></section>
 
 {{< band id="upgrade" title="Moving to 2.0" color="yellow" list="facts" text="A major version, which upgrades like the others. Nothing has to be entered again." >}}
