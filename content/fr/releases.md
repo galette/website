@@ -4,9 +4,15 @@ slug: "versions"
 layout: "releases"
 description: "Télécharger Galette, logiciel libre de gestion des adhérents : la version stable, prête à installer, et toutes les versions précédentes avec leur annonce et leur signature."
 ---
+## Docker et YunoHost {#docker}
+
+Galette existe aussi sous forme d'[image Docker](https://hub.docker.com/r/galette/galette), avec une sélection de plugins officiels ; la base de données est à prévoir à part. Elle est également dans le catalogue de [YunoHost](https://apps.yunohost.org/app/galette). La version proposée peut être un peu en retard sur la version stable : vérifiez-la avant d'installer.
+
+Tout est expliqué dans {{< doclink path="installation/other_methods.html" >}}la documentation{{< /doclink >}}.
+
 ## Plugins {#plugins}
 
-Choisissez la version du plugin prévue pour votre version de Galette : elles sont toutes dans les [téléchargements des plugins](https://galette.eu/download/plugins/).
+Chaque plugin a son propre site, avec ses téléchargements et les versions de Galette compatibles : ils sont tous présentés sur la [page des plugins]({{< relref "plugins.md" >}}).
 
 ## Version de développement {#nightly}
 
