@@ -1,15 +1,35 @@
-{{- /* The members list of Galette, drawn in a laptop */ -}}
+{{- /* The members list of Galette, drawn in a laptop: the current look, the one of Galette 2.0, then a link to its page */ -}}
 <div class="laptop">
-  <div class="scr" role="img" aria-label="{{ i18n "home.hero.alt" }}">
-    <div class="ui" aria-hidden="true">
-      <b>{{ i18n "home.screen.title" }}</b>
-      <p><span>{{ i18n "home.screen.count" }}</span><span>{{ i18n "home.screen.add" }}</span></p>
-      <table>
-        <tr><th>{{ i18n "home.screen.name" }}</th><th class="x">{{ i18n "home.screen.status" }}</th><th>{{ i18n "home.screen.state" }}</th></tr>
-        <tr class="ok"><td><u>BERNARD Camille</u></td><td class="x">{{ i18n "home.art.founder" }}</td><td>{{ i18n "home.screen.ok" }}<br>{{ i18n "home.screen.ok_date" }}</td></tr>
-        <tr class="soon"><td><u>GARNIER Sacha</u></td><td class="x">{{ i18n "home.art.active" }}</td><td>{{ i18n "home.screen.soon" }}<br>{{ i18n "home.screen.soon_date" }}</td></tr>
-        <tr class="late"><td><u>LEROY Dominique</u></td><td class="x">{{ i18n "home.art.active" }}</td><td>{{ i18n "home.screen.late" }}<br>{{ i18n "home.screen.late_date" }}</td></tr>
-      </table>
+  <div class="scr">
+    <div role="img" aria-label="{{ i18n "home.hero.alt" }}">
+      <div class="ui" aria-hidden="true">
+        <b>{{ i18n "home.screen.title" }}</b>
+        <p><span>{{ i18n "home.screen.count" }}</span><span>{{ i18n "home.screen.add" }}</span></p>
+        <table>
+          <tr><th>{{ i18n "home.screen.name" }}</th><th class="x">{{ i18n "home.screen.status" }}</th><th>{{ i18n "home.screen.state" }}</th></tr>
+          <tr class="ok"><td><u>BERNARD Camille</u></td><td class="x">{{ i18n "home.art.founder" }}</td><td>{{ i18n "home.screen.ok" }}<br>{{ i18n "home.screen.ok_date" }}</td></tr>
+          <tr class="soon"><td><u>GARNIER Sacha</u></td><td class="x">{{ i18n "home.art.active" }}</td><td>{{ i18n "home.screen.soon" }}<br>{{ i18n "home.screen.soon_date" }}</td></tr>
+          <tr class="late"><td><u>LEROY Dominique</u></td><td class="x">{{ i18n "home.art.active" }}</td><td>{{ i18n "home.screen.late" }}<br>{{ i18n "home.screen.late_date" }}</td></tr>
+        </table>
+      </div>
+      <div class="ui next" aria-hidden="true">
+        <b>Galette<img src="{{ "assets/images/biscuit.svg" | relURL }}" alt="" width="440" height="432"></b>
+        <div class="side"><i></i><i></i><i class="on"></i><i></i><i></i><i></i></div>
+        <div class="list">
+          <strong>{{ i18n "home.screen.title" }}</strong>
+          <p><span>{{ i18n "home.screen.count" }}</span><span>{{ i18n "home.screen.add" }}</span></p>
+          <table>
+            <tr><th>{{ i18n "home.screen.name" }}</th><th>{{ i18n "home.screen.state" }}</th></tr>
+            <tr class="ok"><td>BERNARD Camille</td><td><em>{{ i18n "home.screen.ok" }}</em></td></tr>
+            <tr class="soon"><td>GARNIER Sacha</td><td><em>{{ i18n "home.screen.soon" }}</em></td></tr>
+            <tr class="late"><td>LEROY Dominique</td><td><em>{{ i18n "home.screen.late" }}</em></td></tr>
+          </table>
+        </div>
+      </div>
     </div>
+    <a class="teaser" href="{{ relref . "galette-2-0" }}">
+      <span class="n">2.<img src="{{ "assets/images/biscuit.svg" | relURL }}" alt="0" width="440" height="432"></span>
+      <span class="t">{{ i18n "home.hero.next" }}</span>
+    </a>
   </div>
 </div>

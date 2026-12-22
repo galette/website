@@ -80,3 +80,14 @@ document.querySelectorAll('.cmp').forEach((cmp) => {
   range.addEventListener('input', set);
   set();
 });
+
+/* Home page: the screen moves on to Galette 2.0 once it is visible */
+document.querySelectorAll('.laptop').forEach(laptop => {
+  laptop.classList.add('wait');
+  new IntersectionObserver((entries, observer) => {
+    if (entries.some(entry => entry.isIntersecting)) {
+      laptop.classList.remove('wait');
+      observer.disconnect();
+    }
+  }, { threshold: 0.6 }).observe(laptop);
+});
