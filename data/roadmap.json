@@ -1,6 +1,36 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-12-22",
   "released": [
+    {
+      "name": "1.3.5",
+      "description": "Released",
+      "released": true,
+      "maintenance": false,
+      "progress": null,
+      "changes": [],
+      "items": [
+        {
+          "title": "Add a member creation date replacement",
+          "version": "1.3.5",
+          "status": "Released",
+          "area": "Core",
+          "progress": 100,
+          "depends": null,
+          "summary": "Requested in https://github.com/orgs/galette/discussions/1345.",
+          "steps": 0,
+          "steps_done": 0
+        }
+      ]
+    },
+    {
+      "name": "1.3.4",
+      "description": "Released",
+      "released": true,
+      "maintenance": true,
+      "progress": null,
+      "changes": [],
+      "items": []
+    },
     {
       "name": "1.3.3",
       "description": "Released",
@@ -340,33 +370,62 @@
   ],
   "upcoming": [
     {
-      "name": "1.3.4",
+      "name": "1.3.6",
       "description": "Next maintenance release",
       "released": false,
       "maintenance": true,
       "progress": null,
       "changes": [
-        "New plugin releases were not checked for plugins extracted from the official archives, whose directory was not renamed",
-        "Plugins information page links to the official plugins website",
-        "Two-factor authentication is no longer experimental; making it mandatory is still behind the 'two-factor-required' feature flag",
-        "Fewer database queries: dynamic fields of contributions and transactions, print logo, contextualized plural translations and preferences legend were looked up twice",
-        "Files of dynamic fields were left on disk when their member, contribution, transaction or field was removed",
-        "Documents with an uppercase extension, or a .jpeg one, could not be downloaded",
-        "Stricter checks on uploaded files"
+        "Advanced search with groups criteria logged a warning about the groups logical operator",
+        "Advanced search on a yes/no dynamic field found no member on PostgreSQL",
+        "Command line installer failed with an error, instead of a message, on a missing or unknown database type",
+        "Command line installer did not refuse unsupported database versions",
+        "Mailings history filtered on dates left out the mailings sent on the last day of the period",
+        "Documents list kept filtering on a file name or a type once the field was emptied",
+        "Members list, cards and PDF documents respect fields visibility for group managers",
+        "Members mass change review failed with an error when the selection was lost from the session",
+        "Members import split lines longer than 1000 characters, and could hide the actual error when it failed",
+        "Stricter access checks on the transactions list",
+        "Stricter access checks on the members advanced search",
+        "Installer database checks kept failing on CREATE once DROP had been refused, even after granting it",
+        "Update from a version older than 1.2.0 failed on MariaDB 12",
+        "Update from a version older than 1.2.0 failed on MySQL 9.6 and above",
+        "Lists search forms had less space below their buttons than above their fields",
+        "Members CSV export left yes/no dynamic fields empty instead of No when they were never checked",
+        "Emails sent from public pages require the Galette base URL to be set in the preferences",
+        "Contributions list legend and mass contributions type choice wrongly named membership fees and donations",
+        "Advanced search criteria on contributions require to be allowed to see contributions",
+        "Installer wrote an invalid configuration file when the database password contained a quote or a backslash",
+        "Stricter checks on the page displayed after login",
+        "Focused form fields showed two borders",
+        "Members list filters, advanced search and sort order respect fields visibility",
+        "Contributions that can be attached to a transaction were filtered on a remaining amount without its decimals",
+        "Last part of a transaction, or of a scheduled payment, could be refused with decimal amounts (i.e. 0.20 when 0.20 was remaining)",
+        "Message on an invalid contribution or transaction amount wrongly asked for an integer",
+        "Super administrator could not log in while Galette was under maintenance",
+        "Lists with several pages could skip some entries and repeat others, when many of them shared the same date, amount, type...",
+        "Open sessions are kept in step with the state of the account",
+        "System information page manual link pointed to an unrelated section",
+        "Frontend assets are built much faster; only minified Fomantic UI files are built, components are no longer available as separate files",
+        "Transaction details are displayed in a popup from the contribution form, instead of leaving it and losing unsaved data",
+        "Attachments column of the mailings list was headed by an abbreviation that is hard to translate; it is now an icon",
+        "Mailing preview only shows the first recipients, and how many they are; a button displays the others",
+        "HTML mailings sent from the preview step displayed when JavaScript is disabled were sent as plain text",
+        "Links of dynamic fields were wrong when the address, or the file name, contained an ampersand or a quote"
       ],
       "items": []
     },
     {
-      "name": "1.4.0",
+      "name": "2.0.0",
       "description": "Next major release",
       "released": false,
       "maintenance": false,
-      "progress": 63,
+      "progress": 64,
       "changes": [],
       "items": [
         {
           "title": "Content Security Policy",
-          "version": "1.4.0",
+          "version": "2.0.0",
           "status": "Done",
           "area": "Core",
           "progress": 100,
@@ -376,8 +435,74 @@
           "steps_done": 12
         },
         {
+          "title": "Currency of the instance",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": 100,
+          "depends": null,
+          "summary": "Galette stores and displays amounts without any currency. Add a preference for the currency of the association, and use it wherever an amount is displayed. Online payments in the core will rely on it.",
+          "steps": 6,
+          "steps_done": 6
+        },
+        {
+          "title": "Detect duplicates when adding a member",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": null,
+          "depends": null,
+          "summary": "Idea: https://ideas.galette.eu/posts/29/dedoublonnage-a-lajout-dun-adherent",
+          "steps": 0,
+          "steps_done": 0
+        },
+        {
+          "title": "Dynamic fields for plugin forms",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": 100,
+          "depends": null,
+          "summary": "Plugins can give dynamic fields to their own objects: each form a plugin declares gets its tab on the dynamic fields configuration page, and the core checks, stores and displays its values and files.",
+          "steps": 8,
+          "steps_done": 8
+        },
+        {
+          "title": "Encrypted storage of secrets",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": 100,
+          "depends": null,
+          "summary": "Passwords and other secrets Galette has to read back are no longer kept in clear in the database: a copy of it, such as a backup, is not enough to use them.",
+          "steps": 6,
+          "steps_done": 6
+        },
+        {
+          "title": "First launch assistant: Set up Galette",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": 100,
+          "depends": null,
+          "summary": "Administrators of a new instance are guided through the main settings at their first login, instead of facing an empty dashboard and the whole preferences page. Every step can be skipped, and the assistant can be run again from the configuration menu.",
+          "steps": 7,
+          "steps_done": 7
+        },
+        {
+          "title": "Import contributions from a CSV file",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": null,
+          "depends": null,
+          "summary": "Galette can import members from a CSV file, but not contributions: each one has to be entered by hand.",
+          "steps": 0,
+          "steps_done": 0
+        },
+        {
           "title": "Maps built into Galette",
-          "version": "1.4.0",
+          "version": "2.0.0",
           "status": "Done",
           "area": "Core",
           "progress": 89,
@@ -387,8 +512,30 @@
           "steps_done": 8
         },
         {
+          "title": "Members per membership period",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": 100,
+          "depends": null,
+          "summary": "Idea: https://ideas.galette.eu/posts/21/gestion-des-saisons-sportives",
+          "steps": 0,
+          "steps_done": 0
+        },
+        {
+          "title": "Multiple choice dynamic field",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": null,
+          "depends": null,
+          "summary": "Idea: https://ideas.galette.eu/posts/54/configuration-des-champs-dynamiques-booleen",
+          "steps": 0,
+          "steps_done": 0
+        },
+        {
           "title": "New PDF engine (tc-lib-pdf)",
-          "version": "1.4.0",
+          "version": "2.0.0",
           "status": "Done",
           "area": "Core",
           "progress": 57,
@@ -398,8 +545,19 @@
           "steps_done": 4
         },
         {
+          "title": "Outgoing webhooks",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": 100,
+          "depends": null,
+          "summary": "Notify external services (automation tools, other applications) when something happens in Galette: member created or updated, contribution recorded…",
+          "steps": 5,
+          "steps_done": 5
+        },
+        {
           "title": "Plugin declaration with a PHP attribute",
-          "version": "1.4.0",
+          "version": "2.0.0",
           "status": "Done",
           "area": "Core",
           "progress": 100,
@@ -410,7 +568,7 @@
         },
         {
           "title": "Remove duplicated SQL queries",
-          "version": "1.4.0",
+          "version": "2.0.0",
           "status": "Done",
           "area": "Core",
           "progress": null,
@@ -420,8 +578,19 @@
           "steps_done": 0
         },
         {
+          "title": "REST API",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": 100,
+          "depends": null,
+          "summary": "Read and manage Galette data from other applications, within the rights of the member who uses them.",
+          "steps": 6,
+          "steps_done": 6
+        },
+        {
           "title": "Roles and permissions (RBAC)",
-          "version": "1.4.0",
+          "version": "2.0.0",
           "status": "Done",
           "area": "Core",
           "progress": 100,
@@ -432,7 +601,7 @@
         },
         {
           "title": "Routes declared with attributes only",
-          "version": "1.4.0",
+          "version": "2.0.0",
           "status": "Done",
           "area": "Core",
           "progress": 100,
@@ -442,8 +611,52 @@
           "steps_done": 3
         },
         {
+          "title": "Start date of a contribution paid late",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": null,
+          "depends": null,
+          "summary": "Idea: https://ideas.galette.eu/posts/95/date-de-debut-dune-cotisation-payee-en-retard",
+          "steps": 0,
+          "steps_done": 0
+        },
+        {
+          "title": "Switch database layer to Doctrine DBAL",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": 100,
+          "depends": "Remove global services (dependency injection)",
+          "summary": "Replace the unmaintained laminas-db with Doctrine DBAL behind the existing database layer. Brings real prepared statements, nested transactions through savepoints, and typed database errors. The current query API stays available, so existing code and plugins keep running unchanged.",
+          "steps": 4,
+          "steps_done": 4
+        },
+        {
+          "title": "Two-factor authentication always available",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": 100,
+          "depends": null,
+          "summary": "The \"disabled\" policy goes away: every account can enable a second factor, nobody has to.",
+          "steps": 4,
+          "steps_done": 4
+        },
+        {
+          "title": "Verified email addresses",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": 60,
+          "depends": null,
+          "summary": "Make sure email addresses really belong to the members who give them, with a code sent by email.",
+          "steps": 5,
+          "steps_done": 5
+        },
+        {
           "title": "Auto: dynamic fields on vehicles",
-          "version": "1.4.0",
+          "version": "2.0.0",
           "status": "In progress",
           "area": "Plugins",
           "progress": 67,
@@ -454,7 +667,7 @@
         },
         {
           "title": "Auto: vehicle types",
-          "version": "1.4.0",
+          "version": "2.0.0",
           "status": "In progress",
           "area": "Plugins",
           "progress": 71,
@@ -464,19 +677,8 @@
           "steps_done": 5
         },
         {
-          "title": "Dynamic fields for plugin forms",
-          "version": "1.4.0",
-          "status": "In progress",
-          "area": "Core",
-          "progress": 80,
-          "depends": null,
-          "summary": "Plugins can give dynamic fields to their own objects: each form a plugin declares gets its tab on the dynamic fields configuration page, and the core checks, stores and displays its values and files.",
-          "steps": 9,
-          "steps_done": 7
-        },
-        {
           "title": "Maps beyond members",
-          "version": "1.4.0",
+          "version": "2.0.0",
           "status": "In progress",
           "area": "Core",
           "progress": 33,
@@ -486,8 +688,19 @@
           "steps_done": 1
         },
         {
+          "title": "OAuth2 server",
+          "version": "2.0.0",
+          "status": "In progress",
+          "area": "Core",
+          "progress": 89,
+          "depends": "REST API",
+          "summary": "Let members sign in to other sites (Nextcloud, WordPress...) with their Galette account, using OAuth2 and OpenID Connect.",
+          "steps": 9,
+          "steps_done": 8
+        },
+        {
           "title": "Objects lend: new PDF engine",
-          "version": "1.4.0",
+          "version": "2.0.0",
           "status": "In progress",
           "area": "Plugins",
           "progress": 33,
@@ -497,19 +710,19 @@
           "steps_done": 1
         },
         {
-          "title": "Outgoing webhooks",
-          "version": "1.4.0",
+          "title": "ObjectsLend 3.0",
+          "version": "2.0.0",
           "status": "In progress",
-          "area": "Core",
-          "progress": 60,
-          "depends": null,
-          "summary": "Notify external services (automation tools, other applications) when something happens in Galette: member created or updated, contribution recorded…",
-          "steps": 5,
-          "steps_done": 3
+          "area": "Plugins",
+          "progress": 0,
+          "depends": "galette/galette#1520",
+          "summary": "ObjectsLend 3.0 modernizes the plugin for Galette 2.0: members get a catalogue, reservations and emails; staff get requests, overdue borrowings, statistics and exports. It is a major version: statuses are replaced and some data is converted on upgrade.",
+          "steps": 19,
+          "steps_done": 0
         },
         {
           "title": "Plugins: Content Security Policy",
-          "version": "1.4.0",
+          "version": "2.0.0",
           "status": "In progress",
           "area": "Plugins",
           "progress": 50,
@@ -519,19 +732,85 @@
           "steps_done": 1
         },
         {
+          "title": "Plugins: currency of the instance",
+          "version": "2.0.0",
+          "status": "In progress",
+          "area": "Plugins",
+          "progress": 40,
+          "depends": null,
+          "summary": "Galette now has a currency for the whole instance. Official plugins display and check their amounts with it, instead of a currency of their own or none at all.",
+          "steps": 5,
+          "steps_done": 2
+        },
+        {
           "title": "Simpler plugin installation",
-          "version": "1.4.0",
+          "version": "2.0.0",
           "status": "In progress",
           "area": "Core",
-          "progress": 71,
+          "progress": 86,
           "depends": null,
           "summary": "Installing or upgrading a plugin's database becomes a single confirmation: Galette detects what to do, shows the result, and only details the SQL when something goes wrong.",
           "steps": 7,
-          "steps_done": 5
+          "steps_done": 6
+        },
+        {
+          "title": "Clarify the \"Default\" membership extension of contribution types",
+          "version": "2.0.0",
+          "status": "Planned",
+          "area": "Core",
+          "progress": 0,
+          "depends": null,
+          "summary": "When creating or editing a contribution type, the \"Membership extension\" dropdown offers **Default**, **No**, or **1 to 12 months**. In the contribution types list, the column shows the same values.",
+          "steps": 3,
+          "steps_done": 0
+        },
+        {
+          "title": "Filter the contributions list on membership fees or donations",
+          "version": "2.0.0",
+          "status": "Planned",
+          "area": "Core",
+          "progress": null,
+          "depends": null,
+          "summary": "The contributions list can be filtered by date, payment type and contribution type, but there is no way to show **all membership fees** or **all donations**. Associations with several fee types or several donation types have to filter type by type, and cannot get a total for one kind or export it in one go.",
+          "steps": 0,
+          "steps_done": 0
+        },
+        {
+          "title": "Forms forget part of the submission when they are displayed again",
+          "version": "2.0.0",
+          "status": "Planned",
+          "area": "Core",
+          "progress": null,
+          "depends": null,
+          "summary": "When a form is displayed again after an error, values are kept in session (`keepFormValues()` / `pullFormValues()`) and replayed on the entity (`replayFormValues()` for members). Only what the entity holds comes back; the rest of the submission is lost, and the user has to enter it again, often without noticing.",
+          "steps": 0,
+          "steps_done": 0
+        },
+        {
+          "title": "Make replacement variables easier to find and insert",
+          "version": "2.0.0",
+          "status": "Planned",
+          "area": "Core",
+          "progress": 20,
+          "depends": null,
+          "summary": "<img width=\"1200\" height=\"760\" alt=\"option-A-searchable-modal\" src=\"https://github.com/user-attachments/assets/3942ce66-f70c-4364-abb9-65ca33a4339f\" />",
+          "steps": 5,
+          "steps_done": 1
+        },
+        {
+          "title": "Make the mailings page public",
+          "version": "2.0.0",
+          "status": "Planned",
+          "area": "Core",
+          "progress": 0,
+          "depends": null,
+          "summary": "Idea: https://ideas.galette.eu/posts/49/page-des-e-mailings-publique",
+          "steps": 3,
+          "steps_done": 0
         },
         {
           "title": "Plugin release and news links declared by plugins",
-          "version": "1.4.0",
+          "version": "2.0.0",
           "status": "Planned",
           "area": "Core",
           "progress": 0,
@@ -542,7 +821,7 @@
         },
         {
           "title": "Remove global services (dependency injection)",
-          "version": "1.4.0",
+          "version": "2.0.0",
           "status": "Planned",
           "area": "Core",
           "progress": 0,
@@ -553,7 +832,7 @@
         },
         {
           "title": "Shared saved searches",
-          "version": "1.4.0",
+          "version": "2.0.0",
           "status": "Planned",
           "area": "Core",
           "progress": 67,
@@ -561,20 +840,64 @@
           "summary": "Saved searches can be kept private, shared with staff, or shared with everyone.",
           "steps": 3,
           "steps_done": 2
+        },
+        {
+          "title": "Super administrator cannot log in while in maintenance mode",
+          "version": "2.0.0",
+          "status": "Planned",
+          "area": "Core",
+          "progress": 0,
+          "depends": null,
+          "summary": "When `GALETTE_MODE` is set to `MAINT`, every page answers with the maintenance page unless the super administrator is already logged in. The login page is no exception: once logged out, or when the session expires, the super administrator cannot log in again, and has to edit `config/behavior.inc.php` to get the instance back.",
+          "steps": 4,
+          "steps_done": 0
         }
       ]
     },
     {
-      "name": "1.5.0",
-      "description": "Major release after 1.4",
+      "name": "2.1.0",
+      "description": "Major release after 2.0",
       "released": false,
       "maintenance": false,
-      "progress": 0,
+      "progress": 6,
       "changes": [],
       "items": [
         {
+          "title": "Retire the post-contribution script in favour of webhooks",
+          "version": "2.1.0",
+          "status": "In progress",
+          "area": "Core",
+          "progress": 33,
+          "depends": "Outgoing webhooks",
+          "summary": "The post-contribution script preference (an address called after each new contribution) is superseded by outgoing webhooks, which cover more events, sign their payloads and retry failed deliveries. It is deprecated in 2.0 and removed in 2.1. Local scripts called directly (`file://`) will need an HTTP endpoint to receive webhooks instead.",
+          "steps": 3,
+          "steps_done": 1
+        },
+        {
+          "title": "Migrate core queries to Doctrine DBAL",
+          "version": "2.1.0",
+          "status": "Planned",
+          "area": "Core",
+          "progress": 0,
+          "depends": "Switch database layer to Doctrine DBAL",
+          "summary": "Finish the move from laminas-db to Doctrine DBAL: every query of the core is written with DBAL, with bound values, and the database schema is defined once instead of in one script per database engine. The Laminas query API is then deprecated, and removed in a later major version announced beforehand.",
+          "steps": 5,
+          "steps_done": 0
+        },
+        {
+          "title": "PHPStan level 9",
+          "version": "2.1.0",
+          "status": "Planned",
+          "area": "Core",
+          "progress": 0,
+          "depends": null,
+          "summary": "Raise the PHPStan analysis of the core from level 8 to level 9, which reports every use of a `mixed` value.",
+          "steps": 3,
+          "steps_done": 0
+        },
+        {
           "title": "Plugins: migrate to Doctrine DBAL",
-          "version": "1.5.0",
+          "version": "2.1.0",
           "status": "Planned",
           "area": "Plugins",
           "progress": 0,
@@ -584,19 +907,19 @@
           "steps_done": 0
         },
         {
-          "title": "Switch database layer to Doctrine DBAL",
-          "version": "1.5.0",
+          "title": "Typed readers for untyped arrays",
+          "version": "2.1.0",
           "status": "Planned",
           "area": "Core",
           "progress": 0,
-          "depends": "Remove global services (dependency injection)",
-          "summary": "Replace the unmaintained laminas-db with Doctrine DBAL behind the existing database layer. Brings real prepared statements, nested transactions through savepoints, typed database errors, and a single schema definition for MySQL/MariaDB and PostgreSQL. The current query API stays available, deprecated, during the transition.",
+          "depends": null,
+          "summary": "Add small helpers that read a value from an untyped array and return it with a checked type: `int`, `?int`, `string`, `bool`, `float`, `array`, dates. Use them for posted and query data, SQL result rows, configuration and preferences arrays.",
           "steps": 5,
           "steps_done": 0
         },
         {
           "title": "Plugin uninstall",
-          "version": "1.5.0",
+          "version": "2.1.0",
           "status": "Idea",
           "area": "Core",
           "progress": 0,
@@ -627,26 +950,26 @@
           "steps_done": 0
         },
         {
-          "title": "OAuth2 server",
+          "title": "Create and update data from the REST API",
           "version": "Later",
           "status": "On hold",
           "area": "Core",
-          "progress": 50,
-          "depends": "REST API",
-          "summary": "Let other applications sign users in with their Galette account.",
+          "progress": 0,
+          "depends": null,
+          "summary": "Let other applications create and update Galette data through the REST API, within the rights of the member who uses them. The API only reads data for now, see #1628.",
           "steps": 2,
-          "steps_done": 1
+          "steps_done": 0
         },
         {
-          "title": "REST API",
+          "title": "Mark a contribution as paid by the parent for the whole family",
           "version": "Later",
           "status": "On hold",
           "area": "Core",
-          "progress": 50,
+          "progress": null,
           "depends": null,
-          "summary": "An API to read and manage Galette data from other applications.",
-          "steps": 2,
-          "steps_done": 1
+          "summary": "Idea: https://ideas.galette.eu/posts/67/paiement-de-la-cotisation-par-famille-parent",
+          "steps": 0,
+          "steps_done": 0
         },
         {
           "title": "Step-by-step installer",
@@ -682,6 +1005,17 @@
           "steps_done": 0
         },
         {
+          "title": "Allow making any member information required (groups included)",
+          "version": "Later",
+          "status": "Idea",
+          "area": "Core",
+          "progress": null,
+          "depends": "Type core fields like dynamic fields",
+          "summary": "Idea: https://ideas.galette.eu/posts/81/avoir-la-possibilite-de-rendre-un-groupe-obligatoire",
+          "steps": 0,
+          "steps_done": 0
+        },
+        {
           "title": "Auto: vehicles on the map",
           "version": "Later",
           "status": "Idea",
@@ -693,6 +1027,28 @@
           "steps_done": 0
         },
         {
+          "title": "Automatic member numbering with a configurable format",
+          "version": "Later",
+          "status": "Idea",
+          "area": "Core",
+          "progress": 17,
+          "depends": null,
+          "summary": "Requested in https://github.com/orgs/galette/discussions/1345.",
+          "steps": 6,
+          "steps_done": 1
+        },
+        {
+          "title": "Check memberships with a QR code",
+          "version": "Later",
+          "status": "Idea",
+          "area": "Core",
+          "progress": 0,
+          "depends": "REST API",
+          "summary": "Let an association check at the entrance of an event, or at the counter, that someone is a member and that their membership is up to date, by scanning the QR code of their membership card.",
+          "steps": 7,
+          "steps_done": 0
+        },
+        {
           "title": "Configurable lists and fields for plugin objects",
           "version": "Later",
           "status": "Idea",
@@ -701,6 +1057,17 @@
           "depends": "Dynamic fields for plugin forms",
           "summary": "Plugins let administrators choose the columns of their lists, dynamic fields included, and configure the fields of their forms (required, visible, categories), as for members.",
           "steps": 3,
+          "steps_done": 0
+        },
+        {
+          "title": "Display member status on member cards",
+          "version": "Later",
+          "status": "Idea",
+          "area": "Core",
+          "progress": null,
+          "depends": null,
+          "summary": "Member cards currently use the member status only to pick the strip colour; the status itself is not printed.",
+          "steps": 0,
           "steps_done": 0
         },
         {
@@ -726,6 +1093,28 @@
           "steps_done": 0
         },
         {
+          "title": "Frozen membership figures per period",
+          "version": "Later",
+          "status": "Idea",
+          "area": "Core",
+          "progress": null,
+          "depends": null,
+          "summary": "Idea: https://ideas.galette.eu/posts/99/frozen-membership-figures-per-period-effectifs-figes-par-periode",
+          "steps": 0,
+          "steps_done": 0
+        },
+        {
+          "title": "Manage core, virtual and dynamic fields alike",
+          "version": "Later",
+          "status": "Idea",
+          "area": "Core",
+          "progress": 0,
+          "depends": null,
+          "summary": "Core fields, virtual fields and dynamic fields are handled in different ways today: dynamic fields have their own configuration, apart from the fields configuration, and only some information can be made required, ordered or configured.",
+          "steps": 5,
+          "steps_done": 0
+        },
+        {
           "title": "Objects lend: lending places on the map",
           "version": "Later",
           "status": "Idea",
@@ -737,6 +1126,39 @@
           "steps_done": 0
         },
         {
+          "title": "ObjectsLend: book equipment for events",
+          "version": "Later",
+          "status": "Idea",
+          "area": "Plugins",
+          "progress": 0,
+          "depends": "galette-plugins/plugin-objectslend#107",
+          "summary": "Book ObjectsLend equipment (tents, sound system, chairs…) for an event of the Events plugin, so that the gear used by the association itself shows up in availability and cannot be booked twice.",
+          "steps": 5,
+          "steps_done": 0
+        },
+        {
+          "title": "Order core and dynamic fields together",
+          "version": "Later",
+          "status": "Idea",
+          "area": "Core",
+          "progress": null,
+          "depends": "Type core fields like dynamic fields",
+          "summary": "Idea: https://ideas.galette.eu/posts/96/ordre-des-champs-du-coeur-et-des-champs-dynamiques",
+          "steps": 0,
+          "steps_done": 0
+        },
+        {
+          "title": "Refresh email texts labels on upgrade",
+          "version": "Later",
+          "status": "Idea",
+          "area": "Core",
+          "progress": 0,
+          "depends": null,
+          "summary": "Email texts are stored in the database once per language, each with its own label (`tcomment`), translated when the row is inserted. On upgrade, `Texts::checkUpdate()` only adds missing reference/language pairs and never updates existing rows.",
+          "steps": 2,
+          "steps_done": 0
+        },
+        {
           "title": "Reliable UTF-8 conversion for old upgrades",
           "version": "Later",
           "status": "Idea",
@@ -745,6 +1167,28 @@
           "depends": null,
           "summary": "Make upgrades from very old Galette versions (0.7) safer regarding character encoding.",
           "steps": 3,
+          "steps_done": 0
+        },
+        {
+          "title": "Type core fields like dynamic fields",
+          "version": "Later",
+          "status": "Idea",
+          "area": "Core",
+          "progress": null,
+          "depends": null,
+          "summary": "Taken over from Redmine: https://bugs.galette.eu/issues/1030 (opened by the maintainer, 2017).",
+          "steps": 0,
+          "steps_done": 0
+        },
+        {
+          "title": "Update Galette from the command line",
+          "version": "Later",
+          "status": "Idea",
+          "area": "Core",
+          "progress": 0,
+          "depends": null,
+          "summary": "Today, Galette's database can only be updated from the web installer: the `galette:install` command creates a new database, it does not update an existing one. Plugin databases can already be updated with `galette:plugins:install-db`.",
+          "steps": 2,
           "steps_done": 0
         }
       ]

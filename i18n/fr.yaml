@@ -188,8 +188,8 @@ roadmap.version.next-maintenance-release:
   other: "Prochaine version de maintenance"
 roadmap.version.next-major-release:
   other: "Prochaine version majeure"
-roadmap.version.major-release-after-1.4:
-  other: "Version majeure après la 1.4"
+roadmap.version.major-release-after-2.0:
+  other: "Version majeure après la 2.0"
 roadmap.version.not-scheduled-yet:
   other: "Pas encore planifié"
 roadmap.version.released:
