@@ -12,7 +12,7 @@ Tout est expliqué dans {{< doclink path="installation/other_methods.html" >}}la
 
 ## Plugins {#plugins}
 
-Chaque plugin a son propre site, avec ses téléchargements et les versions de Galette compatibles : ils sont tous présentés sur la [page des plugins]({{< relref "plugins.md" >}}).
+Les archives des plugins sont sur la page des [versions des plugins]({{< relref "plugin-releases.md" >}}), rangées par version de Galette. Pour savoir ce que fait chacun, voyez la [page des plugins]({{< relref "plugins.md" >}}).
 
 ## Version de développement {#nightly}
 

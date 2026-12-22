@@ -91,3 +91,30 @@ document.querySelectorAll('.laptop').forEach(laptop => {
     }
   }, { threshold: 0.6 }).observe(laptop);
 });
+
+/* Plugin releases: only those of the chosen version of Galette, the latest one at first */
+const series = [...document.querySelectorAll('.plugin-series')];
+if (series.length) {
+  const links = [...document.querySelectorAll('.pick-version a')];
+  const show = (id) => {
+    series.forEach((section) => { section.hidden = section.id !== id; });
+    links.forEach((link) => {
+      if (link.hash === `#${id}`) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    });
+  };
+  const fromUrl = () => {
+    const id = location.hash.slice(1);
+    if (series.some((section) => section.id === id)) show(id);
+  };
+  links.forEach((link) => link.addEventListener('click', (event) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+    // The address can be shared, but the page does not scroll away from the choice
+    event.preventDefault();
+    history.replaceState(null, '', link.hash);
+    show(link.hash.slice(1));
+  }));
+  addEventListener('hashchange', fromUrl);
+  show(series[0].id);
+  fromUrl();
+}

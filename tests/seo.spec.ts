@@ -19,6 +19,7 @@ const pairs = [
   { en: '/feedback/', fr: '/fr/bogue-ou-idee/' },
   { en: '/galette-2-0/', fr: '/fr/galette-2-0/' },
   { en: '/releases/', fr: '/fr/versions/' },
+  { en: '/plugin-releases/', fr: '/fr/versions-plugins/' },
 ];
 
 test.describe('Headings', () => {

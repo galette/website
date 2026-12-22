@@ -1,0 +1,51 @@
+{{- /*
+  Plugin releases page, rendered from data/plugin_releases.json (see bin/fetch_plugin_releases.py):
+  a section by version of Galette, latest first, with the latest release of each plugin for it.
+  Every section is in the page, assets/js/theme.js only shows the chosen one.
+*/ -}}
+{{ define "main" }}
+  {{- $releases := hugo.Data.plugin_releases }}
+  {{- /* Published with the site: bin/fetch_plugin_releases.py falls back on it when GitHub cannot be read */ -}}
+  {{- if eq .Lang hugo.Sites.Default.Language.Lang }}{{ (resources.FromString "plugin-releases/plugin_releases.json" (jsonify (dict "indent" "  ") $releases)).Publish }}{{ end }}
+  {{- $all := slice }}
+  {{- range $releases }}{{ $all = $all | append .series }}{{ end }}
+  {{- /* Versions of Galette, latest first, in the order of its own releases */ -}}
+  {{- $series := slice }}
+  {{- range hugo.Data.releases }}{{ if in $all .series }}{{ $series = $series | append .series }}{{ end }}{{ end }}
+  {{- $series = uniq $series }}
+  {{- $latest := index $series 0 }}
+  <article class="releases plugin-releases">
+    <section class="release-stable" aria-labelledby="pick-title">
+      <img src="{{ "assets/images/biscuit.svg" | relURL }}" alt="" width="440" height="432">
+      <p class="pick-title" id="pick-title">{{ i18n "plugin_releases.which" }}</p>
+      <ul class="pick-version">
+        {{- range $series }}
+        <li><a href="#galette-{{ replace . "." "-" }}" aria-label="Galette {{ . }}">{{ . }}</a></li>
+        {{- end }}
+      </ul>
+      <p class="release-file">{{ i18n "plugin_releases.where" }}</p>
+    </section>
+    {{- range $s := $series }}
+    {{- $mine := where $releases "series" $s }}
+    {{- $missing := slice }}
+    <section class="plugin-series" id="galette-{{ replace $s "." "-" }}" aria-labelledby="title-{{ replace $s "." "-" }}">
+      <h2 id="title-{{ replace $s "." "-" }}">{{ i18n "plugin_releases.for" (dict "series" $s) }}</h2>
+      {{- if ne $s $latest }}
+      <p class="plugin-old">{{ i18n "plugin_releases.unmaintained" (dict "series" $s "latest" $latest "url" (relref $ "releases.md")) | safeHTML }}</p>
+      {{- end }}
+      <ul class="release-list">
+        {{- range $plugin := hugo.Data.plugins }}
+        {{- with where $mine "plugin" $plugin.id }}
+        {{ partial "plugin-release-row.html" (dict "plugin" $plugin "releases" .) }}
+        {{- else }}{{ if not $plugin.former }}{{ $missing = $missing | append $plugin.name }}{{ end }}{{ end }}
+        {{- end }}
+      </ul>
+      {{- with $missing }}
+      <p class="plugin-missing">{{ i18n "plugin_releases.missing" (dict "series" $s "plugins" (delimit . ", ")) }}</p>
+      {{- end }}
+    </section>
+    {{- end }}
+
+    {{ .Content }}
+  </article>
+{{ end }}

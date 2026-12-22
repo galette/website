@@ -58,6 +58,11 @@ defaultContentLanguage = 'en'
     pageRef = "/plugins"
     weight = 5
   [[menus.main]]
+    identifier = "pluginreleases"
+    parent = "features"
+    pageRef = "/plugin-releases"
+    weight = 6
+  [[menus.main]]
     identifier = "aboutsection"
     weight = 20
   [[menus.main]]
