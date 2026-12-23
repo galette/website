@@ -55,7 +55,7 @@ main .yellow strong{color:inherit}
 .ui u{color:#006287}.ok{background:#e1fde1}.soon{background:#ffe9ab}.late{background:#ffe9e9}
 /* the look of Galette 2.0, wiped over the current one */
 .scr{position:relative}
-.next{position:absolute;inset:0;display:grid;grid-template:auto minmax(0,1fr)/24% minmax(0,1fr);background:#f8f8f6;color:#242424;font-family:"PT Sans",system-ui,sans-serif;animation:next 1.2s 1.2s cubic-bezier(.6,0,.3,1) backwards}
+.next{position:absolute;inset:0;display:grid;grid-template:auto minmax(0,1fr)/24% minmax(0,1fr);background:#f8f8f6;color:#242424;font-family:PtSans,system-ui,sans-serif;animation:next 1.2s 1.2s cubic-bezier(.6,0,.3,1) backwards}
 .next::after{content:"";position:absolute;inset:0 auto 0 100%;width:4px;background:var(--k);animation:edge 1.2s 1.2s cubic-bezier(.6,0,.3,1) backwards}
 .next b{grid-column:1/-1;position:relative;overflow:hidden;background:var(--y);text-align:left;padding:.35em .8em}
 .next b img{position:absolute;width:4.4em;height:auto;right:-1.2em;top:-1.9em}
@@ -82,9 +82,9 @@ main .yellow strong{color:inherit}
 @keyframes roll{from{transform:translateX(45cqw) rotate(300deg)}}
 @media(prefers-reduced-motion:reduce){.next,.next::after,.teaser,.teaser img{animation:none}}
 /* bands */
-.art{margin:90px 0 0}.art svg{display:block;width:100%;height:auto;border-radius:10px;background:var(--grey);font-family:"PT Sans",system-ui,sans-serif}
+.art{margin:90px 0 0}.art svg{display:block;width:100%;height:auto;border-radius:10px;background:var(--grey);font-family:PtSans,system-ui,sans-serif}
 .feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,48px);margin-top:34px}
-.feat svg{display:block;width:100%;height:auto;border-radius:10px;background:var(--grey);font-family:"PT Sans",system-ui,sans-serif}
+.feat svg{display:block;width:100%;height:auto;border-radius:10px;background:var(--grey);font-family:PtSans,system-ui,sans-serif}
 .feat h3{font-size:24px;margin-top:18px}.feat p{color:var(--soft);margin:6px 0 8px}
 .more{color:var(--y);font-weight:700;display:inline-block;padding:3px 0}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:30px}
