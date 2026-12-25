@@ -1,0 +1,7 @@
+{{- /* The smaller changes of a section of a version page, folded: their number and their titles stay visible */ -}}
+{{- $titles := slice -}}
+{{- range findRE `<h3>.*?</h3>` .Inner }}{{ $titles = $titles | append (. | plainify | htmlUnescape) }}{{ end -}}
+<details class="others"><summary><b>{{ i18n "version.others" (dict "Count" (len $titles)) }}</b><span>{{ delimit $titles " · " }}</span></summary>
+<ul class="feats">
+{{ .Inner }}
+</ul></details>

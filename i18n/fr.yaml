@@ -280,6 +280,16 @@ version.status.plan:
   other: "Prévu"
 version.status.idea:
   other: "À l'étude"
+version.others:
+  other: "{{ .Count }} autres nouveautés"
+version.art.up_to_date:
+  other: "À jour"
+version.art.treasury:
+  other: "Trésorerie"
+version.art.secretariat:
+  other: "Secrétariat"
+version.art.fees:
+  other: "Cotisations"
 home.hero.next:
   other: "Galette fait peau neuve"
 releases.stable:

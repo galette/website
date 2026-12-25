@@ -268,6 +268,16 @@ version.status.plan:
   other: "Planned"
 version.status.idea:
   other: "Under study"
+version.others:
+  other: "{{ .Count }} other changes"
+version.art.up_to_date:
+  other: "Up to date"
+version.art.treasury:
+  other: "Treasury"
+version.art.secretariat:
+  other: "Secretariat"
+version.art.fees:
+  other: "Fees"
 home.hero.next:
   other: "Galette gets a fresh look"
 releases.stable:

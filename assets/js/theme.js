@@ -81,6 +81,34 @@ document.querySelectorAll('.cmp').forEach((cmp) => {
   set();
 });
 
+/* Sections of a version page: the bar comes once the cards are passed, and marks the section being read */
+document.querySelectorAll('.sections').forEach((bar) => {
+  const cards = document.querySelector(bar.querySelector('.up').hash);
+  const row = bar.querySelector('.row');
+  const sections = [...row.querySelectorAll('a')].map((link) => ({ link, section: document.querySelector(link.hash) }));
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  let current;
+  const follow = () => {
+    bar.classList.toggle('shown', cards.getBoundingClientRect().bottom <= bar.offsetHeight + 4);
+    const next = sections.filter((entry) => entry.section.getBoundingClientRect().top < innerHeight * 0.35).pop();
+    if (next === current) return;
+    if (current) current.link.removeAttribute('aria-current');
+    current = next;
+    if (!current) return;
+    current.link.setAttribute('aria-current', 'true');
+    row.scrollTo({
+      left: current.link.offsetLeft - row.offsetLeft - (row.clientWidth - current.link.offsetWidth) / 2,
+      behavior: still.matches ? 'auto' : 'smooth',
+    });
+  };
+  bar.classList.add('float');
+  addEventListener('scroll', follow, { passive: true });
+  addEventListener('resize', follow);
+  follow();
+  // Only once in place, so that nothing moves while the page loads
+  requestAnimationFrame(() => requestAnimationFrame(() => bar.classList.add('slide')));
+});
+
 /* Home page: the screen moves on to Galette 2.0 once it is visible */
 document.querySelectorAll('.laptop').forEach(laptop => {
   laptop.classList.add('wait');

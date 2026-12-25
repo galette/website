@@ -1,8 +1,8 @@
 {{- /*
   Presentation of a major version, as the presentation pages, with the number of the version in the header
   and a slider that compares two screens. Front matter: number (before the biscuit, as "2."), slogan, intro,
-  more_page and more_link (link after the intro), try_url and try_link (button of the demo, on the slider), compare (before, after, before_alt, after_alt, before_label,
-  after_label, label, hint, status).
+  more_page and more_link (link after the intro), try_url and try_link (button of the demo, under the slider), compare (before, after, before_alt, after_alt, before_label,
+  after_label, label, hint).
 */ -}}
 {{ define "home" }}
 {{- $img := "assets/images/" }}
@@ -26,10 +26,9 @@
           <input type="range" min="0" max="100" value="50" aria-label="{{ .label }}">
           <span class="tag l">{{ .before_label }}</span><span class="tag r">{{ .after_label }}</span>
         </div>
-        {{- with $.Params.try_url }}
-        <p class="try"><a href="{{ . }}">{{ $.Params.try_link }}</a></p>
-        {{- end }}
-        <p class="hint">{{ .hint }}{{ with .status }} {{ partial "version-status.html" . }}{{ end }}</p>
+        <div class="cmpbar"><p class="hint">{{ .hint }}</p>
+        {{- with $.Params.try_url }}<a href="{{ . }}">{{ $.Params.try_link }} <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 10h13M11 4.500 16.500 10 11 15.500" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg></a>{{ end -}}
+        </div>
       </div>
       {{- end }}
     </div>

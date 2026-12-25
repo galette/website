@@ -1,0 +1,2 @@
+{{- /* A card that leads to a section of a version page. Params: art (drawing, in partials/art), title, to (id of the section), link */ -}}
+<li>{{ partial (printf "art/version-%s.html" (.Get "art")) .Page }}<h3><a href="#{{ .Get "to" }}">{{ .Get "title" }}</a></h3><p>{{ .Inner | markdownify }}</p><span class="more" aria-hidden="true">{{ .Get "link" }}</span></li>
