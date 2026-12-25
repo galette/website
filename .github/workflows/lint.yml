@@ -42,12 +42,15 @@ jobs:
           # On pull requests, a release tarball is not uploaded yet.
           # The Mastodon share links are generated on every post: an outage of
           # that service would fail the whole check.
+          # TuxFamily and ieo-oc.org no longer answer, old pages still link to them.
           args: >-
             --verbose --no-progress
             --base-url https://galette.eu/
             --remap '^https://galette\.eu/site/ file://${{ github.workspace }}/public/'
             --index-files index.html
             --exclude '^https://mastodonshare\.com/'
+            --exclude '^https?://([^/]+\.)?tuxfamily\.org(/|$)'
+            --exclude '^https?://ieo-oc\.org(/|$)'
             ${{ github.event_name == 'pull_request' && '--exclude "^https://galette\.eu/download/"' || '' }}
             './public/**/*.html'
           fail: true
