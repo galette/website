@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "released": [
     {
       "name": "1.3.5",
@@ -386,7 +386,10 @@
         "Members mass change review failed with an error when the selection was lost from the session",
         "Members import split lines longer than 1000 characters, and could hide the actual error when it failed",
         "Stricter access checks on the transactions list",
+        "Stricter access checks on contents available to visitors: documents, pictures and towns suggestions",
+        "Stricter checks on sign in and sessions, behind a proxy and over HTTPS especially",
         "Stricter access checks on the members advanced search",
+        "Selections of members, contributions, transactions, scheduled payments and saved searches are checked before being used",
         "Installer database checks kept failing on CREATE once DROP had been refused, even after granting it",
         "Update from a version older than 1.2.0 failed on MariaDB 12",
         "Update from a version older than 1.2.0 failed on MySQL 9.6 and above",
@@ -398,6 +401,7 @@
         "Installer wrote an invalid configuration file when the database password contained a quote or a backslash",
         "Stricter checks on the page displayed after login",
         "Focused form fields showed two borders",
+        "Uploaded files are always sent with the type matching their extension",
         "Members list filters, advanced search and sort order respect fields visibility",
         "Contributions that can be attached to a transaction were filtered on a remaining amount without its decimals",
         "Last part of a transaction, or of a scheduled payment, could be refused with decimal amounts (i.e. 0.20 when 0.20 was remaining)",
@@ -411,7 +415,20 @@
         "Attachments column of the mailings list was headed by an abbreviation that is hard to translate; it is now an icon",
         "Mailing preview only shows the first recipients, and how many they are; a button displays the others",
         "HTML mailings sent from the preview step displayed when JavaScript is disabled were sent as plain text",
-        "Links of dynamic fields were wrong when the address, or the file name, contained an ampersand or a quote"
+        "Links of dynamic fields were wrong when the address, or the file name, contained an ampersand or a quote",
+        "Labels and their translations are always displayed as text",
+        "Deleting a payment type also deleted scheduled payments using it on MySQL and MariaDB; a payment type in use can no longer be deleted",
+        "Web installer asks for the code written in the ENABLE_INSTALL file",
+        "PDF documents kept the former logo once it had been changed, when it is a WEBP image",
+        "Username, password and email address of a member can only be changed by someone with the same rights or more",
+        "Tables CSV exports are limited to management data, and respect fields visibility",
+        "Tables CSV exports files have a new name; those written by previous versions are no longer listed nor available for download, and can be removed from the exports directory",
+        "A member can only be removed by someone with the same rights or more",
+        "The account of a member can only be activated or deactivated by someone with the same rights or more",
+        "The status of a staff member can only be changed by staff members and administrators",
+        "Group managers do not have the same rights as a member who manages a group they do not manage themselves",
+        "Actions that change data are now sent with forms",
+        "Various Dark mode behavior improvements"
       ],
       "items": []
     },
@@ -420,9 +437,20 @@
       "description": "Next major release",
       "released": false,
       "maintenance": false,
-      "progress": 64,
+      "progress": 70,
       "changes": [],
       "items": [
+        {
+          "title": "Clarify the \"Default\" membership extension of contribution types",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": 100,
+          "depends": null,
+          "summary": "When creating or editing a contribution type, the \"Membership extension\" dropdown offers **Default**, **No**, or **1 to 12 months**. In the contribution types list, the column shows the same values.",
+          "steps": 3,
+          "steps_done": 0
+        },
         {
           "title": "Content Security Policy",
           "version": "2.0.0",
@@ -444,17 +472,6 @@
           "summary": "Galette stores and displays amounts without any currency. Add a preference for the currency of the association, and use it wherever an amount is displayed. Online payments in the core will rely on it.",
           "steps": 6,
           "steps_done": 6
-        },
-        {
-          "title": "Detect duplicates when adding a member",
-          "version": "2.0.0",
-          "status": "Done",
-          "area": "Core",
-          "progress": null,
-          "depends": null,
-          "summary": "Idea: https://ideas.galette.eu/posts/29/dedoublonnage-a-lajout-dun-adherent",
-          "steps": 0,
-          "steps_done": 0
         },
         {
           "title": "Dynamic fields for plugin forms",
@@ -490,26 +507,15 @@
           "steps_done": 7
         },
         {
-          "title": "Import contributions from a CSV file",
+          "title": "Make the mailings page public",
           "version": "2.0.0",
           "status": "Done",
           "area": "Core",
-          "progress": null,
+          "progress": 100,
           "depends": null,
-          "summary": "Galette can import members from a CSV file, but not contributions: each one has to be entered by hand.",
-          "steps": 0,
+          "summary": "Mailings can be made public, one by one, and are listed on a new public page.",
+          "steps": 3,
           "steps_done": 0
-        },
-        {
-          "title": "Maps built into Galette",
-          "version": "2.0.0",
-          "status": "Done",
-          "area": "Core",
-          "progress": 89,
-          "depends": null,
-          "summary": "Bring the maps plugin into Galette itself: members can place themselves on a map, with a public map page and dashboard integration.",
-          "steps": 9,
-          "steps_done": 8
         },
         {
           "title": "Members per membership period",
@@ -518,31 +524,9 @@
           "area": "Core",
           "progress": 100,
           "depends": null,
-          "summary": "Idea: https://ideas.galette.eu/posts/21/gestion-des-saisons-sportives",
+          "summary": "Find the members of a past membership period with the advanced search, and follow how many they were, period after period, in the charts.",
           "steps": 0,
           "steps_done": 0
-        },
-        {
-          "title": "Multiple choice dynamic field",
-          "version": "2.0.0",
-          "status": "Done",
-          "area": "Core",
-          "progress": null,
-          "depends": null,
-          "summary": "Idea: https://ideas.galette.eu/posts/54/configuration-des-champs-dynamiques-booleen",
-          "steps": 0,
-          "steps_done": 0
-        },
-        {
-          "title": "New PDF engine (tc-lib-pdf)",
-          "version": "2.0.0",
-          "status": "Done",
-          "area": "Core",
-          "progress": 57,
-          "depends": null,
-          "summary": "Move PDF generation (member cards, labels, forms, invoices) from TCPDF, which is in maintenance mode, to its successor tc-lib-pdf.",
-          "steps": 7,
-          "steps_done": 4
         },
         {
           "title": "Outgoing webhooks",
@@ -565,17 +549,6 @@
           "summary": "Plugins describe themselves with a `#[PluginDefinition]` attribute on their main class instead of a `_define.php` file, which keeps working for now with a deprecation notice.",
           "steps": 7,
           "steps_done": 7
-        },
-        {
-          "title": "Remove duplicated SQL queries",
-          "version": "2.0.0",
-          "status": "Done",
-          "area": "Core",
-          "progress": null,
-          "depends": null,
-          "summary": "The members list sends about 200 SQL queries, a third of them duplicates: preferences and social networks are loaded twice, among others.",
-          "steps": 0,
-          "steps_done": 0
         },
         {
           "title": "REST API",
@@ -611,17 +584,6 @@
           "steps_done": 3
         },
         {
-          "title": "Start date of a contribution paid late",
-          "version": "2.0.0",
-          "status": "Done",
-          "area": "Core",
-          "progress": null,
-          "depends": null,
-          "summary": "Idea: https://ideas.galette.eu/posts/95/date-de-debut-dune-cotisation-payee-en-retard",
-          "steps": 0,
-          "steps_done": 0
-        },
-        {
           "title": "Switch database layer to Doctrine DBAL",
           "version": "2.0.0",
           "status": "Done",
@@ -644,6 +606,17 @@
           "steps_done": 4
         },
         {
+          "title": "Maps built into Galette",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": 89,
+          "depends": null,
+          "summary": "Bring the maps plugin into Galette itself: members can place themselves on a map, with a public map page and dashboard integration.",
+          "steps": 9,
+          "steps_done": 8
+        },
+        {
           "title": "Verified email addresses",
           "version": "2.0.0",
           "status": "Done",
@@ -655,37 +628,92 @@
           "steps_done": 5
         },
         {
-          "title": "Auto: dynamic fields on vehicles",
+          "title": "New PDF engine (tc-lib-pdf)",
           "version": "2.0.0",
-          "status": "In progress",
-          "area": "Plugins",
-          "progress": 67,
-          "depends": "Dynamic fields for plugin forms",
-          "summary": "Vehicles get dynamic fields, configured with the core ones on the dynamic fields page: frame number, registration card, technical inspection, and whatever a club needs.",
-          "steps": 6,
+          "status": "Done",
+          "area": "Core",
+          "progress": 57,
+          "depends": null,
+          "summary": "Move PDF generation (member cards, labels, forms, invoices) from TCPDF, which is in maintenance mode, to its successor tc-lib-pdf.",
+          "steps": 7,
           "steps_done": 4
         },
         {
-          "title": "Auto: vehicle types",
+          "title": "Detect duplicates when adding a member",
           "version": "2.0.0",
-          "status": "In progress",
-          "area": "Plugins",
-          "progress": 71,
+          "status": "Done",
+          "area": "Core",
+          "progress": null,
           "depends": null,
-          "summary": "The auto plugin handles other vehicles than cars, such as motorbikes and mopeds. Each vehicle type chooses which fields are shown, optional or required, instead of global preferences.",
-          "steps": 7,
-          "steps_done": 5
+          "summary": "Galette warns about members with the same name when a member is added, renamed or imported.",
+          "steps": 0,
+          "steps_done": 0
         },
         {
-          "title": "Maps beyond members",
+          "title": "Filter the contributions list on membership fees or donations",
           "version": "2.0.0",
-          "status": "In progress",
+          "status": "Done",
           "area": "Core",
-          "progress": 33,
-          "depends": "Maps built into Galette",
-          "summary": "Put other things than members on the map, such as plugin events or lending places, with layers that can be filtered by type.",
-          "steps": 3,
-          "steps_done": 1
+          "progress": null,
+          "depends": null,
+          "summary": "The contributions list can be filtered by date, payment type and contribution type, but there is no way to show **all membership fees** or **all donations**. Associations with several fee types or several donation types have to filter type by type, and cannot get a total for one kind or export it in one go.",
+          "steps": 0,
+          "steps_done": 0
+        },
+        {
+          "title": "Forms forget part of the submission when they are displayed again",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": null,
+          "depends": null,
+          "summary": "When a form is displayed again after an error, values are kept in session (`keepFormValues()` / `pullFormValues()`) and replayed on the entity (`replayFormValues()` for members). Only what the entity holds comes back; the rest of the submission is lost, and the user has to enter it again, often without noticing.",
+          "steps": 0,
+          "steps_done": 0
+        },
+        {
+          "title": "Import contributions from a CSV file",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": null,
+          "depends": null,
+          "summary": "Galette can import members from a CSV file, but not contributions: each one has to be entered by hand.",
+          "steps": 0,
+          "steps_done": 0
+        },
+        {
+          "title": "Multiple choice dynamic field",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": null,
+          "depends": null,
+          "summary": "Several values of a dynamic field can be picked in a single list, instead of one list for each value.",
+          "steps": 0,
+          "steps_done": 0
+        },
+        {
+          "title": "Remove duplicated SQL queries",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": null,
+          "depends": null,
+          "summary": "The members list sends about 200 SQL queries, a third of them duplicates: preferences and social networks are loaded twice, among others.",
+          "steps": 0,
+          "steps_done": 0
+        },
+        {
+          "title": "Start date of a contribution paid late",
+          "version": "2.0.0",
+          "status": "Done",
+          "area": "Core",
+          "progress": null,
+          "depends": null,
+          "summary": "A renewal paid a few months late can continue the previous membership, up to a number of months set in the preferences.",
+          "steps": 0,
+          "steps_done": 0
         },
         {
           "title": "OAuth2 server",
@@ -699,26 +727,37 @@
           "steps_done": 8
         },
         {
-          "title": "Objects lend: new PDF engine",
+          "title": "Simpler plugin installation",
           "version": "2.0.0",
           "status": "In progress",
-          "area": "Plugins",
-          "progress": 33,
-          "depends": "New PDF engine (tc-lib-pdf)",
-          "summary": "The objects lend plugin builds its own PDF documents (objects list and object card). They move to tc-lib-pdf, following the Galette core.",
-          "steps": 3,
-          "steps_done": 1
+          "area": "Core",
+          "progress": 86,
+          "depends": null,
+          "summary": "Installing or upgrading a plugin's database becomes a single confirmation: Galette detects what to do, shows the result, and only details the SQL when something goes wrong.",
+          "steps": 7,
+          "steps_done": 6
         },
         {
-          "title": "ObjectsLend 3.0",
+          "title": "Auto: vehicle types",
           "version": "2.0.0",
           "status": "In progress",
           "area": "Plugins",
-          "progress": 0,
-          "depends": "galette/galette#1520",
-          "summary": "ObjectsLend 3.0 modernizes the plugin for Galette 2.0: members get a catalogue, reservations and emails; staff get requests, overdue borrowings, statistics and exports. It is a major version: statuses are replaced and some data is converted on upgrade.",
-          "steps": 19,
-          "steps_done": 0
+          "progress": 71,
+          "depends": null,
+          "summary": "The auto plugin handles other vehicles than cars, such as motorbikes and mopeds. Each vehicle type chooses which fields are shown, optional or required, instead of global preferences.",
+          "steps": 7,
+          "steps_done": 5
+        },
+        {
+          "title": "Auto: dynamic fields on vehicles",
+          "version": "2.0.0",
+          "status": "In progress",
+          "area": "Plugins",
+          "progress": 67,
+          "depends": "Dynamic fields for plugin forms",
+          "summary": "Vehicles get dynamic fields, configured with the core ones on the dynamic fields page: frame number, registration card, technical inspection, and whatever a club needs.",
+          "steps": 6,
+          "steps_done": 4
         },
         {
           "title": "Plugins: Content Security Policy",
@@ -743,48 +782,70 @@
           "steps_done": 2
         },
         {
-          "title": "Simpler plugin installation",
+          "title": "Maps beyond members",
           "version": "2.0.0",
           "status": "In progress",
           "area": "Core",
-          "progress": 86,
-          "depends": null,
-          "summary": "Installing or upgrading a plugin's database becomes a single confirmation: Galette detects what to do, shows the result, and only details the SQL when something goes wrong.",
-          "steps": 7,
-          "steps_done": 6
+          "progress": 33,
+          "depends": "Maps built into Galette",
+          "summary": "Put other things than members on the map, such as plugin events or lending places, with layers that can be filtered by type.",
+          "steps": 3,
+          "steps_done": 1
         },
         {
-          "title": "Clarify the \"Default\" membership extension of contribution types",
+          "title": "New update system, with a single database schema",
           "version": "2.0.0",
-          "status": "Planned",
+          "status": "In progress",
+          "area": "Core",
+          "progress": 33,
+          "depends": "Switch database layer to Doctrine DBAL",
+          "summary": "Replace the way Galette updates its database. A database change is written once, in PHP, for MySQL, MariaDB and PostgreSQL. Galette and its plugins are updated from a single page, or with one command, and an interrupted update can be started again.",
+          "steps": 6,
+          "steps_done": 2
+        },
+        {
+          "title": "Objects lend: new PDF engine",
+          "version": "2.0.0",
+          "status": "In progress",
+          "area": "Plugins",
+          "progress": 33,
+          "depends": "New PDF engine (tc-lib-pdf)",
+          "summary": "The objects lend plugin builds its own PDF documents (objects list and object card). They move to tc-lib-pdf, following the Galette core.",
+          "steps": 3,
+          "steps_done": 1
+        },
+        {
+          "title": "ObjectsLend 3.0",
+          "version": "2.0.0",
+          "status": "In progress",
+          "area": "Plugins",
+          "progress": 0,
+          "depends": "galette/galette#1520",
+          "summary": "ObjectsLend 3.0 modernizes the plugin for Galette 2.0: members get a catalogue, reservations and emails; staff get requests, overdue borrowings, statistics and exports. It is a major version: statuses are replaced and some data is converted on upgrade.",
+          "steps": 19,
+          "steps_done": 0
+        },
+        {
+          "title": "Stronger passwords",
+          "version": "2.0.0",
+          "status": "In progress",
           "area": "Core",
           "progress": 0,
           "depends": null,
-          "summary": "When creating or editing a contribution type, the \"Membership extension\" dropdown offers **Default**, **No**, or **1 to 12 months**. In the contribution types list, the column shows the same values.",
+          "summary": "Password strength is estimated from how easy a password is to guess (common passwords, dictionary words, keyboard patterns, dates, personal information) rather than from the kinds of characters it contains: a long passphrase is accepted, `Password1!` is not.",
+          "steps": 6,
+          "steps_done": 0
+        },
+        {
+          "title": "Shared saved searches",
+          "version": "2.0.0",
+          "status": "Planned",
+          "area": "Core",
+          "progress": 67,
+          "depends": null,
+          "summary": "Saved searches can be kept private, shared with staff, or shared with everyone.",
           "steps": 3,
-          "steps_done": 0
-        },
-        {
-          "title": "Filter the contributions list on membership fees or donations",
-          "version": "2.0.0",
-          "status": "Planned",
-          "area": "Core",
-          "progress": null,
-          "depends": null,
-          "summary": "The contributions list can be filtered by date, payment type and contribution type, but there is no way to show **all membership fees** or **all donations**. Associations with several fee types or several donation types have to filter type by type, and cannot get a total for one kind or export it in one go.",
-          "steps": 0,
-          "steps_done": 0
-        },
-        {
-          "title": "Forms forget part of the submission when they are displayed again",
-          "version": "2.0.0",
-          "status": "Planned",
-          "area": "Core",
-          "progress": null,
-          "depends": null,
-          "summary": "When a form is displayed again after an error, values are kept in session (`keepFormValues()` / `pullFormValues()`) and replayed on the entity (`replayFormValues()` for members). Only what the entity holds comes back; the rest of the submission is lost, and the user has to enter it again, often without noticing.",
-          "steps": 0,
-          "steps_done": 0
+          "steps_done": 2
         },
         {
           "title": "Make replacement variables easier to find and insert",
@@ -796,17 +857,6 @@
           "summary": "<img width=\"1200\" height=\"760\" alt=\"option-A-searchable-modal\" src=\"https://github.com/user-attachments/assets/3942ce66-f70c-4364-abb9-65ca33a4339f\" />",
           "steps": 5,
           "steps_done": 1
-        },
-        {
-          "title": "Make the mailings page public",
-          "version": "2.0.0",
-          "status": "Planned",
-          "area": "Core",
-          "progress": 0,
-          "depends": null,
-          "summary": "Idea: https://ideas.galette.eu/posts/49/page-des-e-mailings-publique",
-          "steps": 3,
-          "steps_done": 0
         },
         {
           "title": "Plugin release and news links declared by plugins",
@@ -827,28 +877,6 @@
           "progress": 0,
           "depends": null,
           "summary": "Finish moving core services to dependency injection: classes receive what they need instead of reaching for global variables. Makes code easier to test, and lets the database layer switch happen on stable constructors.",
-          "steps": 4,
-          "steps_done": 0
-        },
-        {
-          "title": "Shared saved searches",
-          "version": "2.0.0",
-          "status": "Planned",
-          "area": "Core",
-          "progress": 67,
-          "depends": null,
-          "summary": "Saved searches can be kept private, shared with staff, or shared with everyone.",
-          "steps": 3,
-          "steps_done": 2
-        },
-        {
-          "title": "Super administrator cannot log in while in maintenance mode",
-          "version": "2.0.0",
-          "status": "Planned",
-          "area": "Core",
-          "progress": 0,
-          "depends": null,
-          "summary": "When `GALETTE_MODE` is set to `MAINT`, every page answers with the maintenance page unless the super administrator is already logged in. The login page is no exception: once logged out, or when the session expires, the super administrator cannot log in again, and has to edit `config/behavior.inc.php` to get the instance back.",
           "steps": 4,
           "steps_done": 0
         }
@@ -880,8 +908,8 @@
           "area": "Core",
           "progress": 0,
           "depends": "Switch database layer to Doctrine DBAL",
-          "summary": "Finish the move from laminas-db to Doctrine DBAL: every query of the core is written with DBAL, with bound values, and the database schema is defined once instead of in one script per database engine. The Laminas query API is then deprecated, and removed in a later major version announced beforehand.",
-          "steps": 5,
+          "summary": "Finish the move from laminas-db to Doctrine DBAL: every query of the core is written with DBAL, with bound values. The Laminas query API is then deprecated, and removed in a later major version announced beforehand. The database schema, defined once for all database engines, comes earlier, in 2.0.",
+          "steps": 4,
           "steps_done": 0
         },
         {
@@ -950,6 +978,17 @@
           "steps_done": 0
         },
         {
+          "title": "Step-by-step installer",
+          "version": "Later",
+          "status": "On hold",
+          "area": "Core",
+          "progress": 50,
+          "depends": null,
+          "summary": "Rework the web installer as clear, resumable steps.",
+          "steps": 2,
+          "steps_done": 1
+        },
+        {
           "title": "Create and update data from the REST API",
           "version": "Later",
           "status": "On hold",
@@ -972,14 +1011,25 @@
           "steps_done": 0
         },
         {
-          "title": "Step-by-step installer",
+          "title": "Duplicate members detection",
           "version": "Later",
-          "status": "On hold",
+          "status": "Idea",
           "area": "Core",
-          "progress": 50,
+          "progress": 33,
           "depends": null,
-          "summary": "Rework the web installer as clear, resumable steps.",
-          "steps": 2,
+          "summary": "Warn about likely duplicates when a member registers or when importing a CSV file.",
+          "steps": 3,
+          "steps_done": 1
+        },
+        {
+          "title": "Automatic member numbering with a configurable format",
+          "version": "Later",
+          "status": "Idea",
+          "area": "Core",
+          "progress": 17,
+          "depends": null,
+          "summary": "Requested in https://github.com/orgs/galette/discussions/1345.",
+          "steps": 6,
           "steps_done": 1
         },
         {
@@ -1027,17 +1077,6 @@
           "steps_done": 0
         },
         {
-          "title": "Automatic member numbering with a configurable format",
-          "version": "Later",
-          "status": "Idea",
-          "area": "Core",
-          "progress": 17,
-          "depends": null,
-          "summary": "Requested in https://github.com/orgs/galette/discussions/1345.",
-          "steps": 6,
-          "steps_done": 1
-        },
-        {
           "title": "Check memberships with a QR code",
           "version": "Later",
           "status": "Idea",
@@ -1069,17 +1108,6 @@
           "summary": "Member cards currently use the member status only to pick the strip colour; the status itself is not printed.",
           "steps": 0,
           "steps_done": 0
-        },
-        {
-          "title": "Duplicate members detection",
-          "version": "Later",
-          "status": "Idea",
-          "area": "Core",
-          "progress": 33,
-          "depends": null,
-          "summary": "Warn about likely duplicates when a member registers or when importing a CSV file.",
-          "steps": 3,
-          "steps_done": 1
         },
         {
           "title": "Events: places on the map",
@@ -1144,6 +1172,17 @@
           "progress": null,
           "depends": "Type core fields like dynamic fields",
           "summary": "Idea: https://ideas.galette.eu/posts/96/ordre-des-champs-du-coeur-et-des-champs-dynamiques",
+          "steps": 0,
+          "steps_done": 0
+        },
+        {
+          "title": "Passphrase generator",
+          "version": "Later",
+          "status": "Idea",
+          "area": "Core",
+          "progress": null,
+          "depends": null,
+          "summary": "Suggest a random passphrase, made of a few uncommon words, next to new password fields.",
           "steps": 0,
           "steps_done": 0
         },

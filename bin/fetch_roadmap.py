@@ -46,7 +46,7 @@ OUTPUT = Path(__file__).resolve().parent.parent / "data" / "roadmap.json"
 # Published by layouts/_default/roadmap.html on each deployment
 FALLBACK_URL = os.environ.get("ROADMAP_FALLBACK_URL", "https://galette.eu/site/roadmap/roadmap.json")
 MAINTENANCE_CARD = re.compile(r"^Bug fixes for (\S+)$")
-# Cards closest to shipping first
+# Cards closest to shipping first, then the most advanced ones
 STATUS_ORDER = ["Done", "In progress", "Planned", "On hold", "Idea", "Released"]
 
 QUERY = """
@@ -175,7 +175,7 @@ def build(token):
         mine = [i for i in items if i["version"] == option["name"]]
         features = sorted(
             (i for i in mine if not MAINTENANCE_CARD.match(i["title"])),
-            key=lambda i: (STATUS_ORDER.index(i["status"]) if i["status"] in STATUS_ORDER else len(STATUS_ORDER), i["title"].lower()),
+            key=lambda i: (STATUS_ORDER.index(i["status"]) if i["status"] in STATUS_ORDER else len(STATUS_ORDER), -(i["progress"] or 0), i["title"].lower()),
         )
         released = option["description"].strip().lower() == "released"
         scheduled = bool(re.match(r"^\d", option["name"]))

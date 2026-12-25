@@ -154,28 +154,30 @@ download.alt_nightly:
   other: "Télécharger la version de développement de Galette (très récente, potentiellement instable)"
 roadmap.updated:
   other: "Mise à jour le {{ .date }}"
-roadmap.versions:
-  other: "Versions"
-roadmap.released:
-  other: "Publiées"
 roadmap.already_released:
   other: "Déjà dévorées"
 roadmap.releases:
   other: "Toutes les versions publiées, à télécharger"
-roadmap.done_pct:
-  other: "{{ .pct }} % réalisés"
 roadmap.maintenance:
   other: "Une version de maintenance : corrections et petites améliorations, sans nouvelle fonctionnalité."
-roadmap.changes_so_far:
-  other: "Changements à ce jour :"
-roadmap.plugin:
-  other: "plugin"
-roadmap.documentation:
-  other: "documentation"
-roadmap.steps:
-  other: "{{ .done }} étapes sur {{ .total }} réalisées"
-roadmap.needs:
-  other: "Nécessite d'abord : {{ .what }}"
+roadmap.ready:
+  other: "De nombreuses nouvelles fonctionnalités"
+roadmap.discover:
+  other: "Découvrir Galette {{ .version }}"
+roadmap.left:
+  other: "Il reste à finir"
+roadmap.more:
+  other: "Et aussi…"
+roadmap.planned_work:
+  other: "Voir ce qui est prévu"
+roadmap.changes:
+  other: "Voir les changements"
+roadmap.english:
+  other: "En anglais"
+roadmap.other_ideas:
+  other: "D'autres idées"
+roadmap.vote:
+  other: "Voter pour une idée, ou proposer la vôtre"
 roadmap.status.done:
   other: "Prêt"
 roadmap.status.progress:

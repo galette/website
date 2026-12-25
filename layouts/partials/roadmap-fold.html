@@ -1,0 +1,5 @@
+{{- /* A folded list of the roadmap. Params: title, note (optional), content */ -}}
+<details class="roadmap-fold">
+  <summary><span><b>{{ .title }}</b>{{ with .note }}<small>{{ . }}</small>{{ end }}</span></summary>
+  {{ .content }}
+</details>

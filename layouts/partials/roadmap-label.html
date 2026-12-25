@@ -1,6 +1,7 @@
 {{- /*
   Version name or description from the roadmap project, translated when the
   language has a roadmap.version.<urlized text> string, as is otherwise.
+  Major versions go without their last number: 2.0 for 2.0.0.
 */ -}}
 {{- $key := printf "roadmap.version.%s" (urlize .) }}
-{{- with i18n $key }}{{ . }}{{ else }}{{ $ }}{{ end -}}
+{{- with i18n $key }}{{ . }}{{ else }}{{ replaceRE `^(\d+\.\d+)\.0$` "$1" $ }}{{ end -}}

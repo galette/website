@@ -1,0 +1,215 @@
+# Texts of the roadmap page: the cards of the GitHub project, told to users.
+#
+# A card is found by its title on the project; without texts here, it is shown
+# in English, as written on GitHub. "group" tells where it goes:
+#   main    on the page (default)
+#   more    folded: plugins, and work under the hood
+# Cards of the "Later" version are folded unless they are in the main group here.
+
+versions:
+  1.3.6:
+    fr: "Des corrections et de petites améliorations, dont des contrôles d'accès plus stricts. Rien à réapprendre."
+    en: "Fixes and small improvements, stricter access checks among them. Nothing to learn again."
+  2.1.0:
+    fr: "Surtout du travail sous le capot."
+    en: "Mostly work under the hood."
+
+cards:
+  "OAuth2 server":
+    group: main
+    fr:
+      title: "Un compte pour les réunir tous"
+      text: "Se connecter à Nextcloud, WordPress et d'autres avec son compte Galette."
+    en:
+      title: "One account to rule them all"
+      text: "Sign in to Nextcloud, WordPress and others with a Galette account."
+  "Simpler plugin installation":
+    group: main
+    fr:
+      title: "Des plugins plus simples à installer"
+      text: "Une seule confirmation pour leur base de données, et le détail seulement en cas de problème."
+    en:
+      title: "Plugins easier to install"
+      text: "A single confirmation for their database, and details only when something goes wrong."
+  "New update system, with a single database schema":
+    group: main
+    fr:
+      title: "Mises à jour repensées"
+      text: "Galette et ses plugins depuis une seule page. Une mise à jour interrompue peut reprendre."
+    en:
+      title: "Updates made anew"
+      text: "Galette and its plugins from a single page. An interrupted update can be started again."
+  "Maps beyond members":
+    group: main
+    fr:
+      title: "La carte s'ouvre aux plugins"
+      text: "Des événements ou des lieux de prêt à côté des membres, à afficher par type."
+    en:
+      title: "The map opens to plugins"
+      text: "Events or lending places next to members, to be shown by type."
+  "Stronger passwords":
+    group: main
+    fr:
+      title: "Mots de passe plus sûrs"
+      text: "Une longue phrase est acceptée, « Password1! » ne l'est plus."
+    en:
+      title: "Stronger passwords"
+      text: "A long passphrase is accepted, “Password1!” no longer is."
+  "Shared saved searches":
+    group: main
+    fr:
+      title: "Recherches partagées"
+      text: "Une recherche sauvegardée reste privée, ou s'ouvre aux autres gestionnaires."
+    en:
+      title: "Shared searches"
+      text: "A saved search stays private, or opens to the other managers."
+  "Make replacement variables easier to find and insert":
+    group: main
+    fr:
+      title: "Variables faciles à insérer"
+      text: "Les retrouver par une recherche, au lieu de les recopier."
+    en:
+      title: "Variables easy to insert"
+      text: "Search for them, instead of copying them."
+  "Auto: vehicle types":
+    group: more
+    fr:
+      title: "Auto : types de véhicules"
+      text: "Motos, mobylettes et autres, chacun avec ses champs."
+    en:
+      title: "Auto: vehicle types"
+      text: "Motorbikes, mopeds and others, each with its own fields."
+  "Auto: dynamic fields on vehicles":
+    group: more
+    fr:
+      title: "Auto : champs dynamiques"
+      text: "Numéro de châssis, contrôle technique, et tout ce dont un club a besoin."
+    en:
+      title: "Auto: dynamic fields"
+      text: "Frame number, technical inspection, and whatever a club needs."
+  "ObjectsLend 3.0":
+    group: more
+    fr:
+      title: "ObjectsLend 3.0"
+      text: "Catalogue, réservations, courriels et statistiques."
+    en:
+      title: "ObjectsLend 3.0"
+      text: "Catalogue, reservations, emails and statistics."
+  "Objects lend: new PDF engine":
+    group: more
+    fr:
+      title: "ObjectsLend : nouveau moteur PDF"
+    en:
+      title: "ObjectsLend: new PDF engine"
+  "Plugins: currency of the instance":
+    group: more
+    fr:
+      title: "Devise de l'association dans les plugins"
+    en:
+      title: "Currency of the association in plugins"
+  "Plugins: Content Security Policy":
+    group: more
+    fr:
+      title: "Content Security Policy dans les plugins"
+    en:
+      title: "Content Security Policy in plugins"
+  "Plugin release and news links declared by plugins":
+    group: more
+    fr:
+      title: "Liens de version déclarés par les plugins"
+    en:
+      title: "Release links declared by plugins"
+  "Remove global services (dependency injection)":
+    group: more
+    fr:
+      title: "Injection de dépendances : fin des services globaux"
+    en:
+      title: "Dependency injection: no more global services"
+  "Retire the post-contribution script in favour of webhooks":
+    group: more
+    fr:
+      title: "Fin du script après contribution"
+      text: "Les webhooks prennent sa suite."
+    en:
+      title: "End of the post contribution script"
+      text: "Webhooks take over."
+  "Plugin uninstall":
+    group: more
+    fr:
+      title: "Désinstaller un plugin"
+      text: "Avec ses tables, ses réglages et ses champs."
+    en:
+      title: "Uninstall a plugin"
+      text: "With its tables, settings and fields."
+  "Migrate core queries to Doctrine DBAL":
+    group: more
+    fr:
+      title: "Requêtes du cœur en Doctrine DBAL"
+    en:
+      title: "Core queries with Doctrine DBAL"
+  "Plugins: migrate to Doctrine DBAL":
+    group: more
+    fr:
+      title: "Plugins officiels en Doctrine DBAL"
+    en:
+      title: "Official plugins with Doctrine DBAL"
+  "PHPStan level 9":
+    group: more
+    fr:
+      title: "PHPStan au niveau 9"
+    en:
+      title: "PHPStan level 9"
+  "Typed readers for untyped arrays":
+    group: more
+    fr:
+      title: "Lectures typées des données reçues"
+    en:
+      title: "Typed reading of incoming data"
+  "Check memberships with a QR code":
+    group: main
+    fr:
+      title: "Vérifier une adhésion par QR code"
+      text: "À l'entrée d'un événement, un scan dit si la personne est à jour."
+    en:
+      title: "Check a membership with a QR code"
+      text: "At the entrance of an event, a scan tells whether someone is up to date."
+  "Automatic member numbering with a configurable format":
+    group: main
+    fr:
+      title: "Numéros d'adhérent automatiques"
+      text: "Avec un format au choix de l'association."
+    en:
+      title: "Automatic member numbers"
+      text: "In a format chosen by the association."
+  "Mark a contribution as paid by the parent for the whole family":
+    group: main
+    fr:
+      title: "Payer pour toute la famille"
+      text: "Le parent règle, et chaque fiche est à jour."
+    en:
+      title: "Pay for the whole family"
+      text: "The parent pays, and every member is up to date."
+  "Display member status on member cards":
+    group: main
+    fr:
+      title: "Statut sur la carte de membre"
+      text: "Imprimé en toutes lettres, plus seulement une couleur."
+    en:
+      title: "Status on the member card"
+      text: "Printed in full, no longer just a colour."
+  "ObjectsLend: book equipment for events":
+    group: main
+    fr:
+      title: "Réserver du matériel pour un événement"
+      text: "Tentes ou sono, sans double réservation."
+    en:
+      title: "Book equipment for an event"
+      text: "Tents or sound system, never booked twice."
+  "Create and update data from the REST API":
+    group: main
+    fr:
+      title: "Écrire avec l'API REST"
+      text: "Les autres applications pourront aussi créer et modifier."
+    en:
+      title: "Write with the REST API"
+      text: "Other applications will also be able to create and update."

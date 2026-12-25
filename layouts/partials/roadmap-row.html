@@ -1,0 +1,25 @@
+{{- /*
+  A card of the roadmap in a list. Params: item, texts (of the card in the
+  language of the page, if any), status (class of the status, not shown if empty)
+*/ -}}
+{{- $item := .item }}{{ $texts := .texts }}
+<li>
+  {{- with $texts }}
+  <b>{{ .title }}</b>
+  {{- else }}
+  <b lang="en">{{ $item.title }}</b>
+  {{- end }}
+  {{- with .status }}
+  <span class="roadmap-s {{ . }}">{{ i18n (printf "roadmap.status.%s" .) }}{{ with $item.progress }}{{ if gt . 0 }} · {{ lang.FormatPercent 0 . }}{{ end }}{{ end }}</span>
+  {{- end }}
+  {{- if $texts }}
+  {{- with $texts.text }}
+  <span class="x">{{ . }}</span>
+  {{- end }}
+  {{- else }}
+  {{- $summary := $item.summary | markdownify | plainify | strings.TrimSpace }}
+  {{- if and $summary (not (hasPrefix $summary "Idea:")) }}
+  <span class="x" lang="en">{{ $summary | truncate 160 }}</span>
+  {{- end }}
+  {{- end }}
+</li>

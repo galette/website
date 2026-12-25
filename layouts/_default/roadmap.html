@@ -1,105 +1,84 @@
 {{- /*
-  Roadmap page, rendered from data/roadmap.json (see bin/fetch_roadmap.py).
-  The page text before the roadmap comes from the content file.
-  Interface strings are translated; titles, summaries and changes come from the
-  project and CHANGES, which are written in English: they are marked lang="en".
+  Roadmap page, rendered from data/roadmap.json (see bin/fetch_roadmap.py):
+  versions follow one another along a line, with what is left to do in each.
+  Titles, summaries and changes come from the project and CHANGES, which are
+  written in English. data/roadmap_texts.yaml tells the cards to users, in the
+  language of the page; those it does not have are marked lang="en".
 */ -}}
 {{ define "main" }}
   {{- $data := hugo.Data.roadmap }}
+  {{- $texts := hugo.Data.roadmap_texts }}
+  {{- $lang := .Lang }}
   {{- /* Published with the site: bin/fetch_roadmap.py falls back on it when the project cannot be read */ -}}
   {{- if eq .Lang hugo.Sites.Default.Language.Lang }}{{ with $data }}{{ (resources.FromString "roadmap/roadmap.json" (jsonify (dict "indent" "  ") .)).Publish }}{{ end }}{{ end }}
   {{- $status := dict
-      "Done" "done"
       "In progress" "progress"
       "Planned" "planned"
       "On hold" "hold"
-      "Idea" "idea"
+      "Done" "done"
   }}
-  {{- $order := slice "done" "progress" "planned" "hold" "idea" }}
-  {{- /* Plugins named at the beginning of the title have their logo */ -}}
-  {{- $logos := dict "Activities" "activities" "Auto" "auto" "Events" "events" "Maps" "maps" "Objects lend" "objectslend" "OAuth2" "oauth2" }}
-  {{- /* Icon of a version: plaster for maintenance (1.4.1), oven for major versions (1.4.0), hourglass when there is no number yet */ -}}
-  {{- $icon := newScratch }}
-  {{- with $data }}{{ range .upcoming }}
-  {{- $icon.SetInMap "icons" .name (cond (findRE `^\d+\.\d+\.0$` .name | len | lt 0) "oven" (cond (findRE `^\d` .name | len | lt 0) "fix" "later")) }}
-  {{- end }}{{ end }}
-  {{- $icons := $icon.Get "icons" }}
   <article class="roadmap">
     <div class="content">
       {{ .Content }}
       {{- with $data }}
       <p class="roadmap-updated">{{ i18n "roadmap.updated" (dict "date" (printf `<time datetime="%s">%s</time>` .updated (time.Format "2 January 2006" .updated))) | safeHTML }}</p>
 
-      {{- $upcoming := .upcoming }}
-      <nav class="roadmap-track" aria-label="{{ i18n "roadmap.versions" }}" style="--stops: {{ add (len $upcoming) 1 }}">
-        <a class="roadmap-stop" href="#released">
-          {{ partial "roadmap-biscuit.html" (dict "id" "t-released" "progress" 100 "text" "✓") }}
-          <span class="roadmap-vname">{{ i18n "roadmap.released" }}</span>
-        </a>
-        {{- range $index, $version := $upcoming }}
-        {{- /* A version presented on its own page (2.0.0: galette-2-0) leads there, the others to their panel */ -}}
+      <div class="roadmap-line">
+        {{- range $index, $version := .upcoming }}
+        {{- $scheduled := findRE `^\d` .name }}
+        {{- /* A version presented on its own page (2.0.0: galette-2-0): what is ready is there */ -}}
         {{- $page := site.GetPage (printf "/galette-%s" (replace (strings.TrimSuffix ".0" .name) "." "-")) }}
-        <a class="roadmap-stop" href="{{ with $page }}{{ .RelPermalink }}{{ else }}#v-{{ .name | urlize }}{{ end }}">
-          {{- if eq .progress nil }}
-          <img class="roadmap-biscuit" src="{{ printf "assets/images/icons/%s.svg" (index $icons .name) | relURL }}" alt="" width="64" height="64">
-          {{- else }}
-          {{ partial "roadmap-biscuit.html" (dict "id" (printf "t-%d" $index) "progress" .progress "text" (printf "%v%%" .progress)) }}
-          {{- end }}
-          <span class="roadmap-vname">{{ partial "roadmap-label" .name }}</span>
-          <span class="roadmap-vlabel">{{ partial "roadmap-label" .description }}</span>
-        </a>
+        {{- $main := slice }}{{ $more := slice }}
+        {{- range .items }}
+        {{- if not (and $page (eq .status "Done")) }}
+        {{- $card := index $texts.cards .title }}
+        {{- $group := cond (and $scheduled (ne .area "Plugins")) "main" "more" }}
+        {{- with $card }}{{ $group = .group | default "main" }}{{ end }}
+        {{- $row := partial "roadmap-row.html" (dict "item" . "texts" (index ($card | default dict) $lang) "status" (cond (gt (len $scheduled) 0) (index $status .status | default "idea") "")) }}
+        {{- if eq $group "main" }}{{ $main = $main | append $row }}{{ else }}{{ $more = $more | append $row }}{{ end }}
         {{- end }}
-      </nav>
-
-      {{- range $version := $upcoming }}
-      <section class="roadmap-release" id="v-{{ .name | urlize }}" aria-labelledby="v-{{ .name | urlize }}-title">
-        <div class="roadmap-head">
-          <img src="{{ printf "assets/images/icons/%s.svg" (index $icons .name) | relURL }}" alt="" width="64" height="64">
-          <h2 id="v-{{ .name | urlize }}-title">{{ partial "roadmap-label" .name }}</h2>
-          <p>{{ partial "roadmap-label" .description }}</p>
+        {{- end }}
+        <section class="roadmap-step" id="v-{{ .name | urlize }}" aria-labelledby="v-{{ .name | urlize }}-title">
+          {{- /* Biscuit baked up to the progress, plaster for maintenance, hourglass when there is no number yet */ -}}
           {{- if ne .progress nil }}
-          <div class="roadmap-pct"><span aria-hidden="true"><i style="width: {{ .progress }}%"></i></span>{{ i18n "roadmap.done_pct" (dict "pct" .progress) }}</div>
-          {{- end }}
-        </div>
-        <div class="roadmap-body">
-          {{- if .maintenance }}
-          <p class="roadmap-note">{{ i18n "roadmap.maintenance" }}{{ with .changes }} {{ i18n "roadmap.changes_so_far" }}{{ end }}</p>
-          {{- with .changes }}
-          <ul class="roadmap-changes" lang="en">
-            {{- range . }}
-            <li>{{ . }}</li>
-            {{- end }}
-          </ul>
-          {{- end }}
+          {{ partial "roadmap-biscuit.html" (dict "id" (printf "t-%d" $index) "progress" .progress "text" (printf "%v%%" .progress)) }}
           {{- else }}
-          {{- range $st := $order }}
-          {{- $items := slice }}
-          {{- range $version.items }}{{ if eq $st (index $status .status | default "idea") }}{{ $items = $items | append . }}{{ end }}{{ end }}
-          {{- with $items }}
-          <h3 class="roadmap-s {{ $st }}">{{ i18n (printf "roadmap.status.%s" $st) }} <span>{{ len . }}</span></h3>
-          <ul class="roadmap-features">
-            {{- range . }}
-            <li>
-              {{- $logo := "" }}{{ if eq .area "Plugins" }}{{ $logo = index $logos (index (split .title ":") 0) }}{{ end }}
-              <h4>{{ with $logo }}<img src="{{ printf "assets/images/plugins/%s.svg" . | relURL }}" alt="" width="34" height="34">{{ end }}<span><span lang="en">{{ .title }}</span>{{ if eq .area "Plugins" }} <small>{{ i18n "roadmap.plugin" }}</small>{{ else if eq .area "Docs & website" }} <small>{{ i18n "roadmap.documentation" }}</small>{{ end }}</span></h4>
-              {{- with .summary }}
-              <p lang="en">{{ . | markdownify }}</p>
-              {{- end }}
-              {{- with .depends }}
-              <p class="roadmap-dep">{{ i18n "roadmap.needs" (dict "what" (printf `<span lang="en">%s</span>` (. | htmlEscape))) | safeHTML }}</p>
-              {{- end }}
-              {{- if and (ne .progress nil) (ne .status "Done") }}{{ if gt .progress 0 }}
-              <span class="roadmap-bar" role="img" aria-label="{{ i18n "roadmap.steps" (dict "done" .steps_done "total" .steps) }}"><i style="width: {{ .progress }}%"></i></span>
-              {{- end }}{{ end }}
-            </li>
+          <img class="roadmap-biscuit" src="{{ printf "assets/images/icons/%s.svg" (cond (gt (len $scheduled) 0) "fix" "later") | relURL }}" alt="" width="64" height="64">
+          {{- end }}
+          <div>
+            <h2 id="v-{{ .name | urlize }}-title">{{ partial "roadmap-label" .name }} <small>{{ partial "roadmap-label" .description }}</small></h2>
+            {{- $note := index (index $texts.versions .name | default dict) $lang }}
+            {{- if and .maintenance (not $note) }}{{ $note = i18n "roadmap.maintenance" }}{{ end }}
+            {{- with $note }}
+            <p>{{ . }}</p>
             {{- end }}
-          </ul>
-          {{- end }}
-          {{- end }}
-          {{- end }}
-        </div>
-      </section>
-      {{- end }}
+            {{- with $page }}
+            <a class="roadmap-ready" href="{{ .RelPermalink }}">
+              <span class="n">2.<img src="{{ "assets/images/biscuit.svg" | relURL }}" alt="0" width="440" height="432"></span>
+              <span class="t"><b>{{ i18n "roadmap.ready" }}</b> <span>{{ i18n "roadmap.discover" (dict "version" (strings.TrimSuffix ".0" $version.name)) }}</span></span>
+            </a>
+            {{- end }}
+            {{- with .changes }}
+            {{- $list := slice }}{{ range . }}{{ $list = $list | append (printf "<li>%s</li>" (htmlEscape .)) }}{{ end }}
+            {{ partial "roadmap-fold.html" (dict "title" (i18n "roadmap.changes") "note" (cond (eq $lang "en") "" (i18n "roadmap.english")) "content" (printf `<ul class="roadmap-changes" lang="en">%s</ul>` (delimit $list "") | safeHTML)) }}
+            {{- end }}
+            {{- with $main }}
+            {{- if $scheduled }}
+            <h3>{{ i18n "roadmap.left" }}</h3>
+            {{- end }}
+            <ul class="roadmap-rows">{{ delimit . "" | safeHTML }}</ul>
+            {{- end }}
+            {{- with $more }}
+            {{- $title := cond (gt (len $scheduled) 0) (cond (gt (len $main) 0) "roadmap.more" "roadmap.planned_work") "roadmap.other_ideas" }}
+            {{ partial "roadmap-fold.html" (dict "title" (i18n $title) "note" (cond (or $scheduled (eq $lang "en")) "" (i18n "roadmap.english")) "content" (printf `<ul class="roadmap-rows">%s</ul>` (delimit . "") | safeHTML)) }}
+            {{- end }}
+            {{- if not $scheduled }}
+            <p class="roadmap-vote"><a href="https://ideas.galette.eu/">{{ i18n "roadmap.vote" }}</a></p>
+            {{- end }}
+          </div>
+        </section>
+        {{- end }}
+      </div>
 
       {{- /* Released versions are not listed: the releases page has them */ -}}
       <a class="roadmap-out" id="released" href="{{ relref $ "releases" }}">
