@@ -32,3 +32,11 @@ RedirectMatch 301 "^/site/fr/pages/À-propos/?$" https://galette.eu/site/fr/a-pr
 RedirectMatch 301 ^/dc/ https://galette.eu/site/
 RedirectMatch 301 ^/documentation/ https://doc.galette.eu/
 RedirectMatch 301 ^/fr/ https://galette.eu/site/fr/
+
+# Keep the archives of the former mailing lists online, but out of search
+# engines. Do not block them in robots.txt: crawlers have to see this header.
+<IfModule mod_headers.c>
+    <If "%{REQUEST_URI} =~ m#^/download/listes-galette/#">
+        Header set X-Robots-Tag "noindex"
+    </If>
+</IfModule>
