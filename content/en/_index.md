@@ -1,6 +1,6 @@
 ---
 title: "Home"
-description: "Free and open source membership and contributions management software for associations: Galette runs in your web browser and your data stays with you. Simple. Open-source. Free."
+description: "Free and open source membership and contributions management software for nonprofits, clubs and associations: Galette runs in your web browser and your data stays with you. Simple. Open-source. Free."
 ---
 {{< band id="features" title="What Galette does" list="feat" >}}
 {{< feature art="members" title="Members" page="members" link="Manage members" >}}

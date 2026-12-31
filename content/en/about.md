@@ -1,6 +1,6 @@
 ---
 title: "About"
-description: "Galette is free and open source membership management software for associations, developed since 2003: the project, its scope, its releases, who uses it and the tools behind it."
+description: "Galette is free and open source membership management software for nonprofits, clubs and associations, developed since 2003: the project, its scope, its releases, who uses it and the tools behind it."
 ---
 <p class="lead">Galette is a web application to manage the members of associations, written in PHP, relying on a <a href="https://mariadb.org">MariaDB</a> or <a href="https://postgresql.org">PostgreSQL</a> database.</p>
 

@@ -7,7 +7,7 @@ global.About:
 global.slogan:
   other: "Free your association management!"
 home.hero.text:
-  other: "Free and open source software to manage your association's members and membership fees, right from your browser. No limit on members, and your data stays with you."
+  other: "Free and open source membership management software for nonprofits, clubs and associations: manage your members and membership fees right from your browser. No limit on members, and your data stays with you."
 home.hero.demo:
   other: "Try the demo"
 home.hero.download:
@@ -19,7 +19,7 @@ home.community.text:
 home.community.contribute:
   other: "Contribute"
 global.home_title_seo:
-  other: "Free membership management software for associations"
+  other: "Free membership management software for nonprofits and clubs"
 global.next:
   other: "Next"
 global.previous:

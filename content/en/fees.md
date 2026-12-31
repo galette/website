@@ -2,7 +2,7 @@
 title: "Membership fees management"
 seo_title: "Free and open source membership fees management software"
 slug: "membership-fees-management"
-description: "Manage your association membership fees with Galette, free and open source software: computed due dates, automatic reminders, donations, scheduled payments, receipts and invoices as PDF."
+description: "Manage the membership fees and dues of your club, nonprofit or association with Galette, free and open source software: computed due dates, automatic reminders, donations, scheduled payments, receipts and invoices as PDF."
 layout: "landing"
 art: "fees"
 intro: "Who is up to date with their membership fee? Who should be reminded? How much did donations bring this year? Galette answers with no spreadsheet and no mental arithmetic: each recorded contribution updates the member's **due date**, and everything else follows."
