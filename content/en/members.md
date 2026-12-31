@@ -2,10 +2,10 @@
 title: "Membership management"
 seo_title: "Free and open source membership management software"
 slug: "membership-management"
-description: "Free and open source membership management software for associations: customizable member cards, searches, groups, mailings, cards and labels, member area and online registration."
+description: "Free and open source membership management software for nonprofits, clubs and associations: customizable member cards, searches, groups, mailings, cards and labels, member area and online registration."
 layout: "landing"
 art: "members"
-intro: "Keeping the members list up to date is at the heart of any association… and too often a spreadsheet going in every direction. Galette is a **free and open source membership management software**, with no limit on the number of members, that you install on your own hosting."
+intro: "Keeping the members list up to date is at the heart of any club, nonprofit or association… and too often a spreadsheet going in every direction. Galette is a **free and open source membership management software**, with no limit on the number of members, that you install on your own hosting."
 ---
 {{< band id="cards" title="Member cards that fit your needs" list="facts pairs" text="Each member has a complete card: identity, contact information, status in the association, optional picture." >}}
 {{< fact title="Your own fields" >}}

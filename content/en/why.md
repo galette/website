@@ -1,10 +1,10 @@
 ---
 title: "Why Galette?"
-seo_title: "Why Galette, free and open source association management software"
+seo_title: "Why Galette, free and open source membership software for nonprofits and clubs"
 slug: "why-galette"
 layout: "landing"
-description: "Why choose Galette to manage your association: free and open source software, free of charge, with no limit on members, and your data stays with you."
-intro: "Many solutions to manage an association are online platforms: monthly subscription, prices growing with the number of members, fees on payments, data stored by the vendor. Galette makes another choice: it is a **free and open source association management software**, that you install wherever you want."
+description: "Why choose Galette to manage your club, nonprofit or association: free and open source software, free of charge, with no limit on members, and your data stays with you."
+intro: "Many solutions to manage a club, a nonprofit or an association are online platforms: monthly subscription, prices growing with the number of members, fees on payments, data stored by the vendor. Galette makes another choice: it is a **free and open source association management software**, that you install wherever you want."
 ---
 {{< band id="free" title="Open source, free of charge, and here to stay" list="facts three" >}}
 {{< fact title="Free and open source" >}}
