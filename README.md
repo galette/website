@@ -28,3 +28,5 @@ The dates in the committed `data/releases.json` are kept: those of the releases 
 The plugin releases page (`content/en/plugin-releases.md`, `layouts/_default/plugin-releases.html`) is rendered from `data/plugin_releases.json`, which `bin/fetch_plugin_releases.py` builds before each deployment from the releases of the plugins listed in `data/plugins.json`. A release is shown under the version of Galette its `_define.php` asks for (`compver`).
 
 To add a plugin: its entry in `data/plugins.json`, its icon in `static/assets/images/plugins/`, and its description in the `i18n` files (`plugin_releases.about_…`). A plugin that is no longer developed is marked as `former`.
+
+Drawings are copied from [galette/icons](https://github.com/galette/icons), and never changed here: they are listed in `.galette-icons.json`, and copied with its `bin/galette-icons sync`.

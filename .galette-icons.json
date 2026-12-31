@@ -1,0 +1,33 @@
+{
+    "version": "1.2.0",
+    "icons": {
+        "static/assets/images/icons/bug.svg": "icons/bug",
+        "static/assets/images/icons/chat.svg": "icons/chat",
+        "static/assets/images/icons/clock.svg": "icons/clock",
+        "static/assets/images/icons/code.svg": "icons/code",
+        "static/assets/images/icons/fix.svg": "icons/fix",
+        "static/assets/images/icons/heart.svg": "icons/heart",
+        "static/assets/images/icons/help.svg": "icons/help",
+        "static/assets/images/icons/idea.svg": "icons/idea",
+        "static/assets/images/icons/later.svg": "icons/later",
+        "static/assets/images/icons/mail.svg": "icons/mail",
+        "static/assets/images/icons/oven.svg": "icons/oven",
+        "static/assets/images/icons/question.svg": "icons/question",
+        "static/assets/images/icons/rss.svg": "icons/rss",
+        "static/assets/images/icons/scale.svg": "icons/license",
+        "static/assets/images/icons/share.svg": "icons/share",
+        "static/assets/images/icons/translate.svg": "icons/translate",
+        "static/assets/images/icons/users.svg": "icons/users",
+        "static/assets/images/icons/write.svg": "icons/write",
+        "static/assets/images/plugins/activities.svg": "plugins/activities",
+        "static/assets/images/plugins/auto.svg": "plugins/auto",
+        "static/assets/images/plugins/events.svg": "plugins/events",
+        "static/assets/images/plugins/helloasso.svg": "plugins/helloasso",
+        "static/assets/images/plugins/legalnotices.svg": "plugins/legalnotices",
+        "static/assets/images/plugins/maps.svg": "plugins/maps",
+        "static/assets/images/plugins/oauth2.svg": "plugins/oauth2",
+        "static/assets/images/plugins/objectslend.svg": "plugins/objectslend",
+        "static/assets/images/plugins/paypal.svg": "plugins/paypal",
+        "static/assets/images/plugins/stripe.svg": "plugins/stripe"
+    }
+}
