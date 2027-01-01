@@ -26,10 +26,10 @@ compare:
 A new theme, light or dark, a shorter menu and faster pages.
 {{< /audience >}}
 {{< audience art="members" to="members" title="Members" link="See the members side" >}}
-A better protected account, which also opens other sites, and a mobile application.
+A better protected account, which also opens other sites, a page for the family and a mobile application.
 {{< /audience >}}
 {{< audience art="management" to="management" title="Management" link="See the management side" >}}
-Roles designed by the association, and fees that are easier to follow.
+Roles designed by the association, families with several parents, and fees that are easier to follow.
 {{< /audience >}}
 {{< audience art="administration" to="administration" title="Administration" link="See the administration side" >}}
 An assistant to get started, encrypted secrets and an emergency tab.
@@ -60,7 +60,8 @@ For geeks: the engine has been largely rebuilt too.
 {{< change title="Light or dark, like the device" >}}Galette follows the setting of the computer or the phone, until each person chooses.{{< /change >}}
 {{< change title="Actions with a name" >}}In lists, the actions of each row are gathered in a menu, with a label.{{< /change >}}
 {{< change title="Faster" >}}Pages are displayed faster, lists above all.{{< /change >}}
-{{< change title="More accessible" >}}Screen readers and keyboard are better supported.{{< /change >}}
+{{< change title="More accessible" >}}Screen readers and keyboard are better supported. Text size, animations and contrasts follow the settings of the device.{{< /change >}}
+{{< change title="Empty pages that help" >}}A list with nothing in it yet tells what to do next, and error pages lead back home, with the drawings of Galette.{{< /change >}}
 {{< /others >}}
 </div></section>
 
@@ -71,6 +72,7 @@ For geeks: the engine has been largely rebuilt too.
 {{< change title="One account for the sites of the association" >}}Log in to Nextcloud, WordPress and others with a Galette account. Experimental, to be turned on by the administrator.{{< /change >}}
 {{< change title="Two-factor authentication for all" >}}Each member can turn it on from their account. By default, nobody has to.{{< /change >}}
 {{< change title="Members map" >}}Everyone places their position, with the precision chosen by the association. No plugin needed anymore.{{< /change >}}
+{{< change title="My family" >}}One page gathers the records of their children, with the state of their fees. From there, a parent can invite another member to become a parent too.{{< /change >}}
 </ul></div>
 <div><div class="phones"><div class="phone"><img src="{{< asset "2.0/mobile-dark.webp" >}}" alt="A member's profile in the application, dark" width="640" height="1250" loading="lazy"></div><div class="phone"><img src="{{< asset "2.0/mobile-light.webp" >}}" alt="The same profile, light" width="640" height="1250" loading="lazy"></div></div>
 <p class="app">Mobile application {{< status run >}}<br>Each member finds their card and their information. Screenshots of the version in development.</p></div>
@@ -80,6 +82,7 @@ For geeks: the engine has been largely rebuilt too.
 {{< change title="Verified address" >}}A code confirms the email address, on online sign-up and when a member changes it.{{< /change >}}
 {{< change title="Mailings to read again" >}}Those the association makes public are listed on a page, attachments included.{{< /change >}}
 {{< change title="Access under control" >}}Each member sees the sites linked to their account, and can disconnect them.{{< /change >}}
+{{< change title="Safer passwords" >}}Weak or common passwords are refused, and members see how long it would take to guess theirs.{{< /change >}}
 {{< /others >}}
 </div></section>
 
@@ -99,6 +102,8 @@ For geeks: the engine has been largely rebuilt too.
 {{< change title="Fees and donations apart" >}}Each contribution type is one or the other, and the list can be filtered on either.{{< /change >}}
 {{< change title="Public mailings" >}}One by one, when written or later, former ones included. Neither the sender nor the recipients are shown.{{< /change >}}
 {{< change title="Groups list reworked" >}}Members count and managers at a glance, a search, groups that fold, and several people added at once.{{< /change >}}
+{{< change title="Several parents per member" >}}Attached from the child's record, or from a parent's. Without an email or postal address, the child is reached through all their parents.{{< /change >}}
+{{< change title="Rights for each parent" >}}Change the child's record, or only see it: managers choose, parent by parent.{{< /change >}}
 </ul>
 {{< others >}}
 {{< change title="Currency of the association" >}}Amounts are shown with it, in the format of each person's language.{{< /change >}}
@@ -124,10 +129,10 @@ For geeks: the engine has been largely rebuilt too.
 <ul class="feats key">
 {{< change title="Encrypted secrets" >}}The SMTP password and the other secrets are encrypted, or provided by the server's environment.{{< /change >}}
 {{< change title="Emergency tab" >}}Log everyone out, or revoke all access to the API, when an account is compromised.{{< /change >}}
-{{< change title="Plugins that are simpler to upgrade" >}}A single confirmation is enough for their database, and all of them can be upgraded at once.{{< /change >}}
+{{< change title="An upgrade in one click" >}}A single page upgrades Galette, then its plugins, and gives the result of each. From the console too, with <code>bin/console update</code>.{{< /change >}}
 </ul>
 {{< others >}}
-{{< change title="Installer reworked" >}}Readable on phones too. When something fails, it tells what and why.{{< /change >}}
+{{< change title="Installer reworked" >}}Readable on phones too, with two fewer steps. When something fails, it tells what and why.{{< /change >}}
 {{< change title="Caches" >}}Inspect and clear them from the advanced configuration, or from the console.{{< /change >}}
 {{< change title="Filtered files" >}}Documents and attachments limited to a list of extensions, which can be changed.{{< /change >}}
 {{< change title="Second factor on hold" >}}A command suspends it for a few hours, when the server clock has drifted for example.{{< /change >}}
@@ -169,6 +174,7 @@ For geeks: the engine has been largely rebuilt too.
 </ul>
 {{< others >}}
 {{< change title="Fewer SQL queries" >}}One connection per HTTP request, and no more query for each row of the lists.{{< /change >}}
+{{< change title="A database described once" >}}Tables and their changes are written in PHP, no longer twice, for MySQL and for PostgreSQL.{{< /change >}}
 {{< change title="Many more tests" >}}PHPUnit, Playwright, and the OpenID Connect conformance suite in continuous integration.{{< /change >}}
 {{< change title="Static analysis" >}}PHPStan moves to level 8, and ESLint watches over JavaScript.{{< /change >}}
 {{< change title="A single cron job" >}}Reminders, mailings, webhooks and tasks of the plugins.{{< /change >}}
@@ -194,15 +200,16 @@ For geeks: the engine has been largely rebuilt too.
 <p>Not decided yet. Votes on <a href="https://ideas.galette.eu">ideas.galette.eu</a> count: suggest your ideas and vote for others'.</p></div>
 <ul class="feats">
 {{< change title="Check a membership with a QR code" >}}At the entrance of an event, a scan tells whether the person is up to date.{{< /change >}}
-{{< change title="Several parents per member" >}}Families where each parent has their own rights on the child's record.{{< /change >}}
 {{< change title="Shared searches" >}}A saved search visible to the other managers.{{< /change >}}
+{{< change title="Automatic member numbers" >}}In a format chosen by the association.{{< /change >}}
+{{< change title="Book equipment for an event" >}}Tents or sound system, never booked twice.{{< /change >}}
 </ul>
 <p class="go"><a class="btn" href="https://ideas.galette.eu">Give your opinion</a><a class="btn alt" href="{{< relref "roadmap" >}}">Roadmap</a></p>
 </div></section>
 
 {{< band id="upgrade" title="Moving to 2.0" color="yellow" list="facts" text="A major version, which upgrades like the others. Nothing has to be entered again." >}}
 {{< fact title="From your version" >}}
-The upgrade starts from 1.3, as from much older versions, down to 0.63.
+The upgrade starts from 1.3, as from much older versions, down to 0.70. Before 0.70, upgrade to 1.3 first.
 {{< /fact >}}
 {{< fact title="Everyone keeps their rights" >}}
 What members and group managers could do becomes roles, already given. To be adjusted afterwards if needed.

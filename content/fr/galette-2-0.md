@@ -26,10 +26,10 @@ compare:
 Un nouveau thème, clair ou sombre, un menu plus court et des pages plus rapides.
 {{< /audience >}}
 {{< audience art="members" to="adherents" title="Adhérents" link="Voir côté adhérents" >}}
-Un compte mieux protégé, qui ouvre aussi les autres sites, et une application mobile.
+Un compte mieux protégé, qui ouvre aussi les autres sites, une page pour la famille et une application mobile.
 {{< /audience >}}
 {{< audience art="management" to="gestion" title="Gestion" link="Voir côté gestion" >}}
-Des rôles composés par l'association, des cotisations plus simples à suivre.
+Des rôles composés par l'association, des familles à plusieurs parents et des cotisations plus simples à suivre.
 {{< /audience >}}
 {{< audience art="administration" to="administration" title="Administration" link="Voir côté administration" >}}
 Un assistant pour démarrer, des secrets chiffrés et un onglet d'urgence.
@@ -60,7 +60,8 @@ Pour les geeks : le moteur aussi a été largement refait.
 {{< change title="Clair ou sombre, comme l'appareil" >}}Galette suit le réglage de l'ordinateur ou du téléphone, jusqu'à ce que chacun choisisse.{{< /change >}}
 {{< change title="Des actions qui portent leur nom" >}}Dans les listes, les actions de chaque ligne sont réunies dans un menu, avec un libellé.{{< /change >}}
 {{< change title="Plus rapide" >}}Les pages s'affichent plus vite, surtout les listes.{{< /change >}}
-{{< change title="Plus accessible" >}}Les lecteurs d'écran et le clavier sont mieux pris en charge.{{< /change >}}
+{{< change title="Plus accessible" >}}Les lecteurs d'écran et le clavier sont mieux pris en charge. La taille du texte, les animations et les contrastes suivent les réglages de l'appareil.{{< /change >}}
+{{< change title="Des pages vides qui aident" >}}Une liste encore vide dit quoi faire ensuite, et les pages d'erreur ramènent à l'accueil, avec les dessins de Galette.{{< /change >}}
 {{< /others >}}
 </div></section>
 
@@ -71,6 +72,7 @@ Pour les geeks : le moteur aussi a été largement refait.
 {{< change title="Un seul compte pour les sites de l'association" >}}Se connecter à Nextcloud, WordPress et d'autres avec son compte Galette. Expérimental, à activer par l'administrateur.{{< /change >}}
 {{< change title="Double authentification pour tous" >}}Chaque membre peut l'activer depuis son compte. Par défaut, personne n'y est obligé.{{< /change >}}
 {{< change title="Carte des membres" >}}Chacun place sa position, avec la précision choisie par l'association. Plus besoin de plugin.{{< /change >}}
+{{< change title="Ma famille" >}}Une page réunit les fiches de ses enfants, avec l'état de leurs cotisations. Un parent peut y inviter un autre membre à devenir parent à son tour.{{< /change >}}
 </ul></div>
 <div><div class="phones"><div class="phone"><img src="{{< asset "2.0/mobile-dark.webp" >}}" alt="Profil d'un adhérent dans l'application, en sombre" width="640" height="1250" loading="lazy"></div><div class="phone"><img src="{{< asset "2.0/mobile-light.webp" >}}" alt="Le même profil, en clair" width="640" height="1250" loading="lazy"></div></div>
 <p class="app">Application mobile {{< status run >}}<br>Chaque adhérent retrouve sa carte et ses informations. Captures de la version en développement.</p></div>
@@ -80,6 +82,7 @@ Pour les geeks : le moteur aussi a été largement refait.
 {{< change title="Adresse vérifiée" >}}Un code confirme l'adresse électronique, à l'inscription en ligne et quand un membre la change.{{< /change >}}
 {{< change title="Mailings à relire" >}}Ceux que l'association rend publics se retrouvent sur une page, pièces jointes comprises.{{< /change >}}
 {{< change title="Accès sous contrôle" >}}Chaque membre voit les sites reliés à son compte, et peut les déconnecter.{{< /change >}}
+{{< change title="Mots de passe plus sûrs" >}}Les mots de passe faibles ou courants sont refusés, et chacun voit en combien de temps le sien serait deviné.{{< /change >}}
 {{< /others >}}
 </div></section>
 
@@ -99,6 +102,8 @@ Pour les geeks : le moteur aussi a été largement refait.
 {{< change title="Cotisations et dons séparés" >}}Chaque type de contribution est l'un ou l'autre, et la liste se filtre sur les uns ou les autres.{{< /change >}}
 {{< change title="Mailings publics" >}}Un par un, à l'écriture ou plus tard, anciens compris. Ni l'expéditeur ni les destinataires ne sont montrés.{{< /change >}}
 {{< change title="Liste des groupes refaite" >}}Nombre de membres et responsables visibles, recherche, groupes repliables, et plusieurs personnes ajoutées en une fois.{{< /change >}}
+{{< change title="Plusieurs parents par membre" >}}Rattachés depuis la fiche de l'enfant ou celle d'un parent. Sans courriel ni adresse, l'enfant est joint par tous ses parents.{{< /change >}}
+{{< change title="Des droits pour chaque parent" >}}Modifier la fiche de l'enfant, ou seulement la voir : les gestionnaires choisissent, parent par parent.{{< /change >}}
 </ul>
 {{< others >}}
 {{< change title="Devise de l'association" >}}Les montants s'affichent avec elle, dans le format de la langue de chacun.{{< /change >}}
@@ -124,10 +129,10 @@ Pour les geeks : le moteur aussi a été largement refait.
 <ul class="feats key">
 {{< change title="Secrets chiffrés" >}}Le mot de passe SMTP et les autres secrets sont chiffrés, ou fournis par l'environnement du serveur.{{< /change >}}
 {{< change title="Onglet d'urgence" >}}Déconnecter tout le monde, ou révoquer tous les accès à l'API, quand un compte est compromis.{{< /change >}}
-{{< change title="Plugins plus simples à mettre à jour" >}}Une seule confirmation suffit pour leur base de données, et toutes peuvent être mises à jour en une fois.{{< /change >}}
+{{< change title="Une mise à jour en un clic" >}}Une seule page met à jour Galette, puis ses plugins, et donne le résultat de chacun. Aussi en console, avec <code>bin/console update</code>.{{< /change >}}
 </ul>
 {{< others >}}
-{{< change title="Installateur revu" >}}Lisible aussi sur téléphone. En cas d'échec, il dit ce qui n'a pas marché et pourquoi.{{< /change >}}
+{{< change title="Installateur revu" >}}Lisible aussi sur téléphone, avec deux étapes de moins. En cas d'échec, il dit ce qui n'a pas marché et pourquoi.{{< /change >}}
 {{< change title="Caches" >}}Les consulter et les vider depuis la configuration avancée, ou en console.{{< /change >}}
 {{< change title="Fichiers filtrés" >}}Documents et pièces jointes limités à une liste d'extensions, réglable.{{< /change >}}
 {{< change title="Second facteur suspendu" >}}Une commande le met en pause quelques heures, si l'horloge du serveur a dérivé par exemple.{{< /change >}}
@@ -169,6 +174,7 @@ Pour les geeks : le moteur aussi a été largement refait.
 </ul>
 {{< others >}}
 {{< change title="Moins de requêtes SQL" >}}Une connexion par requête HTTP, et plus de requête pour chaque ligne des listes.{{< /change >}}
+{{< change title="Une base décrite une seule fois" >}}Les tables et leurs changements s'écrivent en PHP, et non plus en double, pour MySQL et pour PostgreSQL.{{< /change >}}
 {{< change title="Bien plus de tests" >}}PHPUnit, Playwright, et la suite de conformité OpenID Connect en intégration continue.{{< /change >}}
 {{< change title="Analyse statique" >}}PHPStan passe au niveau 8, et ESLint surveille le JavaScript.{{< /change >}}
 {{< change title="Une seule tâche cron" >}}Rappels, mailings, webhooks et tâches des plugins.{{< /change >}}
@@ -194,15 +200,16 @@ Pour les geeks : le moteur aussi a été largement refait.
 <p>Pas encore décidées. Les votes sur <a href="https://ideas.galette.eu">ideas.galette.eu</a> comptent : proposez vos idées et votez pour celles des autres.</p></div>
 <ul class="feats">
 {{< change title="Vérifier une adhésion par QR code" >}}À l'entrée d'un événement, un scan dit si la personne est à jour.{{< /change >}}
-{{< change title="Plusieurs parents par membre" >}}Des familles où chaque parent a ses droits sur la fiche de l'enfant.{{< /change >}}
 {{< change title="Recherches partagées" >}}Une recherche sauvegardée visible des autres gestionnaires.{{< /change >}}
+{{< change title="Numéros d'adhérent automatiques" >}}Avec un format au choix de l'association.{{< /change >}}
+{{< change title="Réserver du matériel pour un événement" >}}Tentes ou sono, sans double réservation.{{< /change >}}
 </ul>
 <p class="go"><a class="btn" href="https://ideas.galette.eu">Donner son avis</a><a class="btn alt" href="{{< relref "roadmap" >}}">Feuille de route</a></p>
 </div></section>
 
 {{< band id="mettre-a-jour" title="Passer en 2.0" color="yellow" list="facts" text="Une version majeure, qui se met à jour comme les autres. Rien n'est à ressaisir." >}}
 {{< fact title="Depuis votre version" >}}
-La mise à jour part de la 1.3, comme de versions bien plus anciennes, jusqu'à la 0.63.
+La mise à jour part de la 1.3, comme de versions bien plus anciennes, jusqu'à la 0.70. Avant la 0.70, il faut d'abord passer par la 1.3.
 {{< /fact >}}
 {{< fact title="Chacun garde ses droits" >}}
 Ce que les membres et les responsables de groupe pouvaient faire devient des rôles, déjà attribués. À ajuster ensuite si besoin.
